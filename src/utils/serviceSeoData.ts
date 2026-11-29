@@ -13,6 +13,57 @@ export interface ServiceSEOData {
   schema: any[];
 }
 
+const serviceTitlesMap: Record<string, { gu: string; en: string }> = {
+  'dental-implants': {
+    gu: 'ડેન્ટલ ઇમ્પ્લાન્ટ સારવાર રાજકોટ | પટેલ ડેન્ટલ હોસ્પિટલ',
+    en: 'Dental Implants in Rajkot | Patel Dental Hospital'
+  },
+  'root-canal-treatment': {
+    gu: 'રૂટ કેનાલ સારવાર રાજકોટ | પટેલ ડેન્ટલ હોસ્પિટલ',
+    en: 'Root Canal Treatment in Rajkot | Patel Dental Hospital'
+  },
+  'full-mouth-rehabilitation': {
+    gu: 'ફુલ માઉથ રિહેબિલિટેશન રાજકોટ | પટેલ ડેન્ટલ',
+    en: 'Full Mouth Rehabilitation in Rajkot | Patel Dental'
+  },
+  'invisible-aligners': {
+    gu: 'ઇન્વિઝિબલ એલાઇનર્સ રાજકોટ | પટેલ ડેન્ટલ હોસ્પિટલ',
+    en: 'Invisible Aligners in Rajkot | Patel Dental Hospital'
+  },
+  'smile-makeover': {
+    gu: 'સ્માઇલ મેકઓવર રાજકોટ | પટેલ ડેન્ટલ હોસ્પિટલ',
+    en: 'Smile Makeover in Rajkot | Patel Dental Hospital'
+  },
+  'crowns-bridges': {
+    gu: 'ક્રોન અને બ્રિજ સારવાર રાજકોટ | પટેલ ડેન્ટલ',
+    en: 'Dental Crowns and Bridges in Rajkot | Patel Dental'
+  },
+  'teeth-whitening': {
+    gu: 'ટીથ વ્હાઇટનિંગ રાજકોટ | પટેલ ડેન્ટલ હોસ્પિટલ',
+    en: 'Teeth Whitening in Rajkot | Patel Dental Hospital'
+  },
+  'pediatric-dentistry': {
+    gu: 'બાળકોના દાંતની સારવાર રાજકોટ | પટેલ ડેન્ટલ',
+    en: 'Pediatric Dentist in Rajkot | Patel Dental Hospital'
+  },
+  'braces-treatment': {
+    gu: 'બ્રેસીસ સારવાર રાજકોટ | પટેલ ડેન્ટલ હોસ્પિટલ',
+    en: 'Braces Treatment in Rajkot | Patel Dental Hospital'
+  },
+  'wisdom-tooth-surgery': {
+    gu: 'અક્કલ દાઢ કાઢવાની સારવાર રાજકોટ | પટેલ ડેન્ટલ',
+    en: 'Wisdom Tooth Removal in Rajkot | Patel Dental Hospital'
+  },
+  'tooth-coloured-filling': {
+    gu: 'દાંતના રંગની ફિલિંગ રાજકોટ | પટેલ ડેન્ટલ',
+    en: 'Tooth-Coloured Fillings in Rajkot | Patel Dental'
+  },
+  'oral-submucous-fibrosis-osmf-treatment-rajkot': {
+    gu: 'OSMF સારવાર રાજકોટ | પટેલ ડેન્ટલ હોસ્પિટલ',
+    en: 'OSMF Treatment in Rajkot | Patel Dental Hospital'
+  }
+};
+
 export const getServiceSEO = (slug: string, title: string, fallbackDesc: string, language?: 'en' | 'gu') => {
   const prefix = language === 'en' ? 'en/' : '';
   const canonicalUrl = `https://pdhrajkot.com/${prefix}services/${slug}/`;
@@ -96,9 +147,17 @@ export const getServiceSEO = (slug: string, title: string, fallbackDesc: string,
     ];
   };
 
+  const getSUnless = (currentSlug: string) => {
+    const entry = serviceTitlesMap[currentSlug];
+    if (entry) {
+      return language === 'en' ? entry.en : entry.gu;
+    }
+    return '';
+  };
+
   switch (slug) {
     case 'dental-implants': {
-      const sTitle = 'Full Mouth Dental Implants Rajkot | Patel Dental Hospital';
+      const sTitle = getSUnless(slug);
       const sDesc = 'Best dental implant hospital in Rajkot. Get permanent, natural-looking tooth replacements with advanced computer-guided implants by Dr. Vipul Patel.';
       return {
         title: sTitle,
@@ -126,7 +185,7 @@ export const getServiceSEO = (slug: string, title: string, fallbackDesc: string,
       };
     }
     case 'root-canal-treatment': {
-      const sTitle = 'Painless Single Sitting Root Canal Treatment in Rajkot | RCT Specialist';
+      const sTitle = getSUnless(slug);
       const sDesc = 'Experience comfortable, single-sitting Root Canal Treatment (RCT) in Rajkot at Patel Dental Hospital. Endodontic specialist care to resolve tooth pain & save natural teeth.';
       return {
         title: sTitle,
@@ -151,7 +210,7 @@ export const getServiceSEO = (slug: string, title: string, fallbackDesc: string,
       };
     }
     case 'full-mouth-rehabilitation': {
-      const sTitle = 'Full Mouth Rehabilitation & Restoration in Rajkot | Patel Dental Hospital';
+      const sTitle = getSUnless(slug);
       const sDesc = 'Complete smile reconstruction and bite correction with full mouth rehabilitation in Rajkot. Painless restorative procedures by specialist clinicians at Patel Dental Hospital.';
       return {
         title: sTitle,
@@ -162,7 +221,7 @@ export const getServiceSEO = (slug: string, title: string, fallbackDesc: string,
       };
     }
     case 'invisible-aligners': {
-      const sTitle = 'Clear Invisible Aligners Rajkot | Patel Dental Hospital';
+      const sTitle = getSUnless(slug);
       const sDesc = 'Straighten your teeth invisibly with premium clear aligners at Patel Dental Hospital, Rajkot. USA-certified digital orthodontic templates for a perfect smile.';
       return {
         title: sTitle,
@@ -173,7 +232,7 @@ export const getServiceSEO = (slug: string, title: string, fallbackDesc: string,
       };
     }
     case 'smile-makeover': {
-      const sTitle = 'Smile Makeover & Cosmetic Smile Designing in Rajkot | Patel Dental Hospital';
+      const sTitle = getSUnless(slug);
       const sDesc = 'Get your dream smile designed by expert cosmetic dentists in Rajkot. Patel Dental Hospital offers professional smile correction, veneers, and aesthetic smile makeovers.';
       return {
         title: sTitle,
@@ -198,7 +257,7 @@ export const getServiceSEO = (slug: string, title: string, fallbackDesc: string,
       };
     }
     case 'crowns-bridges': {
-      const sTitle = 'Premium Dental Crowns & Bridges in Rajkot | Zirconia & Ceramic Caps';
+      const sTitle = getSUnless(slug);
       const sDesc = 'Restore damaged or missing teeth with high-durability Zirconia and Ceramic dental crowns and bridges in Rajkot at Patel Dental Hospital. CAD/CAM custom restorations.';
       return {
         title: sTitle,
@@ -226,7 +285,7 @@ export const getServiceSEO = (slug: string, title: string, fallbackDesc: string,
       };
     }
     case 'teeth-whitening': {
-      const sTitle = 'Professional Laser Teeth Whitening in Rajkot | Instant Bright Smile';
+      const sTitle = getSUnless(slug);
       const sDesc = 'Get a sparkling white smile in under 60 minutes with advanced laser teeth whitening in Rajkot at Patel Dental Hospital. Safe, painless, and highly effective shade brightening.';
       return {
         title: sTitle,
@@ -237,7 +296,7 @@ export const getServiceSEO = (slug: string, title: string, fallbackDesc: string,
       };
     }
     case 'pediatric-dentistry': {
-      const sTitle = 'Best Pediatric Dentist in Rajkot | Kids Dental Care';
+      const sTitle = getSUnless(slug);
       const sDesc = 'Kid-friendly dental treatments in Rajkot at Patel Dental Hospital. Painless pediatric dentistry, preventive fluoride, and gentle cavity treatments.';
       return {
         title: sTitle,
@@ -262,7 +321,7 @@ export const getServiceSEO = (slug: string, title: string, fallbackDesc: string,
       };
     }
     case 'braces-treatment': {
-      const sTitle = 'Best Braces Treatment in Rajkot | Ceramic & Metal Braces';
+      const sTitle = getSUnless(slug);
       const sDesc = 'Advanced orthodontic braces treatment in Rajkot at Patel Dental Hospital. Metal, ceramic, and self-ligating braces for kids & adults by specialists.';
       return {
         title: sTitle,
@@ -273,7 +332,7 @@ export const getServiceSEO = (slug: string, title: string, fallbackDesc: string,
       };
     }
     case 'wisdom-tooth-surgery': {
-      const sTitle = 'Painless Wisdom Tooth Surgery & Removal in Rajkot | Patel Dental Hospital';
+      const sTitle = getSUnless(slug);
       const sDesc = 'Safe, comfortable, and pain-free wisdom tooth removal and impacted tooth surgery in Rajkot at Patel Dental Hospital. Advanced micromotor systems for fast post-op recovery.';
       return {
         title: sTitle,
@@ -284,7 +343,7 @@ export const getServiceSEO = (slug: string, title: string, fallbackDesc: string,
       };
     }
     case 'tooth-coloured-filling': {
-      const sTitle = 'Biocompatible Tooth Coloured Fillings in Rajkot | Composite Restoration';
+      const sTitle = getSUnless(slug);
       const sDesc = 'Restore cavities naturally with dental composite fillings in Rajkot. Patel Dental Hospital offers durable, aesthetic, and metal-free tooth-coloured tooth restorations.';
       return {
         title: sTitle,
@@ -295,7 +354,7 @@ export const getServiceSEO = (slug: string, title: string, fallbackDesc: string,
       };
     }
     case 'oral-submucous-fibrosis-osmf-treatment-rajkot': {
-      const sTitle = 'Oral Submucous Fibrosis (OSMF) Treatment & Surgery in Rajkot';
+      const sTitle = getSUnless(slug);
       const sDesc = 'Get advanced Oral Submucous Fibrosis (OSMF) treatment & surgery in Rajkot at Patel Dental Hospital. Painless therapeutic procedures and comprehensive diagnosis.';
       return {
         title: sTitle,
