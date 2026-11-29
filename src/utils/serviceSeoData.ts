@@ -14,7 +14,8 @@ export interface ServiceSEOData {
 }
 
 export const getServiceSEO = (slug: string, title: string, fallbackDesc: string, language?: 'en' | 'gu') => {
-  const canonicalUrl = `https://pdhrajkot.com/services/${slug}/`;
+  const prefix = language === 'en' ? 'en/' : '';
+  const canonicalUrl = `https://pdhrajkot.com/${prefix}services/${slug}/`;
 
   const createSchema = (srvTitle: string, srvDesc: string) => {
     return [

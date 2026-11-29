@@ -306,7 +306,7 @@ export const PremiumMedicalCard: React.FC<PremiumMedicalCardProps> = ({ icon, ti
       {/* Icon */}
       {icon && (
         <div className="text-[#14B8A6] w-[30px] h-[30px] flex items-center justify-start shrink-0">
-          {React.cloneElement(icon as React.ReactElement, { className: "h-[30px] w-[30px] text-[#14B8A6]" })}
+          {React.cloneElement(icon as React.ReactElement<{ className?: string }>, { className: "h-[30px] w-[30px] text-[#14B8A6]" })}
         </div>
       )}
       
@@ -965,7 +965,7 @@ export default function ServiceDetail({
       canonicalUrl: dynamicSEO.canonicalUrl,
       schema: dynamicSEO.schema
     };
-  }, [service]);
+  }, [service, language]);
 
   useSEO({
     title: seoData.title,
