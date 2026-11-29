@@ -158,7 +158,7 @@ export const getServiceSEO = (slug: string, title: string, fallbackDesc: string,
   switch (slug) {
     case 'dental-implants': {
       const sTitle = getSUnless(slug);
-      const sDesc = 'Best dental implant hospital in Rajkot. Get permanent, natural-looking tooth replacements with advanced computer-guided implants by Dr. Vipul Patel.';
+      const sDesc = 'Dental implants in Rajkot at Patel Dental Hospital. Get natural-looking tooth replacements with advanced computer-guided implants by Dr. Vipul Patel.';
       return {
         title: sTitle,
         description: sDesc,
@@ -211,7 +211,7 @@ export const getServiceSEO = (slug: string, title: string, fallbackDesc: string,
     }
     case 'full-mouth-rehabilitation': {
       const sTitle = getSUnless(slug);
-      const sDesc = 'Complete smile reconstruction and bite correction with full mouth rehabilitation in Rajkot. Painless restorative procedures by specialist clinicians at Patel Dental Hospital.';
+      const sDesc = 'Complete smile reconstruction and bite correction with full mouth rehabilitation in Rajkot. Comfortable restorative procedures by specialist clinicians at Patel Dental Hospital.';
       return {
         title: sTitle,
         description: sDesc,
@@ -286,7 +286,7 @@ export const getServiceSEO = (slug: string, title: string, fallbackDesc: string,
     }
     case 'teeth-whitening': {
       const sTitle = getSUnless(slug);
-      const sDesc = 'Get a sparkling white smile in under 60 minutes with advanced laser teeth whitening in Rajkot at Patel Dental Hospital. Safe, painless, and highly effective shade brightening.';
+      const sDesc = 'Get a brighter smile in under 60 minutes with advanced laser teeth whitening in Rajkot at Patel Dental Hospital. Comfortable, professional shade brightening.';
       return {
         title: sTitle,
         description: sDesc,
@@ -297,7 +297,7 @@ export const getServiceSEO = (slug: string, title: string, fallbackDesc: string,
     }
     case 'pediatric-dentistry': {
       const sTitle = getSUnless(slug);
-      const sDesc = 'Kid-friendly dental treatments in Rajkot at Patel Dental Hospital. Painless pediatric dentistry, preventive fluoride, and gentle cavity treatments.';
+      const sDesc = 'Kid-friendly dental treatments in Rajkot at Patel Dental Hospital. Child-friendly pediatric dentistry, preventive fluoride, and gentle cavity treatments.';
       return {
         title: sTitle,
         description: sDesc,
@@ -333,7 +333,7 @@ export const getServiceSEO = (slug: string, title: string, fallbackDesc: string,
     }
     case 'wisdom-tooth-surgery': {
       const sTitle = getSUnless(slug);
-      const sDesc = 'Safe, comfortable, and pain-free wisdom tooth removal and impacted tooth surgery in Rajkot at Patel Dental Hospital. Advanced micromotor systems for fast post-op recovery.';
+      const sDesc = 'Comfortable wisdom tooth removal and impacted tooth surgery in Rajkot at Patel Dental Hospital. Advanced micromotor systems to support smoother recovery.';
       return {
         title: sTitle,
         description: sDesc,
@@ -355,7 +355,7 @@ export const getServiceSEO = (slug: string, title: string, fallbackDesc: string,
     }
     case 'oral-submucous-fibrosis-osmf-treatment-rajkot': {
       const sTitle = getSUnless(slug);
-      const sDesc = 'Get advanced Oral Submucous Fibrosis (OSMF) treatment & surgery in Rajkot at Patel Dental Hospital. Painless therapeutic procedures and comprehensive diagnosis.';
+      const sDesc = 'Get advanced Oral Submucous Fibrosis (OSMF) treatment & surgery in Rajkot at Patel Dental Hospital. Therapeutic procedures and comprehensive diagnosis.';
       return {
         title: sTitle,
         description: sDesc,

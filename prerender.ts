@@ -713,7 +713,7 @@ function generateSchemasForRoute(route: typeof routes[number]) {
             { "@type": "Offer", "itemOffered": { "@type": "MedicalSpecialty", "name": "Orthodontic Braces Treatment", "url": `https://pdhrajkot.com${prefix}/services/braces-treatment/` } },
             { "@type": "Offer", "itemOffered": { "@type": "MedicalSpecialty", "name": "Pediatric Dentistry", "url": `https://pdhrajkot.com${prefix}/services/pediatric-dentistry/` } },
             { "@type": "Offer", "itemOffered": { "@type": "MedicalSpecialty", "name": "Professional Teeth Whitening", "url": `https://pdhrajkot.com${prefix}/services/teeth-whitening/` } },
-            { "@type": "Offer", "itemOffered": { "@type": "MedicalSpecialty", "name": "Painless Wisdom Tooth Surgery", "url": `https://pdhrajkot.com${prefix}/services/wisdom-tooth-surgery/` } },
+            { "@type": "Offer", "itemOffered": { "@type": "MedicalSpecialty", "name": "Wisdom Tooth Surgery", "url": `https://pdhrajkot.com${prefix}/services/wisdom-tooth-surgery/` } },
             { "@type": "Offer", "itemOffered": { "@type": "MedicalSpecialty", "name": "Tooth Coloured Filling", "url": `https://pdhrajkot.com${prefix}/services/tooth-coloured-filling/` } },
             { "@type": "Offer", "itemOffered": { "@type": "MedicalSpecialty", "name": "Oral Submucous Fibrosis (OSMF) Treatment", "url": `https://pdhrajkot.com${prefix}/services/oral-submucous-fibrosis-osmf-treatment-rajkot/` } }
           ]
