@@ -273,6 +273,15 @@ export default function Doctors({ openAppointmentModal, doctorsList }: DoctorsPr
 
           </motion.div>
         ))}
+
+        <div className="text-center pt-4">
+          <a
+            href="/en/services/dental-implants/"
+            className="text-[#0D9488] font-bold hover:underline"
+          >
+            Learn more about our dental implant treatment in Rajkot
+          </a>
+        </div>
       </section>
 
       {/* 3. Detailed Full Profile Modal with AnimatePresence */}

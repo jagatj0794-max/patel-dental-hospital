@@ -1110,6 +1110,15 @@ export default function DoctorsGujarati({ openAppointmentModal, doctorsList }: D
 
           </motion.div>
         ))}
+
+        <div className="text-center pt-4">
+          <a
+            href="/services/dental-implants/"
+            className="text-[#0D9488] font-bold hover:underline"
+          >
+            રાજકોટમાં ડેન્ટલ ઇમ્પ્લાન્ટ સારવાર વિશે વધુ જાણો
+          </a>
+        </div>
       </section>
 
       {/* 3. Detailed Full Profile Modal with AnimatePresence */}
