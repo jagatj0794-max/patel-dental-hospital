@@ -1125,7 +1125,7 @@ export default function WisdomToothSurgery({ setCurrentPage, openAppointmentModa
             Book Appointment
           </h2>
           <p className="text-gray-350 text-xs sm:text-sm leading-relaxed max-w-md mx-auto">
-            Experience world-class, painless Wisdom Tooth Surgery customized to your dental structure by our expert maxillofacial surgeons. Reach out directly via phone or WhatsApp.
+            Experience comfortable Wisdom Tooth Surgery customized to your dental structure by our expert maxillofacial surgeons. Reach out directly via phone or WhatsApp.
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pt-2">

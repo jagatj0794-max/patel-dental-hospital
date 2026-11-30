@@ -43,14 +43,14 @@ const SERVICES_HUB_DATA: ServiceCardMeta[] = [
   {
     slug: 'dental-implants',
     enTitle: 'Dental Implants',
-    guTitle: 'ડેન્ટલ ઇમ્પ્લાન્ટ્સ (કાયમી ફિક્સ દાંત)',
+    guTitle: 'ડેન્ટલ ઇમ્પ્લાન્ટ્સ (ફિક્સ દાંત)',
     enDesc: 'Titanium tooth replacements designed with computer-guided 3D precision for natural chewing and long-term stability.',
-    guDesc: 'ગુમ થયેલા દાંત માટે આધુનિક 3D કમ્પ્યુટર-ગાઇડેડ ટાઇટેનિયમ ડેન્ટલ ઇમ્પ્લાન્ટ્સ, જે કુદરતી દાંત જેવી મજબૂતી અને આજીવન સ્થિરતા આપે છે.',
+    guDesc: 'ગુમ થયેલા દાંત માટે આધુનિક 3D કમ્પ્યુટર-ગાઇડેડ ટાઇટેનિયમ ડેન્ટલ ઇમ્પ્લાન્ટ્સ, જે કુદરતી દાંત જેવી મજબૂતી અને લાંબા ગાળાની સ્થિરતા આપે છે.',
     badgeEn: 'Specialized Care',
     badgeGu: 'સ્પેશિયાલિટી સારવાર',
     image: 'https://wmgzhqtqmnddfjykaykm.supabase.co/storage/v1/object/public/media/f1b95c7d-29d3-403a-9f81-bd443a86e362/1786450851786_qnipnf0s.webp',
     highlightsEn: ['16,000+ Implant Placements', 'Fixed Teeth in 1 Week', 'Long-Term Tooth Replacement'],
-    highlightsGu: ['16,000+ સફળ ઇમ્પ્લાન્ટ્સ', '૧ અઠવાડિયામાં ફિક્સ દાંત', 'આજીવન કાયમી સોલ્યુશન']
+    highlightsGu: ['16,000+ ઇમ્પ્લાન્ટ પ્લેસમેન્ટ્સ', '૧ અઠવાડિયામાં ફિક્સ દાંત', 'લાંબા ગાળાનું ટૂથ રિપ્લેસમેન્ટ']
   },
   {
     slug: 'invisible-aligners',
@@ -62,7 +62,7 @@ const SERVICES_HUB_DATA: ServiceCardMeta[] = [
     badgeGu: 'ડિજિટલ ઓર્થોડોન્ટિક્સ',
     image: 'https://wmgzhqtqmnddfjykaykm.supabase.co/storage/v1/object/public/media/f1b95c7d-29d3-403a-9f81-bd443a86e362/1784407659917_xj46d3vp.webp',
     highlightsEn: ['Virtually Invisible', 'Removable & Comfortable', 'Digitally Planned Results'],
-    highlightsGu: ['૧૦૦% અદ્રશ્ય અને પારદર્શક', 'સરળતાથી કાઢી શકાય તેવા', 'ડિજિટલ 3D પ્લાનિંગ']
+    highlightsGu: ['લગભગ અદ્રશ્ય અને પારદર્શક', 'સરળતાથી કાઢી શકાય તેવા', 'ડિજિટલ 3D પ્લાનિંગ']
   },
   {
     slug: 'pediatric-dentistry',
@@ -74,7 +74,7 @@ const SERVICES_HUB_DATA: ServiceCardMeta[] = [
     badgeGu: 'બાળકો માટે વિશેષ કેર',
     image: 'https://wmgzhqtqmnddfjykaykm.supabase.co/storage/v1/object/public/media/f1b95c7d-29d3-403a-9f81-bd443a86e362/1784407803817_fd94jnkr.webp',
     highlightsEn: ['Child-Friendly Setup', 'Preventive Fluoride Care', 'Comfortable Cavity Repair'],
-    highlightsGu: ['બાળ-મિત્ર વાતાવરણ', 'પ્રિવેન્ટિવ ફ્લોરાઈડ કેર', 'પીડારહિત કેવિટી રિપેર']
+    highlightsGu: ['બાળ-મિત્ર વાતાવરણ', 'પ્રિવેન્ટિવ ફ્લોરાઈડ કેર', 'આરામદાયક કેવિટી રિપેર']
   },
   {
     slug: 'braces-treatment',
@@ -129,9 +129,9 @@ const SERVICES_HUB_DATA: ServiceCardMeta[] = [
     enTitle: 'Single Sitting Root Canal Treatment',
     guTitle: 'સિંગલ સીટિંગ રૂટ કેનાલ ટ્રીટમેન્ટ (RCT)',
     enDesc: 'Comfortable, single-visit root canal therapy using Japanese rotary endomotors, apex locators, and biocompatible sealers.',
-    guDesc: 'માત્ર ૧ જ મુલાકાતમાં દુખાવા વગરની આધુનિક સિંગલ-સિટિંગ રૂટ કેનાલ સારવાર. તમારા કુદરતી દાંતને બચાવવાનો શ્રેષ્ઠ ઉપાય.',
+    guDesc: 'માત્ર ૧ જ મુલાકાતમાં આરામદાયક આધુનિક સિંગલ-સિટિંગ રૂટ કેનાલ સારવાર. તમારા કુદરતી દાંતને બચાવવાનો એક અસરકારક ઉપાય.',
     badgeEn: 'Comfortable RCT',
-    badgeGu: 'પીડારહિત રૂટ કેનાલ',
+    badgeGu: 'આરામદાયક રૂટ કેનાલ',
     image: 'https://wmgzhqtqmnddfjykaykm.supabase.co/storage/v1/object/public/media/f1b95c7d-29d3-403a-9f81-bd443a86e362/1786450901463_tvoinbyq.jpg',
     highlightsEn: ['Single Sitting Completion', 'Made in Japan Endo Motor', 'Saves Natural Tooth'],
     highlightsGu: ['૧ જ મુલાકાતમાં પૂર્ણ', 'જાપાનીઝ એન્ડો મોટર ટેકનોલોજી', 'કુદરતી દાંતનું રક્ષણ']
@@ -151,7 +151,7 @@ const SERVICES_HUB_DATA: ServiceCardMeta[] = [
   {
     slug: 'wisdom-tooth-surgery',
     enTitle: 'Wisdom Tooth Surgery',
-    guTitle: 'પેઇનલેસ વિઝડમ ટૂથ સર્જરી (ડાઢ કઢાવવી)',
+    guTitle: 'વિઝડમ ટૂથ સર્જરી (ડાઢ કઢાવવી)',
     enDesc: 'Minimally invasive surgical removal of impacted or painful wisdom teeth using specialized micromotor units for rapid post-op healing.',
     guDesc: 'દુખાવો કરતી કે અંદર ફસાયેલી ડાઢને આધુનિક માઇક્રોમોટર પદ્ધતિથી કોઈપણ પીડા વગર સુરક્ષિત રીતે દૂર કરવી.',
     badgeEn: 'Oral Surgery',
@@ -250,7 +250,7 @@ export default function Services({
 
         <p className="text-slate-600 font-medium text-sm sm:text-base lg:text-lg max-w-2xl mx-auto leading-relaxed">
           {language === 'gu'
-            ? 'પટેલ ડેન્ટલ હોસ્પિટલમાં આધુનિક 3D CBCT ટેકનોલોજી, અમેરિકન ઇમ્પ્લાન્ટ્સ અને પીડારહિત પ્રોટોકોલ સાથે સર્વોચ્ચ ગુણવત્તાવાળી સારવાર ઉપલબ્ધ છે.'
+            ? 'પટેલ ડેન્ટલ હોસ્પિટલમાં આધુનિક 3D CBCT ટેકનોલોજી, અમેરિકન ઇમ્પ્લાન્ટ્સ અને આરામદાયક પ્રોટોકોલ સાથે ગુણવત્તાવાળી સારવાર ઉપલબ્ધ છે.'
             : 'Explore advanced dental care at Patel Dental Hospital. From computer-guided dental implants to clear aligners and comfortable root canals, our specialists deliver natural-looking smiles.'}
         </p>
 
@@ -350,7 +350,7 @@ export default function Services({
               {language === 'gu' ? 'નિઃશુલ્ક પરામર્શ' : 'FREE EXPERT CONSULTATION'}
             </span>
             <h2 className="font-sans font-black text-2xl sm:text-3xl lg:text-4xl tracking-tight">
-              {language === 'gu' ? 'તમારા દાંત માટે શ્રેષ્ઠ સારવાર જાણવા માંગો છો?' : 'Not Sure Which Treatment You Need?'}
+              {language === 'gu' ? 'તમારા દાંત માટે યોગ્ય સારવાર જાણવા માંગો છો?' : 'Not Sure Which Treatment You Need?'}
             </h2>
             <p className="text-slate-300 text-sm sm:text-base max-w-xl mx-auto leading-relaxed">
               {language === 'gu'
