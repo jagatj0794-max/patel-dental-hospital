@@ -26,14 +26,14 @@ export default function Treatments({ openAppointmentModal }: TreatmentsProps) {
     {
       id: 'implants',
       title: 'Implant Solutions',
-      description: 'Permanent, functional, and natural root-to-crown tooth replacements.',
+      description: 'Functional and natural-looking root-to-crown tooth replacements.',
       icon: Layers,
       itemIds: ['implants', 'sameday', 'fullmouth']
     },
     {
       id: 'general',
       title: 'General Dentistry',
-      description: 'Essential preventive and pain-free solutions to preserve natural teeth.',
+      description: 'Essential preventive and comfort-focused solutions to preserve natural teeth.',
       icon: Shield,
       itemIds: ['rct', 'cleaning', 'gum']
     },

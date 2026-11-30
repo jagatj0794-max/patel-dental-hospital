@@ -41,16 +41,16 @@ export const TREATMENTS: Treatment[] = [
   {
     id: 'sameday',
     title: 'Same Day Fix Teeth',
-    shortDesc: 'Complete restoration of a fully functional smile using immediate loading implants in just 24 hours.',
-    longDesc: 'Our revolutionary Same Day Fix Teeth protocol utilizes advanced immediate-loading implantology. By placing highly stable implant anchors and attaching high-performance, custom-crafted prosthetic teeth on the exact same day, we bypass months of waiting. This technique allows you to walk into our clinic with compromised or missing teeth and walk out with a permanent, gorgeous smile.',
+    shortDesc: 'Immediate loading implant treatment for a fully functional smile, with fixed teeth in just one week, depending on case suitability.',
+    longDesc: 'Our Same Day Fix Teeth protocol uses advanced immediate-loading implantology. By placing stable implant anchors and attaching custom-crafted prosthetic teeth, we help you avoid months of waiting, with fixed teeth in just one week in suitable cases. This technique is designed for patients with compromised or missing teeth who want a functional, natural-looking smile.',
     benefits: [
-      'Complete smile transformation in a single day',
+      'Fixed teeth in just one week',
       'Requires no long, uncomfortable healing gaps without teeth',
       'Uses state-of-the-art USA FDA approved prosthetic materials',
-      'Extremely high success rate with CBCT-guided micro-surgery',
+      'CBCT-guided micro-surgery for precise implant planning',
       'Significantly lower overall chair-time and post-op discomfort'
     ],
-    duration: '1 Day (24 Hours)',
+    duration: '1 Week',
     image: imgSameday,
     popular: true
   },
@@ -168,12 +168,12 @@ export const TREATMENTS: Treatment[] = [
   {
     id: 'wisdom',
     title: 'Wisdom Tooth Removal',
-    shortDesc: 'Safe, pain-free, surgical extraction of impacted or painful wisdom teeth.',
+    shortDesc: 'Comfortable surgical extraction of impacted or painful wisdom teeth.',
     longDesc: 'Impacted wisdom teeth can push against other molars, trigger intense jaw pain, and breed hidden infections. Our expert dental surgeons perform highly precise, suture-less, and remarkably comfortable third-molar extractions supported by high-resolution OPG x-ray mapping for guaranteed safety.',
     benefits: [
       'Alleviates chronic radiating jaw pain, localized swelling, and stiffness',
       'Safeguards adjacent molers from pressure-induced root cavities',
-      'Painless surgical navigation ensures minimal post-extraction downtime'
+      'Surgical navigation to help minimise post-extraction downtime'
     ],
     duration: '45 Mins',
     image: imgWisdom
