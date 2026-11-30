@@ -5094,7 +5094,7 @@ export default function ServiceDetail({
                     description={language === 'gu' ? "અમારા સિનિયર ઇમ્પ્લાન્ટોલોજિસ્ટ્સ USA-આધારિત અદ્યતન તાલીમ અને ફેલોશિપ-માન્ય નિષ્ણાત અનુભવને જોડીને તમારી ચોક્કસ અને આરામદાયક ડેન્ટલ ઇમ્પ્લાન્ટ સર્જરીનું આયોજન અને અમલીકરણ કરે છે." : undefined}
                     drVipulName={language === 'gu' ? "Dr. Vipul Patel" : undefined}
                     drKinjalName={language === 'gu' ? "Dr. Kinjal Patel" : undefined}
-                    drVipulExp={language === 'gu' ? "14+ વર્ષનો અનુભવ, 16,000 સફળ ઇમ્પ્લાન્ટ્સ અને 800 ફિક્સ્ડ ડેન્ચર્સ સાથે" : undefined}
+                    drVipulExp={language === 'gu' ? "14+ વર્ષનો અનુભવ, 16,000 ઇમ્પ્લાન્ટ્સ અને 800 ફિક્સ્ડ ડેન્ચર્સ સાથે" : undefined}
                     drKinjalExp={language === 'gu' ? "14+ વર્ષનો અનુભવ, 18,000 સ્માઇલ ટ્રાન્સફોર્મેશન અને 30,000 RCT સાથે" : undefined}
                     drKinjalRole={language === 'gu' ? "રૂટ કેનલ એક્સપર્ટ અને ઇમ્પ્લાન્ટોલોજિસ્ટ" : undefined}
                   />
@@ -5680,7 +5680,7 @@ export default function ServiceDetail({
                         <p className={`text-xs sm:text-sm leading-relaxed flex-1 ${language === 'gu' ? 'text-[#1E3A5F] font-semibold' : 'text-[#475569] font-medium'}`}>
                           {language === 'gu'
                             ? "દરેક ક્રાઉન અને બ્રિજ તમારા કુદરતી બાઇટ સાથે સુમેળ સાધવા માટે કસ્ટમાઇઝ કરવામાં આવે છે, જે યોગ્ય ચાવવાની સુવિધા, જડબાના જોડાણનું સંરેખણ અને લાંબા ગાળાની ટકાઉપણામાં મદદ કરે છે."
-                            : "Every crown and bridge is customized to harmonize with your natural bite dynamics, ensuring optimal chewing comfort, joint alignment, and long-term durability."}
+                            : "Every crown and bridge is customized to harmonize with your natural bite dynamics, supporting comfortable chewing, joint alignment, and long-term durability."}
                         </p>
                       </div>
                     </div>
@@ -5751,7 +5751,7 @@ export default function ServiceDetail({
                         <p className={`text-xs sm:text-sm leading-relaxed flex-1 ${language === 'gu' ? 'text-[#1E3A5F] font-semibold' : 'text-[#475569] font-medium'}`}>
                           {language === 'gu'
                             ? "ફુલ-કોન્ટૂર મેડિકલ-ગ્રેડ ઝિર્કોનિયા પોર્સેલેઇન ચિપિંગ અથવા મેટલ દેખાવાના જોખમ વિના ભારે ચાવવાના મોલર્સ માટે મજબૂત ફ્રેક્ચર પ્રતિકાર પૂરો પાડે છે."
-                            : "Full-contour medical-grade zirconia provides superior fracture resistance for heavy chewing molars without the risk of porcelain chipping or metal exposure."}
+                            : "Full-contour medical-grade zirconia provides strong fracture resistance for heavy chewing molars without the risk of porcelain chipping or metal exposure."}
                         </p>
                       </div>
 
