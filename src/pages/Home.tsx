@@ -456,8 +456,8 @@ import PatientMomentsGallery from '../components/PatientMomentsGallery';
 
 const faqData = [
   {
-    question: "Why is Patel Dental Hospital considered the best dental hospital in Rajkot?",
-    answer: "Patel Dental Hospital is recognized as the best dental hospital in Rajkot and Gujarat due to its advanced 3D CBCT imaging, experienced specialists (including chief implantologists and root canal specialists), international sterilization standards, and over 45,000 satisfied patients."
+    question: "Why choose Patel Dental Hospital in Rajkot?",
+    answer: "Patel Dental Hospital in Rajkot offers advanced 3D CBCT imaging, experienced specialists (including implantologists and root canal specialists), strict sterilization protocols, and has treated thousands of patients."
   },
   {
     question: "How long does a dental implant treatment take at a dental implant hospital in Rajkot?",
@@ -465,11 +465,11 @@ const faqData = [
   },
   {
     question: "Are dental implant procedures painful?",
-    answer: "Dental implant procedures at our dental clinic in Rajkot are performed under advanced local anesthesia and micro-surgical protocols, ensuring a virtually painless and comfortable treatment experience."
+    answer: "Dental implant procedures at our dental clinic in Rajkot are performed under advanced local anesthesia and micro-surgical protocols, ensuring a comfortable treatment experience."
   },
   {
     question: "How long do dental implants last?",
-    answer: "With proper oral care and regular checkups at our advanced dental clinic in Rajkot, dental implants can last for many decades and often a lifetime."
+    answer: "With proper oral care and regular checkups at our advanced dental clinic in Rajkot, dental implants can last for many years."
   },
   {
     question: "What is Full Mouth Rehabilitation and Smile Makeover in Rajkot?",
@@ -484,7 +484,7 @@ const faqData = [
     answer: "Yes, Patel Dental Hospital features an experienced root canal specialist in Rajkot and state-of-the-art in-house 3D CBCT scanning technology for precise single-sitting root canal treatment and implant surgery."
   },
   {
-    question: "How can I book an appointment at the best dental clinic in Rajkot?",
+    question: "How can I book an appointment at Patel Dental Hospital in Rajkot?",
     answer: "You can book an appointment by calling our Rajkot hotline directly at +91 9510397046, reaching out via WhatsApp, or filling out the online consultation form on our website."
   }
 ];
@@ -743,7 +743,7 @@ export default function Home({
     const homepageDesc = dbSvc?.homepage_short_description?.trim()
       ? dbSvc.homepage_short_description.trim()
       : (isDentalImplants
-          ? "Dental implant is an artificial tooth placed in your mouth for better chewing efficiency and enhance patient's smile and life.\n\nIt is ideal for replacement of missing and loose teeth due to pyorrhea.\n\nPatel Dental Hospital provides fixed teeth in just one week with best dental implant."
+          ? "Dental implant is an artificial tooth placed in your mouth for better chewing efficiency and enhance patient's smile and life.\n\nIt is ideal for replacement of missing and loose teeth due to pyorrhea.\n\nPatel Dental Hospital provides fixed teeth in just one week with dental implants, depending on case suitability."
           : getSentenceFallback(dbSvc?.description || dbSvc?.short_description));
 
     const greenHighlightLine = mConfig.green_highlight_line !== undefined 
@@ -850,7 +850,7 @@ export default function Home({
               <span className="inline-flex items-center self-center md:self-start px-[14px] md:px-3 lg:px-[18px] py-2 lg:py-[10px] rounded-xl lg:rounded-2xl bg-white md:bg-white/95 border border-[#C9A96E] md:border-[#C9A96E]/70 text-[#1E3A5F] font-extrabold text-[8px] sm:text-[9.5px] md:text-[9.5px] lg:text-[10.5px] md:lg:text-[11.5px] leading-tight uppercase tracking-widest md:tracking-wider lg:tracking-widest shadow-md md:shadow-sm lg:shadow-md mb-2 md:mb-3.5 lg:mb-6 animate-fade-in w-fit max-w-[95%] md:max-w-none">
                 <span className="text-[14px] sm:text-[18px] md:text-[14px] lg:text-[22px] leading-none shrink-0 mr-2 lg:mr-3 select-none">🏆</span>
                 <span className="flex flex-col text-left">
-                  <span>Awarded as Best Dental Hospital in India</span>
+                  <span>Awarded as Best Dental Hospital</span>
                   <span className="text-[#00897B] font-black mt-0.5">by FAMDENT</span>
                 </span>
               </span>
@@ -1405,7 +1405,7 @@ export default function Home({
               PATEL DENTAL HOSPITAL AT A GLANCE
             </h2>
             <p className="stat-subtitle-premium text-[#4A5D78] text-[12px] sm:text-[14px] md:text-[15px] font-medium tracking-wide leading-relaxed">
-              Trusted Numbers Behind Thousands of Successful Smiles at the Best Dental Hospital in Rajkot, Gujarat
+              Trusted Numbers Behind Thousands of Smiles at Patel Dental Hospital in Rajkot, Gujarat
             </p>
             <div className="h-[2px] w-12 bg-gradient-to-r from-[#11B5D8] to-[#0EA5C6] mx-auto mt-2 sm:mt-3 rounded-full" />
           </div>
@@ -1601,7 +1601,7 @@ export default function Home({
               PATIENT SUCCESS STORIES
             </span>
             <h2 className="stat-heading-premium text-[#081C3A] text-[15px] sm:text-[18px] md:text-[24px] lg:text-[26px] tracking-wider leading-snug uppercase mb-3">
-              Real Experiences from Patients at the Best Dental Hospital in Rajkot
+              Real Experiences from Patients at Patel Dental Hospital in Rajkot
             </h2>
             <div className="h-[2px] w-12 bg-gradient-to-r from-[#11B5D8] to-[#0EA5C6] mx-auto rounded-full" />
           </div>
@@ -2055,7 +2055,7 @@ export default function Home({
               SERVICES
             </h2>
             <p className="stat-subtitle-premium text-[#4A5D78] text-[12px] sm:text-[14px] md:text-[15px] font-medium tracking-wide leading-relaxed">
-              Advanced Dental Care in Rajkot Under One Roof at the Best Dental Clinic in Rajkot
+              Advanced Dental Care in Rajkot Under One Roof at Patel Dental Hospital
             </p>
             <div className="h-[3px] w-16 bg-gradient-to-r from-[#11B5D8] to-[#0EA5C6] mx-auto mt-4 rounded-full" />
           </div>
@@ -2319,13 +2319,13 @@ export default function Home({
 
               <div className="text-slate-600 text-[14.5px] sm:text-[15.5px] font-medium leading-relaxed space-y-4">
                 <p>
-                  At Patel Dental Hospital, recognized as the best dental hospital in Rajkot, Gujarat, we combine state-of-the-art technology with personalized care to deliver outstanding clinical results. Our specialization includes Dental Implants, Full Mouth Rehabilitation, Invisible Aligners, Root Canal Treatments, and Cosmetic Dentistry in Rajkot.
+                  At Patel Dental Hospital in Rajkot, Gujarat, we combine state-of-the-art technology with personalized care to deliver outstanding clinical results. Our specialization includes Dental Implants, Full Mouth Rehabilitation, Invisible Aligners, Root Canal Treatments, and Cosmetic Dentistry in Rajkot.
                 </p>
                 <p>
                   Whether you need a dental implant specialist in Rajkot, a root canal specialist in Rajkot, or a complete smile makeover in Rajkot, our focus is on restoring confidence, comfort, and long-term oral health through patient-centered care.
                 </p>
                 <p>
-                  With over 45,000 satisfied patients and 14+ years of clinical excellence, Patel Dental Hospital is trusted as a top dental implant hospital in Rajkot and one of the best dental hospitals in India.
+                  With over 45,000 satisfied patients and 14+ years of clinical excellence, Patel Dental Hospital is a trusted dental implant hospital in Rajkot, Gujarat.
                 </p>
               </div>
 
@@ -2369,7 +2369,7 @@ export default function Home({
             </h2>
             <div className="h-[3px] w-14 bg-gradient-to-r from-[#11B5D8] to-[#0EA5C6] mx-auto mb-4 rounded-full" />
             <p className="stat-subtitle-premium text-[#4A5D78] text-[12px] sm:text-[14px] md:text-[15px] font-medium tracking-wide leading-relaxed">
-              Real Google Reviews From Patients at the Best Dental Hospital in Rajkot, Gujarat
+              Real Google Reviews From Patients of Patel Dental Hospital in Rajkot, Gujarat
             </p>
           </div>
 
@@ -2466,7 +2466,7 @@ export default function Home({
                   Need Help?
                 </h3>
                 <p className="text-slate-600 text-[14.5px] sm:text-[16px] font-medium leading-relaxed">
-                  Take the first step towards a healthier and more confident smile. Schedule your consultation at the best dental clinic in Rajkot today.
+                  Take the first step towards a healthier and more confident smile. Schedule your consultation at Patel Dental Hospital in Rajkot today.
                 </p>
               </div>
 
@@ -2608,7 +2608,7 @@ export default function Home({
             </h2>
             <div className="h-[3px] w-14 bg-gradient-to-r from-[#11B5D8] to-[#0EA5C6] mx-auto mt-4 rounded-full" />
             <p className="stat-subtitle-premium text-[#4A5D78] text-[12px] sm:text-[14px] md:text-[15px] font-medium tracking-wide leading-relaxed mt-3">
-              Visit the best dental hospital in Rajkot at our Main Amin Marg or Gayatrinagar branch locations.
+              Visit Patel Dental Hospital in Rajkot at our Main Amin Marg or Gayatrinagar branch locations.
             </p>
           </div>
 
