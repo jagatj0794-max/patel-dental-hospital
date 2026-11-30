@@ -63,7 +63,7 @@ export const FULL_MOUTH_FAQS_GU: Record<string, { question: string; answer: stri
   },
   'Why is Full Mouth Rehabilitation planned as one single rehabilitation?': {
     question: 'શા માટે સંપૂર્ણ મોઢાના પુનઃનિર્માણનું (Full Mouth Rehabilitation) એક જ સંકલિત પુનઃસંગ્રહ તરીકે આયોજન કરવામાં આવે છે?',
-    answer: 'વર્ષો સુધી એક પછી એક અલગ-અલગ દાંતની સારવાર કરવાને બદલે, સંપૂર્ણ મોઢાના પુનઃનિર્માણને સિંગલ સંકલિત પુનઃસંગ્રહ તરીકે આયોજન કરવાથી બાઇટની યોગ્ય ઊંચાઈ, સ્નાયુઓની શ્રેષ્ઠ સ્થિતિ, બંને આર્ચનું યોગ્ય સંરેખણ અને લાંબા ગાળે અત્યંત ઉત્કૃષ્ટ કાર્યક્ષમ અને સુંદર પરિણામો સુનિશ્ચિત થાય છે.'
+    answer: 'વર્ષો સુધી એક પછી એક અલગ-અલગ દાંતની સારવાર કરવાને બદલે, સંપૂર્ણ મોઢાના પુનઃનિર્માણને સિંગલ સંકલિત પુનઃસંગ્રહ તરીકે આયોજન કરવાથી બાઇટની યોગ્ય ઊંચાઈ, સ્નાયુઓની યોગ્ય સ્થિતિ, બંને આર્ચનું યોગ્ય સંરેખણ અને લાંબા ગાળે કાર્યક્ષમ અને સુંદર પરિણામો મેળવવામાં મદદ મળે છે.'
   }
 };
 
@@ -144,7 +144,7 @@ export const SMILE_MAKEOVER_FAQS_GU: Record<string, { question: string; answer: 
   },
   'How do I choose between different treatment routes?': {
     question: 'હું વિવિધ સારવાર વિકલ્પો વચ્ચે કેવી રીતે પસંદગી કરી શકું?',
-    answer: 'અમારી ક્લિનિકલ ટીમ તમારા વિશિષ્ટ સૌંદર્યલક્ષી લક્ષ્યો અને દાંતની રચના માટે શ્રેષ્ઠ માર્ગ શોધવા માટે વીનર્સ (Veneers), વ્હાઇટનિંગ, કમ્પોઝિટ બોન્ડિંગ અથવા એલાઇનર્સ જેવા વિકલ્પોની સરખામણી કરવામાં તમને મદદ કરશે.'
+    answer: 'અમારી ક્લિનિકલ ટીમ તમારા વિશિષ્ટ સૌંદર્યલક્ષી લક્ષ્યો અને દાંતની રચના માટે યોગ્ય માર્ગ શોધવા માટે વીનર્સ (Veneers), વ્હાઇટનિંગ, કમ્પોઝિટ બોન્ડિંગ અથવા એલાઇનર્સ જેવા વિકલ્પોની સરખામણી કરવામાં તમને મદદ કરશે.'
   }
 };
 
@@ -159,7 +159,7 @@ export const CROWNS_BRIDGES_FAQS_GU: Record<string, { question: string; answer: 
   },
   'When is E-max (Lithium Disilicate glass-ceramic) recommended?': {
     question: 'E-MAX (લિથિયમ ડાયસિલિકેટ ગ્લાસ-સિરામિક) ની ભલામણ ક્યારે કરવામાં આવે છે?',
-    answer: 'E-MAX ક્રાઉન્સ અને ઓનલેઝ અસાધારણ પારદર્શકતા અને કુદરતી સૌંદર્ય પ્રદાન કરે છે જે કુદરતી દાંતના ઇનેમલની ખૂબ નજીક છે, જે તેમને આગળના દેખાતા દાંત માટે શ્રેષ્ઠ પસંદગી બનાવે છે જ્યાં સૌંદર્ય સૌથી વધુ પ્રાથમિકતા ધરાવે છે.'
+    answer: 'E-MAX ક્રાઉન્સ અને ઓનલેઝ અસાધારણ પારદર્શકતા અને કુદરતી સૌંદર્ય પ્રદાન કરે છે જે કુદરતી દાંતના ઇનેમલની ખૂબ નજીક છે, જે તેમને આગળના દેખાતા દાંત માટે એક યોગ્ય પસંદગી બનાવે છે જ્યાં સૌંદર્ય સૌથી વધુ પ્રાથમિકતા ધરાવે છે.'
   },
   'Which crown material is most appropriate for back molars vs. front teeth?': {
     question: 'પાછળના દાઢ વિરુદ્ધ આગળના દાંત માટે કયું ક્રાઉન મટિરિયલ સૌથી યોગ્ય છે?',
@@ -167,7 +167,7 @@ export const CROWNS_BRIDGES_FAQS_GU: Record<string, { question: string; answer: 
   },
   'How do I decide between a dental bridge and a dental implant for a missing tooth?': {
     question: 'ગુમ થયેલા દાંત માટે ડેન્ટલ બ્રિજ અને ડેન્ટલ ઇમ્પ્લાન્ટ વચ્ચે હું કેવી રીતે નિર્ણય લઈ શકું?',
-    answer: 'ડેન્ટલ બ્રિજ એક ફિક્સ્ડ સોલ્યુશન છે જે સર્જરી વિના માત્ર 2 મુલાકાતમાં ખાલી જગ્યા ભરવા માટે બાજુના ટેકાના દાંતનો ઉપયોગ કરે છે. ડેન્ટલ ઇમ્પ્લાન્ટ બાજુના દાંતને અસર કર્યા વિના ગુમ થયેલા દાંતના મૂળને સ્વતંત્ર રીતે બદલે છે. તમારા ડેન્ટિસ્ટ તમારી મૌખિક સ્થિતિ અને હાડકાના ટેકાનું મૂલ્યાંકન કરીને શ્રેષ્ઠ ઉકેલ સૂચવશે.'
+    answer: 'ડેન્ટલ બ્રિજ એક ફિક્સ્ડ સોલ્યુશન છે જે સર્જરી વિના માત્ર 2 મુલાકાતમાં ખાલી જગ્યા ભરવા માટે બાજુના ટેકાના દાંતનો ઉપયોગ કરે છે. ડેન્ટલ ઇમ્પ્લાન્ટ બાજુના દાંતને અસર કર્યા વિના ગુમ થયેલા દાંતના મૂળને સ્વતંત્ર રીતે બદલે છે. તમારા ડેન્ટિસ્ટ તમારી મૌખિક સ્થિતિ અને હાડકાના ટેકાનું મૂલ્યાંકન કરીને યોગ્ય ઉકેલ સૂચવશે.'
   },
   'How long does it take to get a dental crown or bridge?': {
     question: 'ડેન્ટલ ક્રાઉન અથવા બ્રિજ લગાવવામાં કેટલો સમય લાગે છે?',
@@ -417,7 +417,7 @@ export const smileMakeoverFaqs: ServiceFaq[] = [
     id: 'smile-faq-7',
     service_id: 'smile-makeover',
     question: 'How do I choose between different treatment routes?',
-    answer: 'Our clinical team will help you compare options like veneers, whitening, composite bonding, or aligners to find the best route for your specific aesthetic goals and dental structure.',
+    answer: 'Our clinical team will help you compare options like veneers, whitening, composite bonding, or aligners to find the right route for your specific aesthetic goals and dental structure.',
     display_order: 70
   }
 ];
@@ -455,7 +455,7 @@ export const crownsBridgesFaqs: ServiceFaq[] = [
     id: 'crowns-faq-5',
     service_id: 'crowns-bridges',
     question: 'How do I decide between a dental bridge and a dental implant for a missing tooth?',
-    answer: 'A dental bridge is a fixed solution that uses adjacent supporting teeth to span the missing gap in just 2 visits without surgery. A dental implant replaces the missing tooth root independently without altering adjacent teeth. Your dentist will evaluate your oral condition and bone support to recommend the best solution.',
+    answer: 'A dental bridge is a fixed solution that uses adjacent supporting teeth to span the missing gap in just 2 visits without surgery. A dental implant replaces the missing tooth root independently without altering adjacent teeth. Your dentist will evaluate your oral condition and bone support to recommend the most suitable solution.',
     display_order: 50
   },
   {
@@ -589,7 +589,7 @@ export const PEDIATRIC_DENTISTRY_FAQS_GU: Record<string, { question: string; ans
   },
   'How much does Pediatric Dentistry treatment cost?': {
     question: 'પીડિયાટ્રિક ડેન્ટિસ્ટ્રી સારવારનો કેટલો ખર્ચ થાય છે?',
-    answer: 'માતા-પિતાના મનમાંથી શરૂઆતની આર્થિક ચિંતા દૂર કરવા માટે બાળકની પ્રથમ મુલાકાત અને ચેક-અપ સંપૂર્ણપણે મફત છે. ભવિષ્યની પ્રિવેન્ટિવ અથવા અન્ય ડેન્ટલ સારવાર માટે પારદર્શક કિંમતો જાણવા કૃપા કરીને અમારો સંપર્ક કરો, અમે તમારા બાળક માટે શ્રેષ્ઠ અને સચોટ પ્લાન જણાવીશું.'
+    answer: 'માતા-પિતાના મનમાંથી શરૂઆતની આર્થિક ચિંતા દૂર કરવા માટે બાળકની પ્રથમ મુલાકાત અને ચેક-અપ સંપૂર્ણપણે મફત છે. ભવિષ્યની પ્રિવેન્ટિવ અથવા અન્ય ડેન્ટલ સારવાર માટે પારદર્શક કિંમતો જાણવા કૃપા કરીને અમારો સંપર્ક કરો, અમે તમારા બાળક માટે યોગ્ય અને સ્પષ્ટ પ્લાન જણાવીશું.'
   },
   'When is treatment under general anaesthesia considered?': {
     question: 'જનરલ એનેસ્થેશિયા (GA) હેઠળ સારવાર ક્યારે ગણતરીમાં લેવામાં આવે છે?',
