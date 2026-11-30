@@ -1848,7 +1848,7 @@ export default function ServiceDetail({
                         <>
                           <div className="space-y-3">
                             <span className="inline-flex items-center gap-1.5 text-[11px] font-black text-[#0D9488] uppercase tracking-widest px-3 py-1 bg-teal-50 rounded-full border border-teal-100/50">
-                              પીડારહિત સિંગલ સિટિંગ રૂટ કેનલ નિષ્ણાત
+                              આરામદાયક સિંગલ સિટિંગ રૂટ કેનલ નિષ્ણાત
                             </span>
                             
                             <h1 className="font-sans font-black text-3xl sm:text-4xl md:text-5xl lg:text-[2.75rem] text-[#081C3A] tracking-tight leading-[1.15]">
@@ -1857,7 +1857,7 @@ export default function ServiceDetail({
                           </div>
 
                           <p className="text-black text-sm sm:text-base md:text-lg font-semibold leading-relaxed">
-                            તમારા કુદરતી દાંતને બચાવો અને માત્ર એક જ મુલાકાતમાં ધબકારા સાથે થતા દાંતના દુખાવાથી આરામ મેળવો. અદ્યતન જાપાનીઝ રોટરી એન્ડો મોટર્સ, ડિજિટલ એપેક્સ લોકેટર્સ અને બાયોકોમ્પેટિબલ MTA સીલર્સની મદદથી અમારા નિષ્ણાત એન્ડોડોન્ટિસ્ટ ચોક્કસ, હળવી અને પીડારહિત રૂટ કેનલ સારવાર આપે છે.
+                            તમારા કુદરતી દાંતને બચાવો અને માત્ર એક જ મુલાકાતમાં ધબકારા સાથે થતા દાંતના દુખાવાથી આરામ મેળવો. અદ્યતન જાપાનીઝ રોટરી એન્ડો મોટર્સ, ડિજિટલ એપેક્સ લોકેટર્સ અને બાયોકોમ્પેટિબલ MTA સીલર્સની મદદથી અમારા નિષ્ણાત એન્ડોડોન્ટિસ્ટ ચોક્કસ અને આરામદાયક રૂટ કેનલ સારવાર આપે છે.
                           </p>
 
                           {/* PROOF BAR */}
@@ -1874,7 +1874,7 @@ export default function ServiceDetail({
                             <span className="hidden sm:inline text-slate-300 font-light">|</span>
                             <div className="flex items-center gap-2">
                               <CheckCircle2 className="h-4 w-4 text-[#0D9488] shrink-0" />
-                              <span className="text-xs font-black text-[#081C3A] tracking-tight">પીડારહિત RCT નિષ્ણાત</span>
+                              <span className="text-xs font-black text-[#081C3A] tracking-tight">આરામદાયક RCT નિષ્ણાત</span>
                             </div>
                           </div>
 
@@ -1906,7 +1906,7 @@ export default function ServiceDetail({
                         <>
                           <div className="space-y-3">
                             <span className="inline-flex items-center gap-1.5 text-[11px] font-black text-[#0D9488] uppercase tracking-widest px-3 py-1 bg-teal-50 rounded-full border border-teal-100/50">
-                              Painless Single Sitting Root Canal Specialist
+                              Comfortable Single Sitting Root Canal Specialist
                             </span>
                             
                             <h1 className="font-sans font-black text-3xl sm:text-4xl md:text-5xl lg:text-[2.75rem] text-[#081C3A] tracking-tight leading-[1.15]">
@@ -1915,7 +1915,7 @@ export default function ServiceDetail({
                           </div>
 
                           <p className="text-slate-600 text-sm sm:text-base md:text-lg font-medium leading-relaxed">
-                            Save your natural tooth and resolve throbbing toothaches comfortably in just one visit. Using advanced Japanese rotary endo motors, digital apex locators, and biocompatible MTA sealers, our specialist endodontists provide precise, gentle, and painless root canal treatments.
+                            Save your natural tooth and resolve throbbing toothaches comfortably in just one visit. Using advanced Japanese rotary endo motors, digital apex locators, and biocompatible MTA sealers, our specialist endodontists provide precise, gentle, and comfortable root canal treatments.
                           </p>
 
                           {/* PROOF BAR */}
@@ -1932,7 +1932,7 @@ export default function ServiceDetail({
                             <span className="hidden sm:inline text-slate-300 font-light">|</span>
                             <div className="flex items-center gap-2">
                               <CheckCircle2 className="h-4 w-4 text-[#0D9488] shrink-0" />
-                              <span className="text-xs font-black text-[#081C3A] tracking-tight">Painless RCT Specialist</span>
+                              <span className="text-xs font-black text-[#081C3A] tracking-tight">Comfortable RCT Specialist</span>
                             </div>
                           </div>
 
