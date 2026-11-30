@@ -44,12 +44,12 @@ const SERVICES_HUB_DATA: ServiceCardMeta[] = [
     slug: 'dental-implants',
     enTitle: 'Dental Implants',
     guTitle: 'ડેન્ટલ ઇમ્પ્લાન્ટ્સ (કાયમી ફિક્સ દાંત)',
-    enDesc: 'Permanent titanium tooth replacements designed with computer-guided 3D precision for natural chewing and lifetime stability.',
+    enDesc: 'Titanium tooth replacements designed with computer-guided 3D precision for natural chewing and long-term stability.',
     guDesc: 'ગુમ થયેલા દાંત માટે આધુનિક 3D કમ્પ્યુટર-ગાઇડેડ ટાઇટેનિયમ ડેન્ટલ ઇમ્પ્લાન્ટ્સ, જે કુદરતી દાંત જેવી મજબૂતી અને આજીવન સ્થિરતા આપે છે.',
     badgeEn: 'Specialized Care',
     badgeGu: 'સ્પેશિયાલિટી સારવાર',
     image: 'https://wmgzhqtqmnddfjykaykm.supabase.co/storage/v1/object/public/media/f1b95c7d-29d3-403a-9f81-bd443a86e362/1786450851786_qnipnf0s.webp',
-    highlightsEn: ['16,000+ Successful Implants', 'Fixed Teeth in 1 Week', 'Permanent Lifetime Solution'],
+    highlightsEn: ['16,000+ Implant Placements', 'Fixed Teeth in 1 Week', 'Long-Term Tooth Replacement'],
     highlightsGu: ['16,000+ સફળ ઇમ્પ્લાન્ટ્સ', '૧ અઠવાડિયામાં ફિક્સ દાંત', 'આજીવન કાયમી સોલ્યુશન']
   },
   {
@@ -61,7 +61,7 @@ const SERVICES_HUB_DATA: ServiceCardMeta[] = [
     badgeEn: 'Digital Orthodontics',
     badgeGu: 'ડિજિટલ ઓર્થોડોન્ટિક્સ',
     image: 'https://wmgzhqtqmnddfjykaykm.supabase.co/storage/v1/object/public/media/f1b95c7d-29d3-403a-9f81-bd443a86e362/1784407659917_xj46d3vp.webp',
-    highlightsEn: ['100% Virtually Invisible', 'Removable & Comfortable', 'Digitally Planned Results'],
+    highlightsEn: ['Virtually Invisible', 'Removable & Comfortable', 'Digitally Planned Results'],
     highlightsGu: ['૧૦૦% અદ્રશ્ય અને પારદર્શક', 'સરળતાથી કાઢી શકાય તેવા', 'ડિજિટલ 3D પ્લાનિંગ']
   },
   {
@@ -73,7 +73,7 @@ const SERVICES_HUB_DATA: ServiceCardMeta[] = [
     badgeEn: 'Gentle Child Care',
     badgeGu: 'બાળકો માટે વિશેષ કેર',
     image: 'https://wmgzhqtqmnddfjykaykm.supabase.co/storage/v1/object/public/media/f1b95c7d-29d3-403a-9f81-bd443a86e362/1784407803817_fd94jnkr.webp',
-    highlightsEn: ['Child-Friendly Setup', 'Preventive Fluoride Care', 'Painless Cavity Repair'],
+    highlightsEn: ['Child-Friendly Setup', 'Preventive Fluoride Care', 'Comfortable Cavity Repair'],
     highlightsGu: ['બાળ-મિત્ર વાતાવરણ', 'પ્રિવેન્ટિવ ફ્લોરાઈડ કેર', 'પીડારહિત કેવિટી રિપેર']
   },
   {
@@ -128,9 +128,9 @@ const SERVICES_HUB_DATA: ServiceCardMeta[] = [
     slug: 'root-canal-treatment',
     enTitle: 'Single Sitting Root Canal Treatment',
     guTitle: 'સિંગલ સીટિંગ રૂટ કેનાલ ટ્રીટમેન્ટ (RCT)',
-    enDesc: 'Comfortable, single-visit painless root canal therapy using Japanese rotary endomotors, apex locators, and biocompatible sealers.',
+    enDesc: 'Comfortable, single-visit root canal therapy using Japanese rotary endomotors, apex locators, and biocompatible sealers.',
     guDesc: 'માત્ર ૧ જ મુલાકાતમાં દુખાવા વગરની આધુનિક સિંગલ-સિટિંગ રૂટ કેનાલ સારવાર. તમારા કુદરતી દાંતને બચાવવાનો શ્રેષ્ઠ ઉપાય.',
-    badgeEn: 'Painless RCT',
+    badgeEn: 'Comfortable RCT',
     badgeGu: 'પીડારહિત રૂટ કેનાલ',
     image: 'https://wmgzhqtqmnddfjykaykm.supabase.co/storage/v1/object/public/media/f1b95c7d-29d3-403a-9f81-bd443a86e362/1786450901463_tvoinbyq.jpg',
     highlightsEn: ['Single Sitting Completion', 'Made in Japan Endo Motor', 'Saves Natural Tooth'],
@@ -150,14 +150,14 @@ const SERVICES_HUB_DATA: ServiceCardMeta[] = [
   },
   {
     slug: 'wisdom-tooth-surgery',
-    enTitle: 'Painless Wisdom Tooth Surgery',
+    enTitle: 'Wisdom Tooth Surgery',
     guTitle: 'પેઇનલેસ વિઝડમ ટૂથ સર્જરી (ડાઢ કઢાવવી)',
     enDesc: 'Minimally invasive surgical removal of impacted or painful wisdom teeth using specialized micromotor units for rapid post-op healing.',
     guDesc: 'દુખાવો કરતી કે અંદર ફસાયેલી ડાઢને આધુનિક માઇક્રોમોટર પદ્ધતિથી કોઈપણ પીડા વગર સુરક્ષિત રીતે દૂર કરવી.',
     badgeEn: 'Oral Surgery',
     badgeGu: 'ઓરલ સર્જરી',
     image: 'https://wmgzhqtqmnddfjykaykm.supabase.co/storage/v1/object/public/media/f1b95c7d-29d3-403a-9f81-bd443a86e362/1784407897064_5jan06j9.webp',
-    highlightsEn: ['Painless Local Anesthesia', 'Minimally Invasive', 'Fast Post-Op Recovery'],
+    highlightsEn: ['Comfortable Local Anesthesia', 'Minimally Invasive', 'Fast Post-Op Recovery'],
     highlightsGu: ['સંપૂર્ણ લોકલ એનેસ્થેસિયા', 'મિનિમલી ઇન્વેસિવ', 'ઝડપી રિકવરી']
   },
   {
@@ -251,7 +251,7 @@ export default function Services({
         <p className="text-slate-600 font-medium text-sm sm:text-base lg:text-lg max-w-2xl mx-auto leading-relaxed">
           {language === 'gu'
             ? 'પટેલ ડેન્ટલ હોસ્પિટલમાં આધુનિક 3D CBCT ટેકનોલોજી, અમેરિકન ઇમ્પ્લાન્ટ્સ અને પીડારહિત પ્રોટોકોલ સાથે સર્વોચ્ચ ગુણવત્તાવાળી સારવાર ઉપલબ્ધ છે.'
-            : 'Explore world-class dental care at Patel Dental Hospital. From computer-guided dental implants to clear aligners and painless root canals, our specialists deliver lasting smiles.'}
+            : 'Explore advanced dental care at Patel Dental Hospital. From computer-guided dental implants to clear aligners and comfortable root canals, our specialists deliver natural-looking smiles.'}
         </p>
 
         {/* Feature Badges Strip */}

@@ -299,11 +299,11 @@ export const RootCanalView: React.FC<RootCanalViewProps> = ({
                               <td className="p-4 sm:p-5 font-semibold text-slate-900 bg-teal-50/30 border-x border-teal-100">
                                 <div className="flex items-start gap-2">
                                   <CheckCircle2 className="h-4 w-4 text-[#0D9488] shrink-0 mt-0.5" />
-                                  <span>{language === 'gu' ? "100% કુદરતી બાઇટ અને સપોર્ટ પુનઃસ્થાપિત" : "100% natural bite & support restored"}</span>
+                                  <span>{language === 'gu' ? "100% કુદરતી બાઇટ અને સપોર્ટ પુનઃસ્થાપિત" : "Natural bite & support restored"}</span>
                                 </div>
                               </td>
                               <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-600'}`}>
-                                {language === 'gu' ? "ફાઇનલ ક્રાઉન મૂક્યા પછી 100% પુનઃસ્થાપિત" : "100% restored after final crown placement"}
+                                {language === 'gu' ? "ફાઇનલ ક્રાઉન મૂક્યા પછી 100% પુનઃસ્થાપિત" : "Chewing function restored after final crown placement"}
                               </td>
                               <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-600'}`}>
                                 {language === 'gu' ? "ચાવવાની ક્ષમતાનું કાયમી નુકસાન; આસપાસના દાંત ખસી શકે છે" : "Permanent chewing loss; neighboring teeth shift"}
@@ -592,7 +592,7 @@ export const RootCanalView: React.FC<RootCanalViewProps> = ({
                         {language === 'gu' ? "તમારા કુદરતી દાંતને બચાવવા માટે અમારું આશ્વાસન" : "Our Reassurance to Save Your Natural Tooth"}
                       </h2>
                       <p className={`text-sm sm:text-base max-w-2xl mx-auto leading-relaxed text-center font-sans ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-600 font-medium'}`}>
-                        {language === 'gu' ? "ગંભીર દાંતના દુખાવાની સારવાર કરાવવી એ એક મહત્વપૂર્ણ નિર્ણય છે. અમે સંપૂર્ણ ક્લિનિકલ સ્પષ્ટતા, આરામદાયક આધુનિક એનેસ્થેસિયા અને પ્રામાણિક ભલામણો પ્રદાન કરીએ છીએ જેથી તમે 100% નિશ્ચિંત અનુભવો." : "Treating a severe toothache is an important choice. We provide absolute clinical clarity, comfortable modern anesthesia, and honest recommendations so you feel 100% secure."}
+                        {language === 'gu' ? "ગંભીર દાંતના દુખાવાની સારવાર કરાવવી એ એક મહત્વપૂર્ણ નિર્ણય છે. અમે સંપૂર્ણ ક્લિનિકલ સ્પષ્ટતા, આરામદાયક આધુનિક એનેસ્થેસિયા અને પ્રામાણિક ભલામણો પ્રદાન કરીએ છીએ જેથી તમે 100% નિશ્ચિંત અનુભવો." : "Treating a severe toothache is an important choice. We provide clear clinical guidance, comfortable modern anesthesia, and honest recommendations so you can feel confident."}
                       </p>
                       <div className="h-1 w-12 bg-[#0D9488] rounded-full mx-auto mt-3.5" />
                     </div>
@@ -602,10 +602,10 @@ export const RootCanalView: React.FC<RootCanalViewProps> = ({
                       <div className="relative bg-white border border-[#E8EEF5] rounded-[22px] p-6 sm:p-8 shadow-[0_12px_35px_rgba(15,23,42,0.08)] hover:shadow-[0_24px_60px_rgba(15,23,42,0.12)] hover:border-[#14B8A6] transition-all duration-300 group hover:-translate-y-1.5 flex flex-col h-full text-left overflow-hidden">
                         <div className="absolute left-0 top-6 bottom-6 sm:top-[32px] sm:bottom-[32px] w-[4px] rounded-r-[4px] bg-gradient-to-b from-[#14B8A6] to-[#06B6D4]" />
                         <h3 className="font-sans font-bold text-[#081C3A] text-lg sm:text-xl tracking-tight mb-2 sm:mb-3 leading-tight">
-                          {language === 'gu' ? "પીડારહિત સારવાર પ્રોટોકોલ" : "Painless Treatment Protocol"}
+                          {language === 'gu' ? "પીડારહિત સારવાર પ્રોટોકોલ" : "Comfort-Focused Treatment Protocol"}
                         </h3>
                         <p className={`text-xs sm:text-sm leading-relaxed flex-1 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-[#475569] font-medium'}`}>
-                          {language === 'gu' ? "તમારી રૂટ કેનલ સારવાર સંપૂર્ણપણે આરામદાયક અને પીડારહિત રહે તે માટે અમે કમ્પ્યુટરાઇઝ્ડ લોકલ એનેસ્થેસિયા, બારીક સોય અને વિશિષ્ટ એન્ડોડોન્ટિક કૂલિંગ ઇરિગેશનનો ઉપયોગ કરીએ છીએ." : "We utilize computerized local anesthesia, fine needles, and specialized endodontic cooling irrigation to ensure your root canal treatment is completely comfortable and pain-free."}
+                          {language === 'gu' ? "તમારી રૂટ કેનલ સારવાર સંપૂર્ણપણે આરામદાયક અને પીડારહિત રહે તે માટે અમે કમ્પ્યુટરાઇઝ્ડ લોકલ એનેસ્થેસિયા, બારીક સોય અને વિશિષ્ટ એન્ડોડોન્ટિક કૂલિંગ ઇરિગેશનનો ઉપયોગ કરીએ છીએ." : "We utilize computerized local anesthesia, fine needles, and specialized endodontic cooling irrigation to help keep your root canal treatment comfortable."}
                         </p>
                       </div>
 
@@ -683,10 +683,10 @@ export const RootCanalView: React.FC<RootCanalViewProps> = ({
                       <div className="relative bg-white border border-[#E8EEF5] rounded-[22px] p-6 sm:p-7 shadow-[0_12px_35px_rgba(15,23,42,0.08)] hover:shadow-[0_24px_60px_rgba(15,23,42,0.12)] hover:border-[#14B8A6] transition-all duration-300 group hover:-translate-y-1.5 flex flex-col h-full text-left overflow-hidden">
                         <div className="absolute left-0 top-6 bottom-6 sm:top-[28px] sm:bottom-[28px] w-[4px] rounded-r-[4px] bg-gradient-to-b from-[#14B8A6] to-[#06B6D4]" />
                         <h3 className="font-sans font-bold text-[#081C3A] text-lg sm:text-xl tracking-tight mb-2 sm:mb-3 leading-tight">
-                          {language === 'gu' ? "હળવી અને પીડારહિત સારવાર" : "Gentle & Painless Care"}
+                          {language === 'gu' ? "હળવી અને પીડારહિત સારવાર" : "Gentle & Comfortable Care"}
                         </h3>
                         <p className={`text-xs sm:text-sm leading-relaxed flex-1 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-[#475569] font-medium'}`}>
-                          {language === 'gu' ? "અસરકારક લોકલ એનેસ્થેસિયા અને હળવી સારવાર પદ્ધતિઓથી તમે સમગ્ર સારવાર દરમિયાન સંપૂર્ણપણે આરામદાયક અને પીડારહિત રહો છો." : "Profound local anaesthesia and gentle treatment techniques ensure you remain completely relaxed and pain-free throughout."}
+                          {language === 'gu' ? "અસરકારક લોકલ એનેસ્થેસિયા અને હળવી સારવાર પદ્ધતિઓથી તમે સમગ્ર સારવાર દરમિયાન સંપૂર્ણપણે આરામદાયક અને પીડારહિત રહો છો." : "Effective local anaesthesia and gentle treatment techniques help you stay relaxed and comfortable throughout."}
                         </p>
                       </div>
 
@@ -708,7 +708,7 @@ export const RootCanalView: React.FC<RootCanalViewProps> = ({
                           {language === 'gu' ? "કાયમી ક્રાઉન રિસ્ટોરેશન" : "Permanent Crown Restoration"}
                         </h3>
                         <p className={`text-xs sm:text-sm leading-relaxed flex-1 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-[#475569] font-medium'}`}>
-                          {language === 'gu' ? "હાઇ-સ્ટ્રેન્થ કસ્ટમ ઝિર્કોનિયા અથવા સિરામિક ક્રાઉન સારવાર કરાયેલા દાંતને ફ્રેક્ચરથી સુરક્ષિત કરે છે અને 100% કુદરતી ચાવવાની શક્તિ પુનઃસ્થાપિત કરે છે." : "High-strength custom zirconia or ceramic crowns protect the treated tooth against fractures and restore 100% natural chewing strength."}
+                          {language === 'gu' ? "હાઇ-સ્ટ્રેન્થ કસ્ટમ ઝિર્કોનિયા અથવા સિરામિક ક્રાઉન સારવાર કરાયેલા દાંતને ફ્રેક્ચરથી સુરક્ષિત કરે છે અને 100% કુદરતી ચાવવાની શક્તિ પુનઃસ્થાપિત કરે છે." : "High-strength custom zirconia or ceramic crowns protect the treated tooth against fractures and help restore natural chewing function."}
                         </p>
                       </div>
                     </div>
@@ -731,7 +731,7 @@ export const RootCanalView: React.FC<RootCanalViewProps> = ({
                         {language === 'gu' ? "અદ્યતન એન્ડોડોન્ટિક ટેક્નોલોજી" : "ADVANCED ENDODONTIC TECHNOLOGY"}
                       </span>
                       <h2 className="font-sans font-black text-2xl sm:text-3xl lg:text-4xl text-[#081C3A] tracking-tight leading-tight text-center">
-                        {language === 'gu' ? "પીડારહિત અને ચોકસાઇભરી રૂટ કેનલ માટે ડિઝાઇન કરાયેલી પ્રિસિઝન ટેક્નોલોજી" : "Precision Technology Designed for Painless, Accurate Root Canals"}
+                        {language === 'gu' ? "પીડારહિત અને ચોકસાઇભરી રૂટ કેનલ માટે ડિઝાઇન કરાયેલી પ્રિસિઝન ટેક્નોલોજી" : "Precision Technology Designed for Comfortable, Accurate Root Canals"}
                       </h2>
                       <p className={`text-sm sm:text-base max-w-2xl mx-auto leading-relaxed text-center font-sans ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-600 font-medium'}`}>
                         {language === 'gu' ? "અમારા આધુનિક એન્ડોડોન્ટિક સાધનો ઝડપી, વધુ સુરક્ષિત અને વધુ સંપૂર્ણ કેનલ ડિસઇન્ફેક્શનને સક્ષમ બનાવે છે, જેથી તમારા કુદરતી દાંતને લાંબા ગાળાના અનુમાનિત પરિણામો સાથે બચાવી શકાય." : "Our modern endodontic equipment enables faster, safer, and more thorough canal disinfection to save your natural tooth with predictable long-term results."}
