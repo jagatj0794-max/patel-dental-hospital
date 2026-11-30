@@ -669,7 +669,7 @@ export const DEFAULT_SERVICES: Service[] = [
         id: 'aligners-step-1',
         phase: 'Step 1',
         title: 'Comprehensive Examination & Scans',
-        description: 'When you visit Patel Dental Hospital, one of the best dental hospitals in Rajkot, Gujarat, our team examines you and performs:\n• CBCT Scan\n• Intraoral Scan\n• Clinical Examination\n• DSLR Face & Teeth Photography',
+        description: 'When you visit Patel Dental Hospital in Rajkot, Gujarat, our team examines you and performs:\n• CBCT Scan\n• Intraoral Scan\n• Clinical Examination\n• DSLR Face & Teeth Photography',
         display_order: 10
       },
       {
@@ -992,9 +992,9 @@ export const DEFAULT_SERVICES: Service[] = [
     id: 'whitening-srv',
     slug: 'teeth-whitening',
     title: 'Teeth Whitening',
-    short_description: 'Teeth whitening means a variety of procedures are used to whiten your natural teeth at Best Dental Care of Gujarat, India – Patel Dental Hospital.\n\nScaling, polishing, bleaching, and ultraviolet therapy are used for teeth whitening.\n\nThis is one of the easiest, safest, and most affordable ways to whiten your teeth.',
-    hero_description: 'Teeth whitening means a variety of procedures are used to whiten your natural teeth at Best Dental Care of Gujarat, India – Patel Dental Hospital.\n\nScaling, polishing, bleaching, and ultraviolet therapy are used for teeth whitening.\n\nThis is one of the easiest, safest, and most affordable ways to whiten your teeth.',
-    description: 'Teeth whitening means a variety of procedures are used to whiten your natural teeth at Best Dental Care of Gujarat, India – Patel Dental Hospital.\n\nScaling, polishing, bleaching, and ultraviolet therapy are used for teeth whitening.\n\nThis is one of the easiest, safest, and most affordable ways to whiten your teeth.',
+    short_description: 'Teeth whitening means a variety of procedures are used to whiten your natural teeth at Patel Dental Hospital, Rajkot, Gujarat, India.\n\nScaling, polishing, bleaching, and ultraviolet therapy are used for teeth whitening.\n\nThis is a simple and affordable way to whiten your teeth.',
+    hero_description: 'Teeth whitening means a variety of procedures are used to whiten your natural teeth at Patel Dental Hospital, Rajkot, Gujarat, India.\n\nScaling, polishing, bleaching, and ultraviolet therapy are used for teeth whitening.\n\nThis is a simple and affordable way to whiten your teeth.',
+    description: 'Teeth whitening means a variety of procedures are used to whiten your natural teeth at Patel Dental Hospital, Rajkot, Gujarat, India.\n\nScaling, polishing, bleaching, and ultraviolet therapy are used for teeth whitening.\n\nThis is a simple and affordable way to whiten your teeth.',
     intro_title: 'What is Teeth Whitening?',
     hero_image: 'https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?q=80&w=600',
     icon: 'Sparkles',
@@ -1436,7 +1436,7 @@ export const DEFAULT_SERVICES: Service[] = [
       }
     ],
     marketing_config: {
-      green_highlight_line: 'Painless and Quick Wisdom Tooth Removal Surgery',
+      green_highlight_line: 'Comfortable and Quick Wisdom Tooth Removal Surgery',
       process_section_title: 'Wisdom Tooth Surgery Treatment Planning',
       candidate_section_title: 'Advanced Surgical Technology',
       candidate_items: [
@@ -3741,7 +3741,7 @@ export const DEFAULT_SERVICE_FAQS: ServiceFaq[] = [
     id: 'faq-rct-1',
     service_id: 'rct',
     question: 'Is a root canal painful?',
-    answer: 'With modern micro-endodontic rotary files and advanced local anesthetics, a root canal is as painless and comfortable as getting a standard dental filling. The procedure actually relieves the intense pain caused by the tooth infection.',
+    answer: 'With modern micro-endodontic rotary files and advanced local anesthetics, a root canal is usually as comfortable as getting a standard dental filling. The procedure actually relieves the intense pain caused by the tooth infection.',
     display_order: 1
   },
   {
@@ -3796,7 +3796,7 @@ export const DEFAULT_SERVICE_FAQS: ServiceFaq[] = [
     id: 'faq-kids-2',
     service_id: 'kids',
     question: 'What are dental sealants and are they safe?',
-    answer: 'Yes, sealants are 100% safe. They are thin, protective plastic coatings applied to the chewing surfaces of the back molars. They act as a barrier to prevent food debris and bacteria from causing cavities.',
+    answer: 'Yes, sealants are a safe and widely used preventive treatment. They are thin, protective plastic coatings applied to the chewing surfaces of the back molars. They act as a barrier to prevent food debris and bacteria from causing cavities.',
     display_order: 2
   }
 ];
