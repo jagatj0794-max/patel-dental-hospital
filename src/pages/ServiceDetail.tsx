@@ -96,7 +96,7 @@ export const FeaturedTreatmentVideo: React.FC<FeaturedTreatmentVideoProps> = ({
     ? mConfig.featured_video_bullets 
     : [
         'Advanced state-of-the-art procedure methods',
-        'Minimally invasive and pain-free techniques',
+        'Minimally invasive and comfortable techniques',
         'Expert clinical execution and diagnostic precision'
       ];
   const ctaText = mConfig.featured_video_cta_text || 'Schedule A Consultation';
@@ -947,8 +947,8 @@ export default function ServiceDetail({
     if (!service) {
       return {
         title: 'Advanced Dental Care & Treatment in Rajkot | Patel Dental Hospital',
-        description: 'Patel Dental Hospital offers state-of-the-art dental care in Rajkot, Gujarat. Painless implants, smile makeovers, root canals, braces, and full mouth rehabilitation.',
-        keywords: 'Best Dental Hospital in Rajkot, Dental Clinic in Rajkot, Dentist in Rajkot',
+        description: 'Patel Dental Hospital offers state-of-the-art dental care in Rajkot, Gujarat. Dental implants, smile makeovers, root canals, braces, and full mouth rehabilitation.',
+        keywords: 'Dental Hospital in Rajkot, Dental Clinic in Rajkot, Dentist in Rajkot',
         ogImage: undefined,
         canonicalUrl: undefined,
         schema: undefined
@@ -2714,7 +2714,7 @@ export default function ServiceDetail({
                     </div>
                     <div className="flex items-center gap-2.5 text-xs text-slate-600 font-semibold">
                       <CheckCircle2 className="h-4 w-4 text-[#0D9488]" />
-                      Painless Sedation Therapy
+                      Comfortable Sedation Therapy
                     </div>
                     <div className="flex items-center gap-2.5 text-xs text-slate-600 font-semibold">
                       <CheckCircle2 className="h-4 w-4 text-[#0D9488]" />
@@ -3740,7 +3740,7 @@ export default function ServiceDetail({
               title: language === 'gu' ? 'વિઝડમ ટૂથ સર્જરી' : 'Wisdom Tooth Surgery',
               description: language === 'gu'
                 ? 'મેક્સિલોફેશિયલ સર્જન દ્વારા દર્દ વગર ઝડપી અને સુરક્ષિત રીતે ડહાપણની દાઢ કાઢવાની આધુનિક સારવાર.'
-                : 'Comfortable, painless, and precise wisdom tooth removal surgery performed by specialized maxillofacial surgeons.',
+                : 'Comfortable and precise wisdom tooth removal surgery performed by specialized maxillofacial surgeons.',
               image: getServiceHeroImage('wisdom-tooth-surgery')
             }
           ];
@@ -4886,7 +4886,7 @@ export default function ServiceDetail({
                     {seoHeadings.bottomCta}
                   </h2>
                   <p className="text-slate-500 text-xs sm:text-sm leading-relaxed">
-                    {mConfig.bottom_cta_description || `Book a pain-free diagnostic consultation with our specialists in Rajkot. Experience high-end treatment tailored exactly to your clinical expectations.`}
+                    {mConfig.bottom_cta_description || `Book a diagnostic consultation with our specialists in Rajkot. Experience high-end treatment tailored exactly to your clinical expectations.`}
                   </p>
                 </div>
 
@@ -5091,7 +5091,7 @@ export default function ServiceDetail({
                     language={language}
                     badge={language === 'gu' ? "સર્જિકલ ટીમ" : undefined}
                     heading={language === 'gu' ? "ડૉ. વિપુલ પટેલ અને ડૉ. કિંજલ પટેલના નેતૃત્વ હેઠળ" : undefined}
-                    description={language === 'gu' ? "અમારા સિનિયર ઇમ્પ્લાન્ટોલોજિસ્ટ્સ USA-આધારિત અદ્યતન તાલીમ અને ફેલોશિપ-માન્ય નિષ્ણાત અનુભવને જોડીને તમારી ચોક્કસ અને પીડારહિત ડેન્ટલ ઇમ્પ્લાન્ટ સર્જરીનું આયોજન અને અમલીકરણ કરે છે." : undefined}
+                    description={language === 'gu' ? "અમારા સિનિયર ઇમ્પ્લાન્ટોલોજિસ્ટ્સ USA-આધારિત અદ્યતન તાલીમ અને ફેલોશિપ-માન્ય નિષ્ણાત અનુભવને જોડીને તમારી ચોક્કસ અને આરામદાયક ડેન્ટલ ઇમ્પ્લાન્ટ સર્જરીનું આયોજન અને અમલીકરણ કરે છે." : undefined}
                     drVipulName={language === 'gu' ? "Dr. Vipul Patel" : undefined}
                     drKinjalName={language === 'gu' ? "Dr. Kinjal Patel" : undefined}
                     drVipulExp={language === 'gu' ? "14+ વર્ષનો અનુભવ, 16,000 સફળ ઇમ્પ્લાન્ટ્સ અને 800 ફિક્સ્ડ ડેન્ચર્સ સાથે" : undefined}
@@ -5679,7 +5679,7 @@ export default function ServiceDetail({
                         </h3>
                         <p className={`text-xs sm:text-sm leading-relaxed flex-1 ${language === 'gu' ? 'text-[#1E3A5F] font-semibold' : 'text-[#475569] font-medium'}`}>
                           {language === 'gu'
-                            ? "દરેક ક્રાઉન અને બ્રિજ તમારા કુદરતી બાઇટ સાથે સુમેળ સાધવા માટે કસ્ટમાઇઝ કરવામાં આવે છે, જે શ્રેષ્ઠ ચાવવાની સુવિધા, જડબાના જોડાણનું સંરેખણ અને લાંબા ગાળાની ટકાઉપણું સુનિશ્ચિત કરે છે."
+                            ? "દરેક ક્રાઉન અને બ્રિજ તમારા કુદરતી બાઇટ સાથે સુમેળ સાધવા માટે કસ્ટમાઇઝ કરવામાં આવે છે, જે યોગ્ય ચાવવાની સુવિધા, જડબાના જોડાણનું સંરેખણ અને લાંબા ગાળાની ટકાઉપણામાં મદદ કરે છે."
                             : "Every crown and bridge is customized to harmonize with your natural bite dynamics, ensuring optimal chewing comfort, joint alignment, and long-term durability."}
                         </p>
                       </div>
@@ -5750,7 +5750,7 @@ export default function ServiceDetail({
                         </h3>
                         <p className={`text-xs sm:text-sm leading-relaxed flex-1 ${language === 'gu' ? 'text-[#1E3A5F] font-semibold' : 'text-[#475569] font-medium'}`}>
                           {language === 'gu'
-                            ? "ફુલ-કોન્ટૂર મેડિકલ-ગ્રેડ ઝિર્કોનિયા પોર્સેલેઇન ચિપિંગ અથવા મેટલ દેખાવાના જોખમ વિના ભારે ચાવવાના મોલર્સ માટે શ્રેષ્ઠ ફ્રેક્ચર પ્રતિકાર પૂરો પાડે છે."
+                            ? "ફુલ-કોન્ટૂર મેડિકલ-ગ્રેડ ઝિર્કોનિયા પોર્સેલેઇન ચિપિંગ અથવા મેટલ દેખાવાના જોખમ વિના ભારે ચાવવાના મોલર્સ માટે મજબૂત ફ્રેક્ચર પ્રતિકાર પૂરો પાડે છે."
                             : "Full-contour medical-grade zirconia provides superior fracture resistance for heavy chewing molars without the risk of porcelain chipping or metal exposure."}
                         </p>
                       </div>
