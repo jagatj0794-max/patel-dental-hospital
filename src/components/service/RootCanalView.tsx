@@ -411,7 +411,7 @@ export const RootCanalView: React.FC<RootCanalViewProps> = ({
                                 {language === 'gu' ? "આગળના દાંતની રૂટ કેનલ સારવાર" : "Front tooth Root Canal Treatment"}
                               </td>
                               <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/30 border-x border-teal-100">
-                                {language === 'gu' ? "કિંમત માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                                {language === 'gu' ? "₹3,000 થી શરૂ" : "₹3,000 onwards"}
                               </td>
                               <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-700 font-medium'}`}>
                                 {language === 'gu' ? "એક જ રૂટ ધરાવતા આગળના દાંત (ઇન્સાઇઝર્સ અને કેનાઇન્સ)" : "Single-rooted anterior teeth (incisors & canines)"}
@@ -455,7 +455,7 @@ export const RootCanalView: React.FC<RootCanalViewProps> = ({
                                 {language === 'gu' ? "ક્રાઉન" : "Crown"}
                               </td>
                               <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/30 border-x border-teal-100">
-                                {language === 'gu' ? "કિંમત માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                                {language === 'gu' ? "₹3,500 થી શરૂ" : "₹3,500 onwards"}
                               </td>
                               <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-700 font-medium'}`}>
                                 {language === 'gu' ? "રૂટ કેનલ સારવાર કરાયેલા દાંતનું લાંબા ગાળાનું રક્ષણ અને મજબૂતીકરણ" : "Long-term protection and reinforcement of root-treated teeth"}
