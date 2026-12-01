@@ -37,7 +37,7 @@ export default function Doctors({ openAppointmentModal, doctorsList }: DoctorsPr
 
   useSEO({
     title: 'Meet Our Specialist Doctors | Best Dentist in Rajkot',
-    description: 'Get treated by the best dentists in Rajkot. Meet our senior dental specialists, Dr. Vipul Patel and Dr. Kinjal Patel, at Patel Dental Hospital. Expert care in dental implants, RCT, and smile design.',
+    description: 'Meet our senior dental specialists, Dr. Vipul Patel and Dr. Kinjal Patel, at Patel Dental Hospital. Expert care in dental implants, RCT, and smile design.',
     keywords: 'Best Dentist in Rajkot, Dentist in Rajkot, Dental Surgeon in Rajkot, Dr Vipul Patel, Dr Kinjal Patel, Dental Specialist, Patel Dental Hospital Doctors, Dental Clinic in Rajkot',
     ogImage: drVipulPatelImg
   });
@@ -90,7 +90,7 @@ export default function Doctors({ openAppointmentModal, doctorsList }: DoctorsPr
           </h1>
           <div className="h-1.5 w-20 bg-gradient-to-r from-[#0ea5e9] to-[#0D9488] mx-auto rounded-full mt-3" />
           <p className="text-gray-500 font-sans text-sm sm:text-base max-w-2xl mx-auto leading-relaxed pt-2">
-            Meet our highly qualified senior dentists driving top clinical standards, strict sterile safety protocols, and advanced painless treatments at Patel Dental Hospital.
+            Meet our highly qualified senior dentists driving top clinical standards, strict sterile safety protocols, and advanced comfortable treatments at Patel Dental Hospital.
           </p>
         </div>
       </section>

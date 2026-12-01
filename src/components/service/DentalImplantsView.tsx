@@ -110,10 +110,10 @@ export const DentalImplantsView: React.FC<DentalImplantsViewProps> = ({
                         {/* Left accent line */}
                         <div className="absolute left-0 top-5 bottom-5 sm:top-[36px] sm:bottom-[36px] w-[4px] rounded-r-[4px] bg-gradient-to-b from-[#14B8A6] to-[#06B6D4]" />
                         <h3 className="font-sans font-bold text-[#081C3A] text-[20px] sm:text-[26px] tracking-tight mb-2 sm:mb-4 leading-tight">
-                          {language === 'gu' ? "તમારો દુખાવો કરતો ક્ષતિગ્રસ્ત દાંત બચાવી શકાય તેમ નથી અને તમને કાયમી ઉકેલ જોઈએ છે" : "You Have a Painful Damaged Tooth That Cannot Be Saved and You Want a Permanent Solution"}
+                          {language === 'gu' ? "તમારો દુખાવો કરતો ક્ષતિગ્રસ્ત દાંત બચાવી શકાય તેમ નથી અને તમને લાંબા ગાળાનો ઉકેલ જોઈએ છે" : "You Have a Painful Damaged Tooth That Cannot Be Saved and You Want a Long-Term Solution"}
                         </h3>
                         <p className={`${language === 'gu' ? 'text-[#000000] font-semibold' : 'text-[#475569] font-medium'} text-[15px] sm:text-[17px] leading-[1.6] sm:leading-[1.8] flex-1`}>
-                          {language === 'gu' ? "દુખાવો કરતો અને ગંભીર રીતે ક્ષતિગ્રસ્ત દાંત જો બચાવી શકાય તેમ ન હોય, તો તેને કાયમી દાંત બદલવાના ઉકેલથી બદલવાની જરૂર પડી શકે છે." : "A painful, severely damaged tooth that cannot be saved may need to be replaced with a permanent tooth replacement solution."}
+                          {language === 'gu' ? "દુખાવો કરતો અને ગંભીર રીતે ક્ષતિગ્રસ્ત દાંત જો બચાવી શકાય તેમ ન હોય, તો તેને લાંબા ગાળાના દાંત બદલવાના ઉકેલથી બદલવાની જરૂર પડી શકે છે." : "A painful, severely damaged tooth that cannot be saved may need to be replaced with a long-term tooth replacement solution."}
                         </p>
                       </div>
                     </div>
@@ -137,7 +137,7 @@ export const DentalImplantsView: React.FC<DentalImplantsViewProps> = ({
                       </h2>
                       <p className={`text-sm sm:text-base max-w-2xl mx-auto leading-relaxed text-center font-sans ${language === 'gu' ? 'text-[#000000] font-semibold' : 'text-slate-600 font-medium'}`}>
                         {language === 'gu' 
-                          ? "દાંત બદલવાના વિકલ્પોની સરખામણી કરીને સમજો કે ડેન્ટલ ઇમ્પ્લાન્ટ્સ ટકાઉપણું, જડબાના હાડકાના સ્વાસ્થ્ય અને કુદરતી આરામ માટે શ્રેષ્ઠ સ્તર કેવી રીતે પ્રદાન કરે છે."
+                          ? "દાંત બદલવાના વિકલ્પોની સરખામણી કરીને સમજો કે ડેન્ટલ ઇમ્પ્લાન્ટ્સ ટકાઉપણું, જડબાના હાડકાના સ્વાસ્થ્ય અને કુદરતી આરામ કેવી રીતે પ્રદાન કરે છે."
                           : "Compare tooth replacement options to understand why dental implants provide the highest standard of durability, jawbone health, and natural comfort."
                         }
                       </p>
@@ -203,8 +203,8 @@ export const DentalImplantsView: React.FC<DentalImplantsViewProps> = ({
                                   <CheckCircle2 className="h-4 w-4 text-[#0D9488] shrink-0 mt-0.5" />
                                   <span>
                                     {language === 'gu' 
-                                      ? "નિયમિત ડેન્ટલ હાઇજીન સાથે આજીવન કાયમી ઉકેલ" 
-                                      : "Lifetime permanent solution with routine dental hygiene"}
+                                      ? "નિયમિત ડેન્ટલ હાઇજીન સાથે લાંબા ગાળાનો ઉકેલ" 
+                                      : "Long-term solution with routine dental hygiene"}
                                   </span>
                                 </div>
                               </td>
@@ -253,8 +253,8 @@ export const DentalImplantsView: React.FC<DentalImplantsViewProps> = ({
                                   <CheckCircle2 className="h-4 w-4 text-[#0D9488] shrink-0 mt-0.5" />
                                   <span>
                                     {language === 'gu' 
-                                      ? "95%–100% કુદરતી કરડવાની શક્તિ; તમારા મનપસંદ તમામ ખોરાક ખાઈ શકો છો" 
-                                      : "95%-100% natural bite force; eat all your favorite foods"}
+                                      ? "કુદરતી કરડવાની શક્તિની નજીક; તમારા મનપસંદ મોટાભાગના ખોરાક ખાઈ શકો છો" 
+                                      : "Close to natural bite force; eat most of your favorite foods"}
                                   </span>
                                 </div>
                               </td>
@@ -278,8 +278,8 @@ export const DentalImplantsView: React.FC<DentalImplantsViewProps> = ({
                                   <CheckCircle2 className="h-4 w-4 text-[#0D9488] shrink-0 mt-0.5" />
                                   <span>
                                     {language === 'gu' 
-                                      ? "100% કાયમી રીતે સ્થિર; સરકતા નથી, ક્લિકિંગ થતું નથી અને એડહેસિવની જરૂર નથી" 
-                                      : "100% permanently fixed; no slipping, clicking, or adhesives"}
+                                      ? "જડબામાં મજબૂત રીતે સ્થિર; સરકતા નથી, ક્લિકિંગ થતું નથી અને એડહેસિવની જરૂર નથી" 
+                                      : "Firmly fixed in the jaw; no slipping, clicking, or adhesives"}
                                   </span>
                                 </div>
                               </td>

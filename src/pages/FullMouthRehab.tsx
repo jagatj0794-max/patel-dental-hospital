@@ -133,10 +133,10 @@ export default function FullMouthRehab({ setCurrentPage, openAppointmentModal }:
   // Specialist panel roles
   const specialistPanel = [
     { role: 'Oral Surgeon', description: 'Handles complex, precise bone preparation and strategic surgical extractions.' },
-    { role: 'Implantologist', description: 'Inserts premium biological titanium implants to act as permanent roots.' },
+    { role: 'Implantologist', description: 'Inserts premium biological titanium implants to act as artificial tooth roots.' },
     { role: 'Periodontist', description: 'Treats critical bone support levels and provides advanced laser therapy for pyorrhea.' },
     { role: 'Prosthodontist', description: 'Styles, designs, and secures the final high-strength zirconia prosthetic teeth.' },
-    { role: 'Endodontist', description: 'Saves natural tooth structures with painless single-sitting root canals.' }
+    { role: 'Endodontist', description: 'Saves natural tooth structures with comfortable root canal treatment.' }
   ];
 
   // 8 Treatment features
@@ -145,7 +145,7 @@ export default function FullMouthRehab({ setCurrentPage, openAppointmentModal }:
     { title: 'Root Canal Treatment', desc: 'Saves heavily infected teeth with advanced micro-endodontics.' },
     { title: 'Crowns & Bridges', desc: 'Restores multiple missing gaps with strong ceramic teeth bridges.' },
     { title: 'E-Max Veneers & Crowns', desc: 'Delivers ultimate light-reflecting glass-ceramic smile aesthetics.' },
-    { title: 'Dental Implants', desc: 'Provides lifetime stable foundation with titanium posts.' },
+    { title: 'Dental Implants', desc: 'Provides a stable, long-term foundation with titanium posts.' },
     { title: 'Wisdom Tooth Surgery', desc: 'Surgically resolves painful, impacted wisdom teeth gently.' },
     { title: 'Laser Gum Treatment', desc: 'Eradicates persistent pyorrhea bacteria without stitches or surgery.' },
     { title: 'Braces / Invisible Aligners', desc: 'Re-aligns crooked teeth into perfect functional coordinates.' }
@@ -190,7 +190,7 @@ export default function FullMouthRehab({ setCurrentPage, openAppointmentModal }:
     {
       id: 3,
       question: "Is the treatment painful?",
-      answer: "Not at all. Every phase of Full Mouth Rehabilitation at Patel Dental Hospital is performed under state-of-the-art computerized local anesthesia and modern painless protocols. We ensure absolute clinical comfort, using active sedation support for highly anxious patients."
+      answer: "Not at all. Every phase of Full Mouth Rehabilitation at Patel Dental Hospital is performed under state-of-the-art computerized local anesthesia and modern comfort-focused protocols. We focus on your clinical comfort, using active sedation support for highly anxious patients."
     },
     {
       id: 4,
@@ -200,7 +200,7 @@ export default function FullMouthRehab({ setCurrentPage, openAppointmentModal }:
     {
       id: 5,
       question: "Are the reconstructed teeth durable?",
-      answer: "Yes. We use premium, US FDA-approved high-performance materials such as Zirconia, E-Max glass ceramics, and biological titanium implants. Combined with Dr. Vipul Patel's precise planning, these restorations are designed to comfortably last a lifetime with standard oral hygiene."
+      answer: "Yes. We use premium, US FDA-approved high-performance materials such as Zirconia, E-Max glass ceramics, and biological titanium implants. Combined with Dr. Vipul Patel's precise planning, these restorations are designed to last for many years with standard oral hygiene."
     }
   ];
 
@@ -557,7 +557,7 @@ export default function FullMouthRehab({ setCurrentPage, openAppointmentModal }:
                   Implant-Supported Bridge Rehabilitation
                 </h3>
                 <p className="text-gray-500 font-sans text-xs leading-relaxed">
-                  Permanently addressing missing teeth gaps using computer-guided biological implant posts and high-strength custom ceramic bridges.
+                  Addressing missing teeth gaps using computer-guided biological implant posts and high-strength custom ceramic bridges.
                 </p>
               </div>
             </div>
@@ -610,9 +610,9 @@ export default function FullMouthRehab({ setCurrentPage, openAppointmentModal }:
           {/* Tooth Extraction Cases & Extra Info */}
           <div className="bg-[#FAFAFC] p-6 rounded-3xl border border-slate-100 max-w-3xl mx-auto text-center space-y-2.5">
             <span className="text-[10px] font-mono text-[#0D9488] uppercase tracking-widest font-bold">Clinical Extraction Cases</span>
-            <h4 className="font-display font-extrabold text-sm sm:text-base text-[#081C3A]">Painless Structural Tooth Extractions</h4>
+            <h4 className="font-display font-extrabold text-sm sm:text-base text-[#081C3A]">Comfortable Structural Tooth Extractions</h4>
             <p className="text-gray-500 font-sans text-xs leading-relaxed max-w-xl mx-auto">
-              In cases where teeth are fractured beyond salvaging, our panel oral surgeon performs fast, atraumatic, painless tooth extractions to prepare the bone structure for immediate dental implants.
+              In cases where teeth are fractured beyond salvaging, our panel oral surgeon performs fast, atraumatic, comfortable tooth extractions to prepare the bone structure for immediate dental implants.
             </p>
           </div>
 
@@ -932,7 +932,7 @@ export default function FullMouthRehab({ setCurrentPage, openAppointmentModal }:
               FAMDENT: Best Highly Commended Dental Hospital in India
             </span>
             <p className="text-slate-600 font-sans text-xs sm:text-sm font-medium leading-relaxed">
-              Patel Dental Hospital is one of the top dental hospitals in India, awarded by FAMDENT as the Best Highly Commended Dental Hospital in India. We offer flexible timings, individualized attention, affordability, accurate explanations of treatment, excellent patient care, a world-class experience, and strict hygiene control.
+              Patel Dental Hospital has been awarded by FAMDENT as the Best Highly Commended Dental Hospital in India. We offer flexible timings, individualized attention, affordability, accurate explanations of treatment, excellent patient care, a world-class experience, and strict hygiene control.
             </p>
           </div>
 
