@@ -479,7 +479,7 @@ export default function Braces({ setCurrentPage, openAppointmentModal }: BracesP
                 </ul>
               </div>
               <div className="text-[10px] font-mono text-gray-400 mt-8 pt-3 border-t border-gray-200/50">
-                PERMANENT SMILE STABILIZATION
+                LONG-TERM SMILE STABILIZATION
               </div>
             </motion.div>
 
@@ -503,7 +503,7 @@ export default function Braces({ setCurrentPage, openAppointmentModal }: BracesP
               {
                 num: '01',
                 title: 'Advanced Orthodontic Planning',
-                body: 'Highly customized digital pre-evaluation of tooth movement vectors to minimize treatment times and guarantee bite balance.'
+                body: 'Highly customized digital pre-evaluation of tooth movement vectors to minimize treatment times and support bite balance.'
               },
               {
                 num: '02',
@@ -743,7 +743,7 @@ export default function Braces({ setCurrentPage, openAppointmentModal }: BracesP
                 Our Specialist Orthodontic Panel
               </h2>
               <p className="text-gray-600 font-sans text-sm leading-relaxed">
-                Led by chief restorative dental surgeon Dr. Vipul Patel and supported by our highly experienced clinical orthodontic team, our hospital is fully equipped to treat complex jaw alignment irregularities, pediatric growth issues, and aesthetic spacing gaps. We leverage state-of-the-art diagnostic imaging to craft the safest, most comfortable tooth-straightening solutions.
+                Led by chief restorative dental surgeon Dr. Vipul Patel and supported by our highly experienced clinical orthodontic team, our hospital is fully equipped to treat complex jaw alignment irregularities, pediatric growth issues, and aesthetic spacing gaps. We leverage state-of-the-art diagnostic imaging to craft safe, comfortable tooth-straightening solutions.
               </p>
               <div className="space-y-3.5 pt-2">
                 <div className="flex items-start space-x-3 text-slate-700">

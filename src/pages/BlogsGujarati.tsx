@@ -47,14 +47,14 @@ const BLOG_POSTS: BlogPost[] = [
   {
     id: 'dental-implants-rajkot',
     title: 'રાજકોટમાં ડેન્ટલ ઈમ્પ્લાન્ટ: ટ્રીટમેન્ટ, ફાયદા અને ખર્ચની સંપૂર્ણ માર્ગદર્શિકા',
-    excerpt: 'પટેલ ડેન્ટલ હોસ્પિટલ, રાજકોટની શ્રેષ્ઠ ડેન્ટલ ક્લિનિક ખાતે ડેન્ટલ ઈમ્પ્લાન્ટ ટ્રીટમેન્ટની સંપૂર્ણ માર્ગદર્શિકા વાંચો: ખર્ચ, પ્રક્રિયા અને ફાયદા.',
+    excerpt: 'પટેલ ડેન્ટલ હોસ્પિટલ, રાજકોટ ખાતે ડેન્ટલ ઈમ્પ્લાન્ટ ટ્રીટમેન્ટની સંપૂર્ણ માર્ગદર્શિકા વાંચો: ખર્ચ, પ્રક્રિયા અને ફાયદા.',
     date: '8 ઓગસ્ટ 2026',
     readingTime: '6 મિનિટનો સમય',
     category: 'ડેન્ટલ ઈમ્પ્લાન્ટ',
     image: '/dental-implant-in-rajkot.jpg',
     imageAlt: 'પટેલ ડેન્ટલ હોસ્પિટલ, રાજકોટ ખાતે ડેન્ટલ ઈમ્પ્લાન્ટ ટ્રીટમેન્ટ પહેલા અને પછી',
-    seoTitle: 'રાજકોટમાં ડેન્ટલ ઈમ્પ્લાન્ટ: ખર્ચ, પ્રક્રિયા અને શ્રેષ્ઠ ક્લિનિક',
-    metaDescription: 'શું તમે દાંતના ઈમ્પ્લાન્ટ માટે રાજકોટમાં શ્રેષ્ઠ ડેન્ટલ ક્લિનિક શોધી રહ્યા છો? પટેલ ડેન્ટલ હોસ્પિટલ ખાતે ડેન્ટલ ઈમ્પ્લાન્ટ ટ્રીટમેન્ટની સંપૂર્ણ માર્ગદર્શિકા વાંચો.',
+    seoTitle: 'રાજકોટમાં ડેન્ટલ ઈમ્પ્લાન્ટ: ખર્ચ, પ્રક્રિયા અને ફાયદા',
+    metaDescription: 'શું તમે રાજકોટમાં દાંતના ઈમ્પ્લાન્ટ વિશે માહિતી શોધી રહ્યા છો? પટેલ ડેન્ટલ હોસ્પિટલ ખાતે ડેન્ટલ ઈમ્પ્લાન્ટ ટ્રીટમેન્ટની સંપૂર્ણ માર્ગદર્શિકા વાંચો.',
     primaryKeyword: 'Dental Implants in Rajkot',
     secondaryKeywords: ['best dental clinic in Rajkot', 'dental implant treatment', 'dental implant cost in Rajkot', 'implant specialist dentist Rajkot']
   },
@@ -271,7 +271,7 @@ export default function BlogsGujarati({ openAppointmentModal, setCurrentPage, cu
           <div className="aspect-[16/9] w-full rounded-2xl sm:rounded-3xl overflow-hidden mb-10 border border-slate-100 shadow-2xs">
             <img 
               src="/dental-implant-in-rajkot.jpg" 
-              alt="Before after dental implants treatment at Patel Dental Hospital, the best dental clinic in Rajkot" 
+              alt="Before after dental implants treatment at Patel Dental Hospital in Rajkot" 
               className="w-full h-full object-cover object-center"
               referrerPolicy="no-referrer"
             />
@@ -305,7 +305,7 @@ export default function BlogsGujarati({ openAppointmentModal, setCurrentPage, cu
                 ૧. પ્રસ્તાવના
               </h2>
               <p>
-                ગુમ થયેલા દાંત માત્ર તમારા સ્મિતના દેખાવને જ નહીં, પરંતુ તમારી ચાવવાની ક્ષમતા, વાણી અને લાંબા ગાળાના મૌખિક સ્વાસ્થ્યના માળખાને પણ અસર કરી શકે છે. દાયકાઓથી ચોકઠાં (dentures) કે પરંપરાગત બ્રિજ જેવા ઉપાયો સામાન્ય રહ્યા છે, પરંતુ આધુનિક દંત ચિકિત્સા એક અત્યંત ટકાઉ અને કાયમી વિકલ્પ પ્રદાન કરે છે: <strong>ડેન્ટલ ઈમ્પ્લાન્ટ</strong>.
+                ગુમ થયેલા દાંત માત્ર તમારા સ્મિતના દેખાવને જ નહીં, પરંતુ તમારી ચાવવાની ક્ષમતા, વાણી અને લાંબા ગાળાના મૌખિક સ્વાસ્થ્યના માળખાને પણ અસર કરી શકે છે. દાયકાઓથી ચોકઠાં (dentures) કે પરંપરાગત બ્રિજ જેવા ઉપાયો સામાન્ય રહ્યા છે, પરંતુ આધુનિક દંત ચિકિત્સા એક અત્યંત ટકાઉ અને લાંબા ગાળાનો વિકલ્પ પ્રદાન કરે છે: <strong>ડેન્ટલ ઈમ્પ્લાન્ટ</strong>.
               </p>
               <p>
                 ડેન્ટલ ઈમ્પ્લાન્ટે રિસ્ટોરેટિવ ડેન્ટિસ્ટ્રીમાં ક્રાંતિ લાવી છે. તેઓ તમારા કુદરતી દાંત જેવા જ દેખાય છે, કાર્ય કરે છે અને અનુભવાય છે, જે મૌખિક સ્વાસ્થ્ય અને દર્દીના આત્મવિશ્વાસ બંનેને પુનઃસ્થાપિત કરે છે. જો તમે એક કે તેથી વધુ ગુમ થયેલા દાંત બદલવાનું વિચારી રહ્યા છો, તો અમારી અદ્યતન ડેન્ટલ ઈમ્પ્લાન્ટ સારવાર એ સંપૂર્ણ અને સ્વસ્થ સ્મિત પાછું મેળવવાનું પ્રથમ પગલું છે.
@@ -318,7 +318,7 @@ export default function BlogsGujarati({ openAppointmentModal, setCurrentPage, cu
                 ૨. ડેન્ટલ ઈમ્પ્લાન્ટ શું છે?
               </h2>
               <p>
-                ડેન્ટલ ઈમ્પ્લાન્ટ એ મૂળભૂત રીતે બાયો-કમ્પેટિબલ (જૈવ-અનુકૂળ) કૃત્રિમ મૂળ છે જે જડબાના હાડકામાં સુરક્ષિત રીતે ફિટ કરવામાં આવે છે. તે કૃત્રિમ દાંત બેસાડવા માટે મજબૂત અને કાયમી પાયો પૂરો પાડે છે. અન્ય દાંત બદલવાના વિકલ્પોથી વિપરીત, ડેન્ટલ ઈમ્પ્લાન્ટમાં ત્રણ મુખ્ય ઘટકો હોય છે:
+                ડેન્ટલ ઈમ્પ્લાન્ટ એ મૂળભૂત રીતે બાયો-કમ્પેટિબલ (જૈવ-અનુકૂળ) કૃત્રિમ મૂળ છે જે જડબાના હાડકામાં સુરક્ષિત રીતે ફિટ કરવામાં આવે છે. તે કૃત્રિમ દાંત બેસાડવા માટે મજબૂત અને લાંબા ગાળાનો પાયો પૂરો પાડે છે. અન્ય દાંત બદલવાના વિકલ્પોથી વિપરીત, ડેન્ટલ ઈમ્પ્લાન્ટમાં ત્રણ મુખ્ય ઘટકો હોય છે:
               </p>
               <ul className="space-y-3 pl-4 list-disc text-slate-700">
                 <li>
@@ -370,7 +370,7 @@ export default function BlogsGujarati({ openAppointmentModal, setCurrentPage, cu
                   { title: "કુદરતી દેખાવ અને સ્મિત", desc: "આજુબાજુના દાંતના આકાર, રંગ અને ચમક સાથે સંપૂર્ણ રીતે મેળ ખાય તે રીતે તૈયાર કરાય છે." },
                   { title: "ચાવવાની અને બટકું ભરવાની ક્ષમતામાં સુધારો", desc: "હાડકામાં મજબૂતીથી જકડાયેલા હોવાથી, તમે સખત અને કડક ખોરાક પણ આરામથી ખાઈ શકો છો." },
                   { title: "વાણીમાં સ્પષ્ટતા", desc: "ઢીલા ચોકઠાની જેમ લપસી જવાને બદલે, ઈમ્પ્લાન્ટ એકદમ સ્થિર રહે છે, જેનાથી બોલવામાં કોઈ તકલીફ પડતી નથી." },
-                  { title: "લાંબા ગાળાનો કાયમી ઉકેલ", desc: "યોગ્ય નિયમિત કાળજી સાથે અત્યંત ટકાઉ અને કાયમી રિસ્ટોરેટિવ સોલ્યુશન તરીકે ડિઝાઇન કરાયેલ છે." },
+                  { title: "લાંબા ગાળાનો ઉકેલ", desc: "યોગ્ય નિયમિત કાળજી સાથે અત્યંત ટકાઉ અને લાંબા ગાળાના રિસ્ટોરેટિવ સોલ્યુશન તરીકે ડિઝાઇન કરાયેલ છે." },
                   { title: "આત્મવિશ્વાસ પુનઃસ્થાપિત કરવામાં મદદરૂપ", desc: "દર્દીઓને દાંત ગુમ થવાની ચિંતા કર્યા વિના મુક્તપણે હસવા, રમવા અને વાતચીત કરવાની મંજૂરી આપે છે." },
                   { title: "આજુબાજુના સ્વસ્થ દાંતનું રક્ષણ", desc: "પરંપરાગત બ્રિજની જેમ આજુબાજુના સ્વસ્થ દાંતને ઘસવાની કે તેને નાની કરવાની જરૂર પડતી નથી." }
                 ].map((item, idx) => (
@@ -391,7 +391,7 @@ export default function BlogsGujarati({ openAppointmentModal, setCurrentPage, cu
                 ૫. ડેન્ટલ ઈમ્પ્લાન્ટ ટ્રીટમેન્ટ પ્રક્રિયા
               </h2>
               <p>
-                ડેન્ટલ ઈમ્પ્લાન્ટ ટ્રીટમેન્ટ એ એક ચોક્કસ અને મલ્ટી-સ્ટેપ ક્લિનિકલ પ્રક્રિયા છે જે માળખાકીય સુરક્ષા અને શ્રેષ્ઠ દેખાવની સફળતા સુનિશ્ચિત કરવા માટે બનાવવામાં આવી છે:
+                ડેન્ટલ ઈમ્પ્લાન્ટ ટ્રીટમેન્ટ એ એક ચોક્કસ અને મલ્ટી-સ્ટેપ ક્લિનિકલ પ્રક્રિયા છે જે માળખાકીય સુરક્ષા અને કુદરતી દેખાવને ધ્યાનમાં રાખીને બનાવવામાં આવી છે:
               </p>
               <div className="relative border-l-2 border-teal-100 pl-6 ml-3 space-y-6">
                 {[
@@ -508,7 +508,7 @@ export default function BlogsGujarati({ openAppointmentModal, setCurrentPage, cu
                   },
                   {
                     q: "ડેન્ટલ ઈમ્પ્લાન્ટ કેટલો સમય ચાલે છે?",
-                    a: "ઘરે યોગ્ય સફાઈ, નિયમિત ફ્લોસિંગ, ડેન્ટલ ચેકઅપ અને ક્લિનિંગ સાથે, ડેન્ટલ ઈમ્પ્લાન્ટ જીવનભર સાથ આપતું કાયમી સોલ્યુશન બની શકે છે."
+                    a: "ઘરે યોગ્ય સફાઈ, નિયમિત ફ્લોસિંગ, ડેન્ટલ ચેકઅપ અને ક્લિનિંગ સાથે, ડેન્ટલ ઈમ્પ્લાન્ટ લાંબા સમય સુધી સાથ આપતું સોલ્યુશન બની શકે છે."
                   },
                   {
                     q: "શું કોઈ પણ વ્યક્તિ ડેન્ટલ ઈમ્પ્લાન્ટ કરાવી શકે છે?",
@@ -626,7 +626,7 @@ export default function BlogsGujarati({ openAppointmentModal, setCurrentPage, cu
           <div className="aspect-[16/9] w-full rounded-2xl sm:rounded-3xl overflow-hidden mb-10 border border-slate-100 shadow-2xs">
             <img 
               src="/clear-aligner-in-rajkot.jpg" 
-              alt="Invisible clear aligners vs traditional metal braces treatment at Patel Dental Hospital, the best dental hospital in Rajkot" 
+              alt="Invisible clear aligners vs traditional metal braces treatment at Patel Dental Hospital in Rajkot" 
               className="w-full h-full object-cover object-center"
               referrerPolicy="no-referrer"
             />

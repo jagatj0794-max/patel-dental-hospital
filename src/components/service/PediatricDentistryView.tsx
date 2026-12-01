@@ -322,7 +322,7 @@ export const PediatricDentistryView: React.FC<PediatricDentistryViewProps> = ({
       {mConfig.show_gallery !== false && (
         <ClinicalCaseGallery
           heading={language === 'gu' ? "પીડિયાટ્રિક ડેન્ટિસ્ટ્રી કેસ ગેલેરી" : seoHeadings.caseGallery}
-          description={language === 'gu' ? "બાળકોના દૂધના દાંતને ખાસ કાળજી અને શ્રેષ્ઠ પદ્ધતિઓથી કેવી રીતે સારવાર આપવામાં આવે છે તેના અસલી ડેન્ટલ કેસ રેકોર્ડ્સ જુઓ." : mConfig.gallery_description}
+          description={language === 'gu' ? "બાળકોના દૂધના દાંતને ખાસ કાળજી અને આધુનિક પદ્ધતિઓથી કેવી રીતે સારવાર આપવામાં આવે છે તેના અસલી ડેન્ટલ કેસ રેકોર્ડ્સ જુઓ." : mConfig.gallery_description}
           items={Array.isArray(mConfig.gallery_items) ? mConfig.gallery_items : displayGallery}
           singleGallery={true}
           language={language}
@@ -685,10 +685,10 @@ export const PediatricDentistryView: React.FC<PediatricDentistryViewProps> = ({
         <div className="space-y-3 max-w-3xl mx-auto text-center">
           <span className="inline-flex items-center gap-1.5 text-[11px] sm:text-xs font-black text-[#0D9488] uppercase tracking-widest px-3 py-1 bg-teal-50/80 rounded-full border border-teal-100/60 font-sans">
             <ShieldCheck className="h-3.5 w-3.5 text-[#0D9488] shrink-0" />
-            {language === 'gu' ? "અમારી ગેરંટી" : "Our Guarantees"}
+            {language === 'gu' ? "અમારી પ્રતિબદ્ધતા" : "Our Commitments"}
           </span>
           <h2 className="font-sans font-black text-2xl sm:text-3xl lg:text-4xl text-[#081C3A] tracking-tight leading-tight text-center">
-            {language === 'gu' ? "વાલીઓ માટે ખાતરી (ધ પેરેન્ટ ગેરંટી)" : "The Parent Guarantee"}
+            {language === 'gu' ? "વાલીઓ માટે અમારી પ્રતિબદ્ધતા" : "Our Commitment to Parents"}
           </h2>
           <div className="h-1 w-12 bg-[#0D9488] rounded-full mx-auto mt-3.5" />
         </div>

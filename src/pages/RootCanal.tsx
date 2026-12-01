@@ -184,12 +184,12 @@ export default function RootCanal({ setCurrentPage, openAppointmentModal }: Root
     {
       id: 2,
       question: "Is Root Canal Treatment painful?",
-      answer: "No. With our computerized local anesthesia and modern techniques, the procedure is completely painless. Most patients feel immediate relief from their toothache after the treatment begins."
+      answer: "No. With our computerized local anesthesia and modern techniques, the procedure is comfortable. Most patients feel immediate relief from their toothache after the treatment begins."
     },
     {
       id: 3,
       question: "Why do I need a crown after a Root Canal?",
-      answer: "After a root canal, the tooth loses its natural blood and nerve supply, making it brittle and more prone to cracking under chewing forces. A crown acts as a protective shield, restoring full chewing strength and ensuring the tooth lasts a lifetime."
+      answer: "After a root canal, the tooth loses its natural blood and nerve supply, making it brittle and more prone to cracking under chewing forces. A crown acts as a protective shield, restoring full chewing strength and helping the tooth last for many years."
     },
     {
       id: 4,
@@ -462,7 +462,7 @@ export default function RootCanal({ setCurrentPage, openAppointmentModal }: Root
                   Infected Tooth Decay Restoration
                 </h3>
                 <p className="text-gray-500 font-sans text-xs leading-relaxed">
-                  Removing deep bacterial decay and sealing the tooth permanently with a computerized custom zirconia crown after single sitting Root Canal Therapy.
+                  Removing deep bacterial decay and sealing the tooth with a computerized custom zirconia crown after single sitting Root Canal Therapy.
                 </p>
               </div>
             </div>
@@ -588,7 +588,7 @@ export default function RootCanal({ setCurrentPage, openAppointmentModal }: Root
                 )}
               </div>
               <p className="text-center text-xs text-slate-500 font-medium mt-3 leading-relaxed">
-                Treatment explanation & painless technology details.
+                Treatment explanation & comfort-focused technology details.
               </p>
             </div>
 
@@ -693,7 +693,7 @@ export default function RootCanal({ setCurrentPage, openAppointmentModal }: Root
                 Cost of Root Canal Treatment
               </h2>
               <p className="text-slate-350 text-xs sm:text-sm leading-relaxed">
-                We provide world-class, premium single-sitting root canal treatments using Japanese Endo Motors and computerized Apex Locators at a fraction of standard international costs. Save up to 50% on your therapy with transparent, painless, and affordable dental care packages.
+                We provide world-class, premium single-sitting root canal treatments using Japanese Endo Motors and computerized Apex Locators at affordable costs, with transparent dental care packages.
               </p>
             </div>
 
@@ -734,7 +734,7 @@ export default function RootCanal({ setCurrentPage, openAppointmentModal }: Root
                 Our Specialist Endodontic Panel
               </h2>
               <p className="text-gray-600 font-sans text-sm leading-relaxed">
-                Led by master endodontist Dr. Vipul Patel and supported by our highly trained medical staff, our hospital handles some of the most complex clinical single-sitting root canals, full arch reconstructions, and restorative cases. We are committed to pain-free, fast, and permanent dental restoration.
+                Led by master endodontist Dr. Vipul Patel and supported by our highly trained medical staff, our hospital handles some of the most complex clinical single-sitting root canals, full arch reconstructions, and restorative cases. We are committed to comfortable, efficient, and long-lasting dental restoration.
               </p>
               <div className="space-y-3.5 pt-2">
                 <div className="flex items-start space-x-3 text-slate-700">

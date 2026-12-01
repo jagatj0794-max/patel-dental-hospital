@@ -91,8 +91,8 @@ export default function Footer({ setCurrentPage, openAppointmentModal, contactIn
             
             <p className="text-xs text-slate-400 font-sans leading-relaxed gujarati-text">
               {language === 'gu' 
-                ? 'રાજકોટ, ગુજરાતની શ્રેષ્ઠ ડેન્ટલ હોસ્પિટલ તરીકે ઓળખાય છે. 3D CBCT ડાયગ્નોસ્ટિક્સ, ઇમિડિયેટ લોડિંગ ટાઇટેનિયમ ઇમ્પ્લાન્ટ્સ અને સિંગલ-સિટિંગ રૂટ કેનાલ જેવી અદ્યતન ડેન્ટલ સારવાર રાજકોટમાં પ્રદાન કરીએ છીએ. મુખ્ય ડેન્ટલ ઇમ્પ્લાન્ટ સર્જન ડૉ. વિપુલ પટેલ (MDS) અને ડૉ. કિંજલ પટેલ (BDS)ના માર્ગદર્શન હેઠળ.' 
-                : 'Recognized as the best dental hospital in Rajkot, Gujarat. Providing advanced dental care in Rajkot with 3D CBCT diagnostics, immediate loading titanium implants, and single-sitting root canals. Directed by Chief Dental Implant Surgeon Dr. Vipul Patel (MDS) & Dr. Kinjal Patel (BDS).'}
+                ? 'પટેલ ડેન્ટલ હોસ્પિટલ, રાજકોટ, ગુજરાત. 3D CBCT ડાયગ્નોસ્ટિક્સ, ઇમિડિયેટ લોડિંગ ટાઇટેનિયમ ઇમ્પ્લાન્ટ્સ અને સિંગલ-સિટિંગ રૂટ કેનાલ જેવી અદ્યતન ડેન્ટલ સારવાર રાજકોટમાં પ્રદાન કરીએ છીએ. મુખ્ય ડેન્ટલ ઇમ્પ્લાન્ટ સર્જન ડૉ. વિપુલ પટેલ (MDS) અને ડૉ. કિંજલ પટેલ (BDS)ના માર્ગદર્શન હેઠળ.' 
+                : 'Patel Dental Hospital in Rajkot, Gujarat. Providing advanced dental care in Rajkot with 3D CBCT diagnostics, immediate loading titanium implants, and single-sitting root canals. Directed by Chief Dental Implant Surgeon Dr. Vipul Patel (MDS) & Dr. Kinjal Patel (BDS).'}
             </p>
 
             {/* Certifications and Accreditations badge widgets */}
@@ -253,8 +253,8 @@ export default function Footer({ setCurrentPage, openAppointmentModal, contactIn
             </span>
             <p className="text-slate-400 text-xs font-sans mt-0.5 gujarati-text">
               {language === 'gu' 
-                ? 'રાજકોટમાં વ્યૂહાત્મક રીતે સ્થિત અમારી સ્ટેરાઇલ-સર્ટિફાઇડ ઓપરેટરી ક્લિનિક્સ ખાતે શ્રેષ્ઠ ડેન્ટલ ક્લિનિકની મુલાકાત લો.' 
-                : 'Visit the best dental clinic in Rajkot at our sterile-certified operatory clinics strategically located across Rajkot.'}
+                ? 'રાજકોટમાં વ્યૂહાત્મક રીતે સ્થિત અમારી સ્ટેરાઇલ-સર્ટિફાઇડ ઓપરેટરી ક્લિનિક્સ ખાતે અમારી ડેન્ટલ ક્લિનિકની મુલાકાત લો.' 
+                : 'Visit our dental clinic in Rajkot at our sterile-certified operatory clinics strategically located across Rajkot.'}
             </p>
           </div>
 

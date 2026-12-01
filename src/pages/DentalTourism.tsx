@@ -232,7 +232,7 @@ const internationalTreatments = [
     id: "wisdom-srv",
     slug: "wisdom-tooth-surgery",
     title: "Wisdom Tooth Surgery",
-    description: "Safe, pain-free, surgical extraction of impacted or painful wisdom teeth.",
+    description: "Safe, comfortable surgical extraction of impacted or painful wisdom teeth.",
     image: "/oral-and-maxillofacial-surgery.png",
     route: "services/wisdom-tooth-surgery"
   },
@@ -356,7 +356,7 @@ interface DentalTourismProps {
 
 export default function DentalTourism({ openAppointmentModal, setCurrentPage }: DentalTourismProps) {
   useSEO({
-    title: 'Dental Tourism in India | Save 70% | Patel Dental Hospital',
+    title: 'Dental Tourism in India | Patel Dental Hospital',
     description: 'Experience world-class dental care at Patel Dental Hospital, Rajkot. Save significantly on treatments while receiving advanced technology, experienced dentists, and complete assistance for your dental journey in India.',
     keywords: 'Dental Tourism India, International Patients Dental, Cheap Dental Implants India, Patel Dental Hospital Rajkot, Affordable Dentistry, Travel Dental'
   });
@@ -1283,7 +1283,7 @@ export default function DentalTourism({ openAppointmentModal, setCurrentPage }: 
               Patel Dental Hospital vs International Treatment Costs
             </p>
             <p className="text-slate-600 text-sm sm:text-base leading-relaxed max-w-2xl mx-auto font-medium">
-              Save up to 80% on world-class dental treatments by choosing Patel Dental Hospital, India, without compromising on quality or safety.
+              Get quality dental treatments at Patel Dental Hospital, India, at costs often lower than in many countries.
             </p>
           </div>
 
@@ -1503,7 +1503,7 @@ export default function DentalTourism({ openAppointmentModal, setCurrentPage }: 
               <div className="relative w-full max-w-[310px] sm:max-w-[360px] lg:max-w-[380px] aspect-[4/5] rounded-[24px] overflow-hidden transition-transform duration-500 hover:-translate-y-1">
                 <img
                   src="/dr-vipul-patel.webp"
-                  alt="Dr. Vipul Patel - Best Dentist in Rajkot"
+                  alt="Dr. Vipul Patel - Dentist in Rajkot"
                   className="w-full h-full object-cover object-top hover:scale-[1.03] transition-transform duration-700 ease-out"
                   referrerPolicy="no-referrer"
                 />

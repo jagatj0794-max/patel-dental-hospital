@@ -37,7 +37,7 @@ function deduplicateText(text: string): string {
 export default function Technology() {
   useSEO({
     title: 'Advanced Digital Dentistry & Technology | Patel Dental Hospital',
-    description: 'Explore the cutting-edge dental technology at Patel Dental Hospital, Rajkot. From high-resolution 3D CBCT diagnostics and intraoral scanners to advanced laser dentistry for painless treatments.',
+    description: 'Explore the cutting-edge dental technology at Patel Dental Hospital, Rajkot. From high-resolution 3D CBCT diagnostics and intraoral scanners to advanced laser dentistry for comfortable treatments.',
     keywords: 'Digital Dentistry, Dental Technology Rajkot, 3D CBCT Scan Rajkot, Laser Dentistry, CAD CAM Dental, Intraoral Scanner, Advanced Dental Care, Patel Dental Hospital Technology'
   });
 

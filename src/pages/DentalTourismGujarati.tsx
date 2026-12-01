@@ -358,7 +358,7 @@ interface DentalTourismProps {
 
 export default function DentalTourismGujarati({ openAppointmentModal, setCurrentPage }: DentalTourismProps) {
   useSEO({
-    title: 'Dental Tourism in India | Save 70% | Patel Dental Hospital',
+    title: 'Dental Tourism in India | Patel Dental Hospital',
     description: 'Experience world-class dental care at Patel Dental Hospital, Rajkot. Save significantly on treatments while receiving advanced technology, experienced dentists, and complete assistance for your dental journey in India.',
     keywords: 'Dental Tourism India, International Patients Dental, Cheap Dental Implants India, Patel Dental Hospital Rajkot, Affordable Dentistry, Travel Dental'
   });
@@ -513,7 +513,7 @@ export default function DentalTourismGujarati({ openAppointmentModal, setCurrent
               <div className="space-y-4">
                 {/* Brand Eyebrow */}
                 <div className="text-xs sm:text-sm font-extrabold text-[#1E3A5F] tracking-wide font-sans lg:whitespace-nowrap">
-                  પ્રીમિયમ ડેન્ટલ કેર. વ્યક્તિગત સારવાર. શ્રેષ્ઠ મૂલ્ય.
+                  પ્રીમિયમ ડેન્ટલ કેર. વ્યક્તિગત સારવાર. યોગ્ય મૂલ્ય.
                 </div>
 
                 {/* Hero Main Heading */}
@@ -649,7 +649,7 @@ export default function DentalTourismGujarati({ openAppointmentModal, setCurrent
               <div className="space-y-3">
                 {/* Brand Eyebrow */}
                 <div className="text-xs font-extrabold text-[#1E3A5F] tracking-wide font-sans">
-                  પ્રીમિયમ ડેન્ટલ કેર. વ્યક્તિગત સારવાર. શ્રેષ્ઠ મૂલ્ય.
+                  પ્રીમિયમ ડેન્ટલ કેર. વ્યક્તિગત સારવાર. યોગ્ય મૂલ્ય.
                 </div>
 
                 {/* Hero Main Heading */}
@@ -752,7 +752,7 @@ export default function DentalTourismGujarati({ openAppointmentModal, setCurrent
             {/* 1. HERO HEADING */}
             <div className="space-y-3">
               <div className="text-[11px] font-black text-[#1E3A5F] tracking-wider font-sans uppercase">
-                પ્રીમિયમ ડેન્ટલ કેર. વ્યક્તિગત સારવાર. શ્રેષ્ઠ મૂલ્ય.
+                પ્રીમિયમ ડેન્ટલ કેર. વ્યક્તિગત સારવાર. યોગ્ય મૂલ્ય.
               </div>
               <h2 className="font-display tracking-tight text-[#0CC2DA] leading-tight">
                 <span 
@@ -1503,7 +1503,7 @@ export default function DentalTourismGujarati({ openAppointmentModal, setCurrent
               <div className="relative w-full max-w-[310px] sm:max-w-[360px] lg:max-w-[380px] aspect-[4/5] rounded-[24px] overflow-hidden transition-transform duration-500 hover:-translate-y-1">
                 <img
                   src="/dr-vipul-patel.webp"
-                  alt="Dr. Vipul Patel - Best Dentist in Rajkot"
+                  alt="Dr. Vipul Patel - Dentist in Rajkot"
                   className="w-full h-full object-cover object-top hover:scale-[1.03] transition-transform duration-700 ease-out"
                   referrerPolicy="no-referrer"
                 />

@@ -146,7 +146,7 @@ export default function WisdomToothSurgery({ setCurrentPage, openAppointmentModa
                   Wisdom teeth are the four permanent adult molars located at the back corners of the upper and lower jaws. When there is not enough space for them to erupt properly, they may cause pain, infection, swelling, pus formation and difficulty in opening the mouth.
                 </p>
                 <p>
-                  At Patel Dental Hospital, we provide painless and advanced Wisdom Tooth Surgery performed by internationally trained specialists using modern surgical techniques.
+                  At Patel Dental Hospital, we provide comfortable and advanced Wisdom Tooth Surgery performed by internationally trained specialists using modern surgical techniques.
                 </p>
               </div>
 
@@ -190,7 +190,7 @@ export default function WisdomToothSurgery({ setCurrentPage, openAppointmentModa
                 />
               </div>
               <p className="text-center text-slate-500 text-xs sm:text-sm font-semibold font-sans leading-relaxed italic bg-teal-50/40 py-2.5 px-4 rounded-xl border border-teal-500/10">
-                Safe & Painless Wisdom Tooth Removal with Advanced Surgical Care.
+                Safe & Comfortable Wisdom Tooth Removal with Advanced Surgical Care.
               </p>
             </motion.div>
 
@@ -389,7 +389,7 @@ export default function WisdomToothSurgery({ setCurrentPage, openAppointmentModa
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="h-4 w-4 text-[#0D9488] shrink-0 mt-0.5" />
-                    <span>Gentle and painless procedure</span>
+                    <span>Gentle and comfortable procedure</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="h-4 w-4 text-[#0D9488] shrink-0 mt-0.5" />
@@ -464,8 +464,8 @@ export default function WisdomToothSurgery({ setCurrentPage, openAppointmentModa
             {[
               {
                 num: '01',
-                title: 'Painless Surgical Extraction Techniques',
-                body: 'Using modern specialized micro-instruments and localized digital anesthesia to provide a completely quiet, comfortable, and painless procedure.'
+                title: 'Comfortable Surgical Extraction Techniques',
+                body: 'Using modern specialized micro-instruments and localized digital anesthesia to provide a quiet and comfortable procedure.'
               },
               {
                 num: '02',

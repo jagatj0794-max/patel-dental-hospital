@@ -82,7 +82,7 @@ export default function SmileGalleryGujarati({ patientMoments, mediaImages = [],
               દર્દીઓની સફળતાની કહાનીઓ
             </span>
             <h2 className="stat-heading-premium text-[#081C3A] text-[15px] sm:text-[18px] md:text-[24px] lg:text-[26px] tracking-wider leading-snug uppercase mb-3 gujarati-text">
-              રાજકોટની શ્રેષ્ઠ ડેન્ટલ હોસ્પિટલમાં દર્દીઓના વાસ્તવિક અનુભવો
+              પટેલ ડેન્ટલ હોસ્પિટલ, રાજકોટમાં દર્દીઓના વાસ્તવિક અનુભવો
             </h2>
             <div className="h-[2px] w-12 bg-gradient-to-r from-[#11B5D8] to-[#0EA5C6] mx-auto rounded-full" />
           </div>

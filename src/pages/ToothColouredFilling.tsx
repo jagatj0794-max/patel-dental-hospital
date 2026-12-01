@@ -91,7 +91,7 @@ export default function ToothColouredFilling({ setCurrentPage, openAppointmentMo
     },
     {
       title: "Laser Treatment for Bleeding Gums",
-      shortDesc: "Advanced painless laser treatment to heal and strengthen gums.",
+      shortDesc: "Advanced comfortable laser treatment to heal and strengthen gums.",
       img: "https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&q=80&w=600"
     },
     {
@@ -131,7 +131,7 @@ export default function ToothColouredFilling({ setCurrentPage, openAppointmentMo
     },
     {
       title: "Laser Removal of Mole / Tissue Tag / Warts",
-      shortDesc: "Quick, painless, scar-free carbon dioxide laser removal.",
+      shortDesc: "Quick, comfortable carbon dioxide laser removal.",
       img: "https://images.unsplash.com/photo-1579684389782-64d84b5e901a?auto=format&fit=crop&q=80&w=600"
     },
     {

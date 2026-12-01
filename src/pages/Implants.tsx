@@ -76,8 +76,8 @@ export default function Implants({ setCurrentPage, openAppointmentModal }: Impla
   const superiorityPoints = [
     {
       num: '01',
-      title: 'Permanent Bone Integration',
-      body: 'Permanent bone integration for lifelong chewing efficiency.'
+      title: 'Bone Integration',
+      body: 'Bone integration for long-term chewing efficiency.'
     },
     {
       num: '02',
@@ -140,7 +140,7 @@ export default function Implants({ setCurrentPage, openAppointmentModal }: Impla
     {
       id: 1,
       question: "What is a dental implant and how does it work?",
-      answer: "A dental implant is a premium bio-compatible titanium post surgically inserted into the jawbone. Over time, it fuses permanently with your natural bone (osseointegration) to act as an artificial root, providing a stable, lifetime foundation for fixed prosthetic teeth."
+      answer: "A dental implant is a premium bio-compatible titanium post surgically inserted into the jawbone. Over time, it fuses with your natural bone (osseointegration) to act as an artificial root, providing a stable, long-term foundation for fixed prosthetic teeth."
     },
     {
       id: 2,
@@ -150,7 +150,7 @@ export default function Implants({ setCurrentPage, openAppointmentModal }: Impla
     {
       id: 3,
       question: "Is the dental implant procedure painful?",
-      answer: "No, the procedure is performed under modern computerized localized anesthesia. We also offer active anxiety protection and painless sedation protocols to ensure a completely stress-free, pain-free experience."
+      answer: "No, the procedure is performed under modern computerized localized anesthesia. We also offer active anxiety protection and comfortable sedation options to help ensure a stress-free, comfortable experience."
     },
     {
       id: 4,

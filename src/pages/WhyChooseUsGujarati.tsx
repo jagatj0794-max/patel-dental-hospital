@@ -829,7 +829,7 @@ export default function WhyChooseUsGujarati({
         <div className="absolute inset-0 bg-gradient-to-b from-[#0ea5e9]/5 via-[#0D9488]/5 to-transparent pointer-events-none" />
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
           <span className="text-[#0D9488] font-black text-xs tracking-widest uppercase flex items-center justify-center gap-1.5 mb-2 gujarati-text">
-            <Sparkles className="h-4 w-4 text-[#0ea5e9] animate-pulse" /> રાજકોટની શ્રેષ્ઠ ડેન્ટલ ક્લિનિક
+            <Sparkles className="h-4 w-4 text-[#0ea5e9] animate-pulse" /> રાજકોટની ડેન્ટલ ક્લિનિક
           </span>
           <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#0B1B33] tracking-tight leading-tight uppercase gujarati-text">
             પટેલ ડેન્ટલ હોસ્પિટલ શા માટે પસંદ કરવી?

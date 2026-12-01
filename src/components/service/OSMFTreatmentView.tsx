@@ -1141,8 +1141,8 @@ export const OSMFTreatmentView: React.FC<OSMFTreatmentViewProps> = ({
                     </h3>
                     <p className={`text-xs sm:text-sm leading-relaxed ${isGujarati ? 'text-slate-700 font-semibold' : 'text-slate-600 font-medium'}`}>
                       {isGujarati 
-                        ? "સુરક્ષિત, સ્થિર અને કુદરતી દેખાતા ફિક્સ્ડ દાંત માટે પ્રીમિયમ ટાઇટેનિયમ રૂટ ઇમ્પ્લાન્ટ્સ દ્વારા કાયમી દાંતનું પુનઃસ્થાપન." 
-                        : "Permanent tooth replacement utilizing premium titanium root implants for secure, stable, and natural-looking fixed teeth in one week."}
+                        ? "સુરક્ષિત, સ્થિર અને કુદરતી દેખાતા ફિક્સ્ડ દાંત માટે પ્રીમિયમ ટાઇટેનિયમ રૂટ ઇમ્પ્લાન્ટ્સ દ્વારા લાંબા ગાળાના દાંતનું પુનઃસ્થાપન." 
+                        : "Long-term tooth replacement utilizing premium titanium root implants for secure, stable, and natural-looking fixed teeth in one week."}
                     </p>
                   </div>
                   <div className="pt-2 flex items-center text-[#0D9488] text-xs sm:text-sm font-bold tracking-wide group-hover:translate-x-1 transition-transform">

@@ -130,7 +130,7 @@ export const WisdomToothSurgeryView: React.FC<WisdomToothSurgeryViewProps> = ({
   ] : [
     {
       q: "Does wisdom tooth extraction hurt during the procedure?",
-      a: "With modern local anesthesia block techniques, the surgery itself is comfortable and pain-free. You will only feel some pressure, but no sharp sensations."
+      a: "With modern local anesthesia block techniques, the surgery itself is comfortable. You will mostly feel pressure rather than sharp sensations."
     },
     {
       q: "How long does a wisdom tooth removal take?",
@@ -154,7 +154,7 @@ export const WisdomToothSurgeryView: React.FC<WisdomToothSurgeryViewProps> = ({
     },
     {
       q: "How are the sutures (stitches) managed?",
-      a: "We typically use high-grade dissolvable sutures that disintegrate on their own within 7 to 14 days, or non-resorbable sutures that we painlessly remove at your follow-up visit."
+      a: "We typically use high-grade dissolvable sutures that disintegrate on their own within 7 to 14 days, or non-resorbable sutures that we gently remove at your follow-up visit."
     }
   ];
 
@@ -1276,7 +1276,7 @@ export const WisdomToothSurgeryView: React.FC<WisdomToothSurgeryViewProps> = ({
                     {language === 'gu' ? "Dental Implants (દાંતનું પ્રત્યારોપણ)" : "Dental Implants"}
                   </h3>
                   <p className={`${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-600 font-medium'} text-xs sm:text-sm leading-relaxed font-sans`}>
-                    {language === 'gu' ? "એક અઠવાડિયામાં મજબૂત, સ્થિર અને કુદરતી દેખાતા ફિક્સ દાંત માટે પ્રીમિયમ ટાઇટેનિયમ રૂટ ઇમ્પ્લાન્ટ્સનો ઉપયોગ કરીને કાયમી દાંતનું રિપ્લેસમેન્ટ." : "Permanent tooth replacement utilizing premium titanium root implants for secure, stable, and natural-looking fixed teeth in one week."}
+                    {language === 'gu' ? "એક અઠવાડિયામાં મજબૂત, સ્થિર અને કુદરતી દેખાતા ફિક્સ દાંત માટે પ્રીમિયમ ટાઇટેનિયમ રૂટ ઇમ્પ્લાન્ટ્સનો ઉપયોગ કરીને લાંબા ગાળાના દાંતનું રિપ્લેસમેન્ટ." : "Long-term tooth replacement utilizing premium titanium root implants for secure, stable, and natural-looking fixed teeth in one week."}
                   </p>
                 </div>
                 <div className="pt-2 flex items-center text-[#0D9488] text-xs sm:text-sm font-bold tracking-wide group-hover:translate-x-1 transition-transform font-sans">

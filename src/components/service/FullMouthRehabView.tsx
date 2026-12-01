@@ -125,8 +125,8 @@ export const FullMouthRehabView: React.FC<FullMouthRehabViewProps> = ({
                         </h3>
                         <p className={`text-[15px] sm:text-[17px] leading-[1.6] sm:leading-[1.8] flex-1 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-[#475569] font-medium'}`}>
                           {language === 'gu'
-                            ? "ઢીલા ડેન્ચર્સને કારણે મુશ્કેલી અનુભવતા હો અને કાયમી, મજબૂત તથા સુરક્ષિત ફિક્સ્ડ-ટીથ સોલ્યુશન ઇચ્છતા હો."
-                            : "Struggling with loose dentures and wanting a permanent, secure, and life-changing fixed-teeth solution."
+                            ? "ઢીલા ડેન્ચર્સને કારણે મુશ્કેલી અનુભવતા હો અને લાંબા ગાળાના, મજબૂત તથા સુરક્ષિત ફિક્સ્ડ-ટીથ સોલ્યુશન ઇચ્છતા હો."
+                            : "Struggling with loose dentures and wanting a long-term, secure fixed-teeth solution."
                           }
                         </p>
                       </div>
@@ -185,8 +185,8 @@ export const FullMouthRehabView: React.FC<FullMouthRehabViewProps> = ({
                                   <CheckCircle2 className="h-4 w-4 text-[#0D9488] shrink-0 mt-0.5" />
                                   <span>
                                     {language === 'gu'
-                                      ? "100% સંપૂર્ણ ચાવવાની ક્ષમતા પુનઃસ્થાપિત કરવા માટે પુનઃનિર્માણ કરવામાં આવે છે."
-                                      : "Reconstructed to restore 100% full chewing power."
+                                      ? "ચાવવાની ક્ષમતા પુનઃસ્થાપિત કરવા માટે પુનઃનિર્માણ કરવામાં આવે છે."
+                                      : "Reconstructed to restore chewing function."
                                     }
                                   </span>
                                 </div>
@@ -322,8 +322,8 @@ export const FullMouthRehabView: React.FC<FullMouthRehabViewProps> = ({
                                   <CheckCircle2 className="h-4 w-4 text-[#0D9488] shrink-0 mt-0.5" />
                                   <span>
                                     {language === 'gu'
-                                      ? "કાયમી, ઉચ્ચ કાર્યક્ષમતા ધરાવતા અને કુદરતી દેખાતા સ્થિર દાંત."
-                                      : "Permanent, highly functional, and fully stable natural-looking teeth."
+                                      ? "લાંબા ગાળાના, ઉચ્ચ કાર્યક્ષમતા ધરાવતા અને કુદરતી દેખાતા સ્થિર દાંત."
+                                      : "Long-term, highly functional, and stable natural-looking teeth."
                                     }
                                   </span>
                                 </div>
@@ -655,8 +655,8 @@ export const FullMouthRehabView: React.FC<FullMouthRehabViewProps> = ({
                             </h3>
                             <p className={`text-xs sm:text-sm leading-relaxed max-w-[220px] ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-600'}`}>
                               {language === 'gu'
-                                ? "કાયમી કુદરતી દેખાવ અને ચાવવાની શક્તિ પુનઃસ્થાપિત કરવા માટે કસ્ટમ અંતિમ ક્રાઉન અને બ્રિજનું કામ કરવામાં આવે છે."
-                                : "Custom final crown and bridge work to restore permanent natural appearance and chewing power."
+                                ? "લાંબા ગાળાનો કુદરતી દેખાવ અને ચાવવાની શક્તિ પુનઃસ્થાપિત કરવા માટે કસ્ટમ અંતિમ ક્રાઉન અને બ્રિજનું કામ કરવામાં આવે છે."
+                                : "Custom final crown and bridge work to restore natural appearance and chewing power."
                               }
                             </p>
                           </div>

@@ -221,7 +221,7 @@ export const ToothColouredFillingView: React.FC<ToothColouredFillingViewProps> =
     },
     {
       q: "Does getting a composite filling hurt?",
-      a: "The procedure is highly comfortable. We use appropriate local anaesthesia where needed to keep you relaxed and ensure a completely pain-free treatment experience."
+      a: "The procedure is highly comfortable. We use appropriate local anaesthesia where needed to keep you relaxed and help keep the treatment experience comfortable."
     },
     {
       q: "Can a tooth-coloured filling be used for a chipped tooth?",
@@ -1046,8 +1046,8 @@ export const ToothColouredFillingView: React.FC<ToothColouredFillingViewProps> =
                   </h3>
                   <p className={`text-xs sm:text-sm leading-relaxed font-sans ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-600 font-medium'}`}>
                     {language === 'gu'
-                      ? "મજબૂત, સ્થિર અને કુદરતી દેખાતા કાયમી દાંત માટે પ્રીમિયમ ટાઇટેનિયમ રૂટ ઇમ્પ્લાન્ટ્સ સાથે દાંતનું કાયમી રિપ્લેસમેન્ટ."
-                      : "Permanent tooth replacement utilizing premium titanium root implants for secure, stable, and natural-looking fixed teeth."}
+                      ? "મજબૂત, સ્થિર અને કુદરતી દેખાતા દાંત માટે પ્રીમિયમ ટાઇટેનિયમ રૂટ ઇમ્પ્લાન્ટ્સ સાથે દાંતનું લાંબા ગાળાનું રિપ્લેસમેન્ટ."
+                      : "Long-term tooth replacement utilizing premium titanium root implants for secure, stable, and natural-looking fixed teeth."}
                   </p>
                 </div>
                 <div className="pt-2 flex items-center text-[#0D9488] text-xs sm:text-sm font-bold tracking-wide group-hover:translate-x-1 transition-transform">

@@ -448,7 +448,7 @@ export const BracesTreatmentView: React.FC<BracesTreatmentViewProps> = ({
                     </div>
                   </td>
                   <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-600'}`}>
-                    {language === 'gu' ? "તમારા દાંતની પાછળ સંપૂર્ણપણે છુપાયેલા" : "100% hidden behind your teeth"}
+                    {language === 'gu' ? "તમારા દાંતની પાછળ છુપાયેલા" : "Hidden behind your teeth"}
                   </td>
                 </tr>
 

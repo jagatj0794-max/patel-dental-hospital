@@ -280,8 +280,8 @@ export default function PediatricDentistry({ setCurrentPage, openAppointmentModa
                       <CheckCircle2 className="h-4.5 w-4.5" />
                     </div>
                     <div>
-                      <h4 className="font-sans font-bold text-slate-800 text-xs sm:text-sm">Painless Dental Tech</h4>
-                      <p className="text-gray-500 text-[11px] sm:text-xs">Modern pain-free delivery of pediatric treatment</p>
+                      <h4 className="font-sans font-bold text-slate-800 text-xs sm:text-sm">Comfortable Dental Tech</h4>
+                      <p className="text-gray-500 text-[11px] sm:text-xs">Modern, comfort-focused delivery of pediatric treatment</p>
                     </div>
                   </div>
                 </div>
@@ -504,7 +504,7 @@ export default function PediatricDentistry({ setCurrentPage, openAppointmentModa
               Clinical Gallery
             </h2>
             <p className="text-gray-500 font-sans text-xs sm:text-sm mt-2 leading-relaxed">
-              Explore our modern child-friendly hospital spaces designed to deliver premium, painless dental experiences.
+              Explore our modern child-friendly hospital spaces designed to deliver premium, comfortable dental experiences.
             </p>
             <div className="h-[2px] w-12 bg-gradient-to-r from-[#11B5D8] to-[#0EA5C6] mx-auto rounded-full mt-4" />
           </div>

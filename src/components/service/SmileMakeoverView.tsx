@@ -512,7 +512,7 @@ export const SmileMakeoverView: React.FC<SmileMakeoverViewProps> = ({
                                 {language === 'gu' ? "કિંમત માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
                               </td>
                               <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-700 font-medium'}`}>
-                                {language === 'gu' ? "આકાર, ગોઠવણી અને રંગમાં કાયમી સુધારા માટે" : "Permanent correction of shape, alignment, and color"}
+                                {language === 'gu' ? "આકાર, ગોઠવણી અને રંગમાં લાંબા ગાળાના સુધારા માટે" : "Long-lasting correction of shape, alignment, and color"}
                               </td>
                             </tr>
                             <tr className="hover:bg-slate-50/50 transition-colors">
@@ -681,7 +681,7 @@ export const SmileMakeoverView: React.FC<SmileMakeoverViewProps> = ({
                             <p className={`${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-[#475569] font-medium'} text-xs sm:text-sm leading-relaxed px-4 font-sans`}>
                               {language === 'gu'
                                 ? "ફ્લોલેસ અને લાંબા સમય સુધી ટકી રહે તેવી સ્માઇલ માટે તમારી મંજૂર કરેલી કસ્ટમ રેસ્ટોરેશન (વીનર્સ, ક્રાઉન્સ અથવા બોન્ડિંગ) લગાવવામાં આવે છે."
-                                : "We bond your permanent custom restorations (veneers, crowns, or bonding) for a flawless, long-lasting smile."
+                                : "We bond your custom restorations (veneers, crowns, or bonding) for a natural-looking, long-lasting smile."
                               }
                             </p>
                           </div>

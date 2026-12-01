@@ -106,12 +106,12 @@ export default function CrownsBridges({ setCurrentPage, openAppointmentModal }: 
     {
       id: 4,
       question: "Is the tooth preparation and placement process painful?",
-      answer: "Not at all. The preparation of the anchoring teeth is completed under highly localized, modern computerized anesthesia to ensure a pain-free experience. After preparation, a comfortable temporary crown or bridge is placed to protect the teeth until your custom permanent prosthesis is fabricated."
+      answer: "Not at all. The preparation of the anchoring teeth is completed under highly localized, modern computerized anesthesia to help ensure a comfortable experience. After preparation, a comfortable temporary crown or bridge is placed to protect the teeth until your custom permanent prosthesis is fabricated."
     },
     {
       id: 5,
       question: "How many visits are required to complete a Crown or Bridge treatment?",
-      answer: "The treatment is typically completed in just 2 quick, painless clinical visits. The first visit involves tooth preparation, shade matching, accurate impressions, and temporary restoration placement. The second visit involves permanently checking the fit, alignment, bite harmony, and fixing the crown or bridge using advanced adhesive resin cement."
+      answer: "The treatment is typically completed in just 2 quick clinical visits. The first visit involves tooth preparation, shade matching, accurate impressions, and temporary restoration placement. The second visit involves permanently checking the fit, alignment, bite harmony, and fixing the crown or bridge using advanced adhesive resin cement."
     }
   ];
 
@@ -385,7 +385,7 @@ export default function CrownsBridges({ setCurrentPage, openAppointmentModal }: 
       <section className="py-16 md:py-24 bg-white border-t border-gray-100">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mx-auto text-center mb-16">
-            <span className="text-[#0D9488] font-bold text-xs uppercase tracking-widest block mb-2">Painless Workflow</span>
+            <span className="text-[#0D9488] font-bold text-xs uppercase tracking-widest block mb-2">Comfortable Workflow</span>
             <h2 className="font-display text-2xl sm:text-3xl md:text-4xl font-extrabold text-[#081C3A] tracking-tight">
               Crowns & Bridges Treatment Planning
             </h2>

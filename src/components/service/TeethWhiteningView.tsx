@@ -570,7 +570,7 @@ export const TeethWhiteningView: React.FC<TeethWhiteningViewProps> = ({
           </h2>
           <p className={`text-sm sm:text-base max-w-2xl mx-auto leading-relaxed text-center font-sans ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-600 font-medium'}`}>
             {language === 'gu'
-              ? "અમારી દરેક સારવાર દર્દીની સુરક્ષા અને આરામને ધ્યાનમાં રાખીને પસંદ કરવામાં આવે છે. અમે પ્રમાણિત અને શ્રેષ્ઠ પરિણામ આપતી સિસ્ટમ્સનો ઉપયોગ કરીએ છીએ."
+              ? "અમારી દરેક સારવાર દર્દીની સુરક્ષા અને આરામને ધ્યાનમાં રાખીને પસંદ કરવામાં આવે છે. અમે પ્રમાણિત અને અસરકારક સિસ્ટમ્સનો ઉપયોગ કરીએ છીએ."
               : "Our treatments are selected with patient safety and comfort in mind. We use recognized, certified systems designed for reliable care."}
           </p>
           <div className="h-1 w-12 bg-[#0D9488] rounded-full mx-auto mt-3.5" />
@@ -589,7 +589,7 @@ export const TeethWhiteningView: React.FC<TeethWhiteningViewProps> = ({
             <p className={`text-xs sm:text-sm leading-relaxed font-sans ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-[#475569] font-medium'}`}>
               {language === 'gu'
                 ? "અમે સારવાર દરમિયાન ક્લિનિકલ સુરક્ષા જાળવવા માટે ફક્ત વિશ્વાસપાત્ર, CE અને FDA-મંજૂર વ્હાઇટનિંગ સિસ્ટમ્સનો જ ઉપયોગ કરીએ છીએ."
-                : "We exclusively utilize professionally trusted, CE and FDA-approved whitening systems to guarantee standard clinical safety during application."}
+                : "We exclusively utilize professionally trusted, CE and FDA-approved whitening systems to support standard clinical safety during application."}
             </p>
           </div>
 

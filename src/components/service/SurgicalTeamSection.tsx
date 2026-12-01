@@ -41,8 +41,8 @@ export const SurgicalTeamSection: React.FC<SurgicalTeamSectionProps> = ({
         </h2>
         <p className={`${isGujarati ? 'text-[#0F172A] font-semibold' : 'text-slate-600 font-medium'} text-sm sm:text-base max-w-2xl mx-auto leading-relaxed text-center font-sans`}>
           {description || (isGujarati 
-            ? "અમારા વરિષ્ઠ ઇમ્પ્લાન્ટોલોજિસ્ટ્સ USA-આધારિત અદ્યતન તાલીમ અને ફેલોશિપ-માન્ય નિપુણતાને જોડીને તમારી ચોક્કસ અને પીડારહિત ડેન્ટલ ઇમ્પ્લાન્ટ સર્જરીનું આયોજન અને અમલીકરણ કરે છે."
-            : "Our senior implantologists combine advanced USA-based training and fellowship-accredited expertise to plan and execute your precise, painless dental implant surgery."
+            ? "અમારા વરિષ્ઠ ઇમ્પ્લાન્ટોલોજિસ્ટ્સ USA-આધારિત અદ્યતન તાલીમ અને ફેલોશિપ-માન્ય નિપુણતાને જોડીને તમારી ચોક્કસ અને આરામદાયક ડેન્ટલ ઇમ્પ્લાન્ટ સર્જરીનું આયોજન અને અમલીકરણ કરે છે."
+            : "Our senior implantologists combine advanced USA-based training and fellowship-accredited expertise to plan and execute your precise, comfortable dental implant surgery."
           )}
         </p>
         <div className="h-1 w-12 bg-[#0D9488] rounded-full mx-auto mt-3.5" />

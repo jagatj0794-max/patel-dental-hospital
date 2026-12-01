@@ -72,7 +72,7 @@ export default function SmileGallery({ patientMoments, mediaImages = [], videosL
               PATIENT SUCCESS STORIES
             </span>
             <h2 className="stat-heading-premium text-[#081C3A] text-[15px] sm:text-[18px] md:text-[24px] lg:text-[26px] tracking-wider leading-snug uppercase mb-3">
-              Real Experiences from Patients at the Best Dental Hospital in Rajkot
+              Real Experiences from Patients at Patel Dental Hospital in Rajkot
             </h2>
             <div className="h-[2px] w-12 bg-gradient-to-r from-[#11B5D8] to-[#0EA5C6] mx-auto rounded-full" />
           </div>

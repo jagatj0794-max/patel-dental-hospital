@@ -186,7 +186,7 @@ export default function SmileMakeover({ setCurrentPage, openAppointmentModal }: 
     {
       id: 3,
       question: "Are Smile Makeover procedures painful?",
-      answer: "No, most cosmetic dental procedures are completely painless. For treatments like veneers or tooth reshaping, we use advanced localized anesthesia to ensure absolute comfort. We also prioritize gentle, minimally invasive dental techniques to minimize post-treatment sensitivity and provide a highly relaxed experience."
+      answer: "No, most cosmetic dental procedures are comfortable. For treatments like veneers or tooth reshaping, we use advanced localized anesthesia to help keep you comfortable. We also prioritize gentle, minimally invasive dental techniques to minimize post-treatment sensitivity and provide a highly relaxed experience."
     },
     {
       id: 4,

@@ -36,7 +36,7 @@ export default function Contact({
 }: ContactProps) {
   useSEO({
     title: 'Contact & Book Appointment | Patel Dental Hospital Rajkot',
-    description: 'Get in touch or book your dental appointment online at Patel Dental Hospital, Rajkot. Visit our Amin Marg or Gayatrinagar branch for the best dental care, consultations, and emergency dental services.',
+    description: 'Get in touch or book your dental appointment online at Patel Dental Hospital, Rajkot. Visit our Amin Marg or Gayatrinagar branch for dental care, consultations, and emergency dental services.',
     keywords: 'Contact Patel Dental Hospital, Book Dentist Appointment Rajkot, Dental Clinic in Rajkot, Best Dentist in Rajkot, Dental Hospital in Rajkot, Emergency Dentist Rajkot, Dental Consultation Rajkot'
   });
 

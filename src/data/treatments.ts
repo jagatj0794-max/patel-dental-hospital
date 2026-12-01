@@ -169,7 +169,7 @@ export const TREATMENTS: Treatment[] = [
     id: 'wisdom',
     title: 'Wisdom Tooth Removal',
     shortDesc: 'Comfortable surgical extraction of impacted or painful wisdom teeth.',
-    longDesc: 'Impacted wisdom teeth can push against other molars, trigger intense jaw pain, and breed hidden infections. Our expert dental surgeons perform highly precise, suture-less, and remarkably comfortable third-molar extractions supported by high-resolution OPG x-ray mapping for guaranteed safety.',
+    longDesc: 'Impacted wisdom teeth can push against other molars, trigger intense jaw pain, and breed hidden infections. Our expert dental surgeons perform highly precise, suture-less, and remarkably comfortable third-molar extractions supported by high-resolution OPG x-ray mapping for added safety.',
     benefits: [
       'Alleviates chronic radiating jaw pain, localized swelling, and stiffness',
       'Safeguards adjacent molers from pressure-induced root cavities',
