@@ -429,7 +429,7 @@ export const DentalImplantsView: React.FC<DentalImplantsViewProps> = ({
                                 {language === 'gu' ? "એક દાંત માટે ઇમ્પ્લાન્ટ" : "Single Tooth Implant"}
                               </td>
                               <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/30 border-x border-teal-100">
-                                {language === 'gu' ? "કિંમત માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                                {language === 'gu' ? "₹15,000 થી શરૂ" : "₹15,000 onwards"}
                               </td>
                               <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-[#000000] font-semibold' : 'text-slate-700 font-medium'}`}>
                                 {language === 'gu' ? "એક ગુમ થયેલા દાંતને બદલવા માટે" : "Replacing one missing tooth"}
@@ -451,7 +451,7 @@ export const DentalImplantsView: React.FC<DentalImplantsViewProps> = ({
                                 {language === 'gu' ? "સંપૂર્ણ મોઢા માટે ડેન્ટલ ઇમ્પ્લાન્ટ" : "Full Mouth Dental Implants"}
                               </td>
                               <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/30 border-x border-teal-100">
-                                {language === 'gu' ? "કિંમત માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                                {language === 'gu' ? "₹2,50,000 થી શરૂ" : "₹2,50,000 onwards"}
                               </td>
                               <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-[#000000] font-semibold' : 'text-slate-700 font-medium'}`}>
                                 {language === 'gu' ? "સંપૂર્ણ આર્ચ અથવા સંપૂર્ણ દાંત બદલવા માટે" : "Full arch or complete teeth replacement"}
