@@ -492,7 +492,7 @@ function generateSchemasForRoute(route: typeof routes[number]) {
     "telephone": "+919510397046",
     "email": "Pateldentalhospital1@gmail.com",
     "priceRange": "$$",
-    "areaServed": "Rajkot, Gujarat",
+    "areaServed": [{ "@type": "City", "name": "Rajkot" }, { "@type": "Country", "name": "India" }, { "@type": "Country", "name": "United States" }, { "@type": "Country", "name": "United Kingdom" }, { "@type": "Country", "name": "Canada" }, { "@type": "Country", "name": "Australia" }, { "@type": "Country", "name": "United Arab Emirates" }, { "@type": "Country", "name": "New Zealand" }, { "@type": "Country", "name": "South Africa" }, { "@type": "Country", "name": "Germany" }], "contactPoint": { "@type": "ContactPoint", "telephone": "+919510397046", "contactType": "customer service", "availableLanguage": ["English", "Gujarati", "Hindi"] },
     "sameAs": [
       "https://www.instagram.com/pateldentalhospital_rj/",
       "https://www.youtube.com/@pateldentalhospital",
