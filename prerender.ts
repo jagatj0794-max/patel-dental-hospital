@@ -821,13 +821,8 @@ function generateSchemasForRoute(route: typeof routes[number]) {
         "description": route.description,
         "image": "https://pdhrajkot.com/best-dental-hospital-rajkot.png",
         "author": {
-          "@type": "Person",
-          "name": "Dr. Vipul Patel",
-          "jobTitle": "Director & Chief Implantologist",
-          "worksFor": {
-            "@type": "Dentist",
-            "name": "Patel Dental Hospital"
-          }
+          "@type": "Organization",
+          "name": "Patel Dental Hospital"
         },
         "publisher": {
           "@type": "Organization",
