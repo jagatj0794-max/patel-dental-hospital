@@ -358,8 +358,8 @@ interface DentalTourismProps {
 
 export default function DentalTourismGujarati({ openAppointmentModal, setCurrentPage }: DentalTourismProps) {
   useSEO({
-    title: 'Dental Tourism in India | Patel Dental Hospital',
-    description: 'Experience world-class dental care at Patel Dental Hospital, Rajkot. Save significantly on treatments while receiving advanced technology, experienced dentists, and complete assistance for your dental journey in India.',
+    title: 'વિદેશી દર્દીઓ માટે ડેન્ટલ સારવાર ભારત | પટેલ ડેન્ટલ',
+    description: 'ભારત આવતા વિદેશી દર્દીઓ માટે રાજકોટની પટેલ ડેન્ટલ હોસ્પિટલમાં સારવાર આયોજન, રહેવા-મુસાફરીની માહિતી અને ડેન્ટલ ટૂરિઝમ અંગે માર્ગદર્શન.',
     keywords: 'Dental Tourism India, International Patients Dental, Cheap Dental Implants India, Patel Dental Hospital Rajkot, Affordable Dentistry, Travel Dental'
   });
 

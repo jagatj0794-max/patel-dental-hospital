@@ -126,10 +126,10 @@ export default function BlogsGujarati({ openAppointmentModal, setCurrentPage, cu
   useSEO({
     title: selectedPost 
       ? `${selectedPost.seoTitle} | પટેલ ડેન્ટલ હોસ્પિટલ`
-      : 'ડેન્ટલ બ્લોગ અને પેશન્ટ ગાઇડ્સ | પટેલ ડેન્ટલ હોસ્પિટલ રાજકોટ',
+      : 'ડેન્ટલ આરોગ્ય બ્લોગ અને લેખો | પટેલ ડેન્ટલ હોસ્પિટલ',
     description: selectedPost
       ? selectedPost.metaDescription
-      : 'પટેલ ડેન્ટલ હોસ્પિટલ બ્લોગ સાથે માહિતગાર રહો. વ્યાવસાયિક ડેન્ટલ સલાહ, ઇમ્પ્લાન્ટ માર્ગદર્શિકા, ક્લિયર એલાઇનર સરખામણીઓ અને મૌખિક સ્વચ્છતા ટિપ્સ વાંચો.',
+      : 'રાજકોટની પટેલ ડેન્ટલ હોસ્પિટલના સત્તાવાર બ્લોગમાં દાંતની સંભાળ, ડેન્ટલ ઇમ્પ્લાન્ટ, મોઢાની સ્વચ્છતા અને અદ્રશ્ય તાર સંબંધિત માહિતીપ્રદ લેખો વિગતે વાંચો.',
     keywords: selectedPost
       ? `${selectedPost.primaryKeyword}, ${selectedPost.secondaryKeywords.join(', ')}`
       : 'Dental Implants Rajkot, Dental Blog Rajkot, Patel Dental Hospital Blog, Best Implant Dentist Rajkot, Dentist Blog Gujarat',

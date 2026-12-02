@@ -126,10 +126,10 @@ export default function Blogs({ openAppointmentModal, setCurrentPage, currentPag
   useSEO({
     title: selectedPost 
       ? `${selectedPost.seoTitle} | Patel Dental Hospital`
-      : 'Dental Blog & Patient Education | Patel Dental Hospital Rajkot',
+      : 'Dental Health Blog & Articles | Patel Dental Hospital',
     description: selectedPost
       ? selectedPost.metaDescription
-      : 'Stay informed with the Patel Dental Hospital Blog. Read professional dental advice, implant guides, clear aligner comparisons, and oral hygiene tips.',
+      : 'Read dental care tips and articles on implants, braces, aligners, whitening and oral hygiene from Patel Dental Hospital, Rajkot.',
     keywords: selectedPost
       ? `${selectedPost.primaryKeyword}, ${selectedPost.secondaryKeywords.join(', ')}`
       : 'Dental Implants Rajkot, Dental Blog Rajkot, Patel Dental Hospital Blog, Best Implant Dentist Rajkot, Dentist Blog Gujarat',

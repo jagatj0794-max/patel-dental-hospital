@@ -356,8 +356,8 @@ interface DentalTourismProps {
 
 export default function DentalTourism({ openAppointmentModal, setCurrentPage }: DentalTourismProps) {
   useSEO({
-    title: 'Dental Tourism in India | Patel Dental Hospital',
-    description: 'Experience world-class dental care at Patel Dental Hospital, Rajkot. Save significantly on treatments while receiving advanced technology, experienced dentists, and complete assistance for your dental journey in India.',
+    title: 'Dental Tourism India | Patel Dental Hospital, Rajkot',
+    description: 'Planning dental treatment in India? Patel Dental Hospital in Rajkot offers treatment planning, stay and travel information, and guidance for international patients.',
     keywords: 'Dental Tourism India, International Patients Dental, Cheap Dental Implants India, Patel Dental Hospital Rajkot, Affordable Dentistry, Travel Dental'
   });
 
