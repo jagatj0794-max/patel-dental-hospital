@@ -816,6 +816,7 @@ function generateSchemasForRoute(route: typeof routes[number]) {
       schemas.push({
         "@context": "https://schema.org",
         "@type": "BlogPosting",
+        ...((d: string | undefined) => d ? { "datePublished": d, "dateModified": d } : {})(ROUTE_LASTMOD['blog/' + route.path.replace(/^\/(en\/)?blog\//, '')]),
         "headline": route.title,
         "description": route.description,
         "image": "https://pdhrajkot.com/best-dental-hospital-rajkot.png",
