@@ -873,6 +873,20 @@ function generateSchemasForRoute(route: typeof routes[number]) {
     }
   }
 
+  if (route.path === '/international' || route.path === '/en/international') {
+    schemas.push({
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "@id": `${canonicalUrl}#webpage`,
+      "url": canonicalUrl,
+      "name": route.title,
+      "description": route.description,
+      "inLanguage": route.language === 'en' ? 'en' : 'gu',
+      "isPartOf": { "@type": "WebSite", "name": "Patel Dental Hospital", "url": `https://pdhrajkot.com${prefix}/` },
+      "about": { "@id": `https://pdhrajkot.com${prefix}/#dentist` }
+    });
+  }
+
   return schemas;
 }
 
