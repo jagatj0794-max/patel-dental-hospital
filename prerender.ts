@@ -288,7 +288,7 @@ const englishTitles: Record<string, string> = {
   'blogs': 'Dental Health Blog & Articles | Patel Dental Hospital',
   'doctors': 'Our Doctors in Rajkot | Patel Dental Hospital',
   'contact': 'Contact & Appointments | Patel Dental Hospital Rajkot',
-  'blog/dental-implants-rajkot': 'Dental Implants in Rajkot: Treatment, Benefits & Cost',
+  'blog/dental-implants-rajkot': 'Dental Implants in Rajkot: Cost, Procedure & Benefits | Patel Dental Hospital',
   'blog/braces-vs-clear-aligners': 'Braces vs Clear Aligners: Which Should You Choose?',
   'blog/maintain-white-teeth-after-whitening': 'Keep Teeth White After Whitening | Patel Dental'
 };

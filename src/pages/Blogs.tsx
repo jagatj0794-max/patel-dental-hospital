@@ -54,7 +54,7 @@ const BLOG_POSTS: BlogPost[] = [
     image: '/dental-implant-in-rajkot.jpg',
     imageAlt: 'Before after dental implants treatment at Patel Dental Hospital in Rajkot',
     seoTitle: 'Dental Implants in Rajkot: Cost, Procedure & Benefits',
-    metaDescription: 'Looking for dental implants in Rajkot? Read our complete dental implants treatment guide: cost, process, and benefits at Patel Dental Hospital.',
+    metaDescription: 'Learn what dental implants are, the treatment stages, benefits and factors that affect cost in Rajkot, in a simple guide from Patel Dental Hospital.',
     primaryKeyword: 'Dental Implants in Rajkot',
     secondaryKeywords: ['best dental clinic in Rajkot', 'dental implant treatment', 'dental implant cost in Rajkot', 'implant specialist dentist Rajkot']
   },
