@@ -628,7 +628,7 @@ export const WisdomToothSurgeryView: React.FC<WisdomToothSurgeryViewProps> = ({
                     {language === 'gu' ? "સરળ અકલ દાઢ દૂર કરવી" : "Simple wisdom tooth extraction"}
                   </td>
                   <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/10 border-x border-teal-100">
-                    {language === 'gu' ? "કિંમત જાણવા માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                    {language === 'gu' ? "₹2,000 થી શરૂ" : "₹2,000 onwards"}
                   </td>
                 </tr>
                 <tr className="hover:bg-slate-50/50 transition-colors">
@@ -636,7 +636,7 @@ export const WisdomToothSurgeryView: React.FC<WisdomToothSurgeryViewProps> = ({
                     {language === 'gu' ? "સર્જિકલ પદ્ધતિથી દાઢ દૂર કરવી (ફસાયેલી દાઢ)" : "Surgical extraction (impacted)"}
                   </td>
                   <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/10 border-x border-teal-100">
-                    {language === 'gu' ? "કિંમત જાણવા માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                    {language === 'gu' ? "₹3,500 થી શરૂ" : "₹3,500 onwards"}
                   </td>
                 </tr>
                 <tr className="hover:bg-slate-50/50 transition-colors">
@@ -644,7 +644,7 @@ export const WisdomToothSurgeryView: React.FC<WisdomToothSurgeryViewProps> = ({
                     {language === 'gu' ? "જટિલ ફસાયેલી દાઢ / Piezo-Assisted" : "Complex impaction / piezo-assisted"}
                   </td>
                   <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/10 border-x border-teal-100">
-                    {language === 'gu' ? "કિંમત જાણવા માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                    {language === 'gu' ? "₹5,000 થી શરૂ" : "₹5,000 onwards"}
                   </td>
                 </tr>
                 <tr className="hover:bg-slate-50/50 transition-colors">
@@ -652,7 +652,7 @@ export const WisdomToothSurgeryView: React.FC<WisdomToothSurgeryViewProps> = ({
                     {language === 'gu' ? "એક જ બેઠકમાં ચારેય દાઢ કાઢવી" : "All four, single sitting"}
                   </td>
                   <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/10 border-x border-teal-100">
-                    {language === 'gu' ? "કિંમત જાણવા માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                    {language === 'gu' ? "₹10,000 થી શરૂ" : "₹10,000 onwards"}
                   </td>
                 </tr>
                 <tr className="hover:bg-slate-50/50 transition-colors">
@@ -660,7 +660,7 @@ export const WisdomToothSurgeryView: React.FC<WisdomToothSurgeryViewProps> = ({
                     {language === 'gu' ? "જનરલ એનેસ્થેસિયા હેઠળ" : "Under general anaesthesia"}
                   </td>
                   <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/10 border-x border-teal-100">
-                    {language === 'gu' ? "કિંમત જાણવા માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                    {language === 'gu' ? "₹25,000 થી શરૂ" : "₹25,000 onwards"}
                   </td>
                 </tr>
                 <tr className="hover:bg-slate-50/50 transition-colors">
@@ -668,7 +668,7 @@ export const WisdomToothSurgeryView: React.FC<WisdomToothSurgeryViewProps> = ({
                     {language === 'gu' ? "OPG X-Ray" : "OPG X-ray"}
                   </td>
                   <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/10 border-x border-teal-100">
-                    {language === 'gu' ? "કિંમત જાણવા માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                    {language === 'gu' ? "₹500" : "₹500"}
                   </td>
                 </tr>
               </tbody>

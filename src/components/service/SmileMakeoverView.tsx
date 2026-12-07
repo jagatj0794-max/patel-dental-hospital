@@ -320,18 +320,20 @@ export const SmileMakeoverView: React.FC<SmileMakeoverViewProps> = ({
                       </div>
                       
                       <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-8 items-start max-w-7xl mx-auto pt-4 px-4 sm:px-0">
-                        {beforeAfterPairs.map((pair, idx) => (
+                        {beforeAfterPairs.map((pair, idx) => {
+                          const item = pair as any;
+                          return (
                           <div 
                             key={idx} 
                             className="bg-white border border-[#E5EEF5] rounded-[20px] p-4 sm:p-5 shadow-[0_4px_20px_rgba(8,28,58,0.05)] hover:shadow-[0_12px_24px_rgba(8,28,58,0.08)] hover:border-[#B9D1E6] transition-all duration-300"
                           >
                             <BeforeAfterSlider
-                              beforeImage={pair.before_image}
-                              afterImage={pair.after_image}
-                              caption={pair.caption || pair.title}
+                              beforeImage={item.before_image}
+                              afterImage={item.after_image}
+                              caption={item.caption || item.title}
                             />
                           </div>
-                        ))}
+                        );})}
                       </div>
                     </div>
                   )}
@@ -487,7 +489,7 @@ export const SmileMakeoverView: React.FC<SmileMakeoverViewProps> = ({
                                 {language === 'gu' ? "કમ્પોઝિટ બોન્ડિંગ" : "Composite Bonding"}
                               </td>
                               <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/30 border-x border-teal-100">
-                                {language === 'gu' ? "કિંમત માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                                {language === 'gu' ? "₹2,500 થી શરૂ" : "₹2,500 onwards"}
                               </td>
                               <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-700 font-medium'}`}>
                                 {language === 'gu' ? "નાના તૂટેલા ભાગો અને નાના ગેપને ઝડપથી સુધારવા માટે" : "Quick correction of minor chips and small gaps"}
@@ -498,7 +500,7 @@ export const SmileMakeoverView: React.FC<SmileMakeoverViewProps> = ({
                                 {language === 'gu' ? "દાંત સફેદ કરવાની સારવાર" : "Teeth Whitening"}
                               </td>
                               <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/30 border-x border-teal-100">
-                                {language === 'gu' ? "કિંમત માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                                {language === 'gu' ? "₹5,000 થી શરૂ" : "₹5,000 onwards"}
                               </td>
                               <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-700 font-medium'}`}>
                                 {language === 'gu' ? "ઊંડા ડાઘ દૂર કરવા અને દાંતને વધુ તેજસ્વી બનાવવા માટે" : "Removing deep stains and brightening teeth"}
@@ -509,7 +511,7 @@ export const SmileMakeoverView: React.FC<SmileMakeoverViewProps> = ({
                                 {language === 'gu' ? "પોર્સેલિન વીનર્સ" : "Porcelain Veneers"}
                               </td>
                               <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/30 border-x border-teal-100">
-                                {language === 'gu' ? "કિંમત માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                                {language === 'gu' ? "₹7,000 થી શરૂ" : "₹7,000 onwards"}
                               </td>
                               <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-700 font-medium'}`}>
                                 {language === 'gu' ? "આકાર, ગોઠવણી અને રંગમાં લાંબા ગાળાના સુધારા માટે" : "Long-lasting correction of shape, alignment, and color"}
@@ -520,7 +522,7 @@ export const SmileMakeoverView: React.FC<SmileMakeoverViewProps> = ({
                                 {language === 'gu' ? "એલાઈનર્સ / બ્રેસિસ + દાંત સફેદ કરવાની સારવાર" : "Aligners / Braces + Whitening"}
                               </td>
                               <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/30 border-x border-teal-100">
-                                {language === 'gu' ? "કિંમત માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                                {language === 'gu' ? "₹25,000 થી શરૂ" : "₹25,000 onwards"}
                               </td>
                               <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-700 font-medium'}`}>
                                 {language === 'gu' ? "સંપૂર્ણ ઓર્થોડોન્ટિક ગોઠવણી અને દાંતને વધુ તેજસ્વી બનાવવા માટે" : "Comprehensive orthodontic alignment and brightening"}
@@ -542,7 +544,7 @@ export const SmileMakeoverView: React.FC<SmileMakeoverViewProps> = ({
                                 {language === 'gu' ? "ફુલ માઉથ રિહેબિલિટેશન" : "Full Mouth Rehabilitation"}
                               </td>
                               <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/30 border-x border-teal-100">
-                                {language === 'gu' ? "કિંમત માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                                {language === 'gu' ? "₹15,000 થી શરૂ" : "₹15,000 onwards"}
                               </td>
                               <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-700 font-medium'}`}>
                                 {language === 'gu' ? "ચાવવાની કાર્યક્ષમતા અને દાંતના દેખાવના સંપૂર્ણ પુનઃસ્થાપન માટે" : "Comprehensive restoration of chewing function and aesthetics"}
@@ -553,7 +555,7 @@ export const SmileMakeoverView: React.FC<SmileMakeoverViewProps> = ({
                                 {language === 'gu' ? "લેસર ગમ કોન્ટુરિંગ" : "Laser Gum Contouring"}
                               </td>
                               <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/30 border-x border-teal-100">
-                                {language === 'gu' ? "કિંમત માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                                {language === 'gu' ? "₹15,000 થી શરૂ" : "₹15,000 onwards"}
                               </td>
                               <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-700 font-medium'}`}>
                                 {language === 'gu' ? "ગમ્મી સ્માઇલ અને અસમાન પેઢાંની લાઇન સુધારવા માટે" : "Correcting gummy smiles and uneven gum lines"}

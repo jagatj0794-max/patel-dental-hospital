@@ -481,7 +481,7 @@ export const PediatricDentistryView: React.FC<PediatricDentistryViewProps> = ({
                     {language === 'gu' ? "ક્લીનિંગ અને ફ્લોરાઇડ એપ્લિકેશન" : "Cleaning & fluoride application"}
                   </td>
                   <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/30 border-x border-teal-100">
-                    {language === 'gu' ? "કિંમત માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                    {language === 'gu' ? "₹1,000 થી શરૂ" : "₹1,000 onwards"}
                   </td>
                   <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-700 font-medium'}`}>
                     {language === 'gu' ? "વર્ષમાં બે વાર સડો અટકાવવા માટે" : "Bi-annual cavity prevention"}
@@ -494,7 +494,7 @@ export const PediatricDentistryView: React.FC<PediatricDentistryViewProps> = ({
                     {language === 'gu' ? "ડેન્ટલ સીલન્ટ્સ — દાંત દીઠ" : "Dental sealants — per tooth"}
                   </td>
                   <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/30 border-x border-teal-100">
-                    {language === 'gu' ? "કિંમત માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                    {language === 'gu' ? "₹1,500 થી શરૂ" : "₹1,500 onwards"}
                   </td>
                   <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-700 font-medium'}`}>
                     {language === 'gu' ? "નવા આવેલા કાયમી દાઢના દાંત માટે" : "Newly erupted permanent molars"}
@@ -507,7 +507,7 @@ export const PediatricDentistryView: React.FC<PediatricDentistryViewProps> = ({
                     {language === 'gu' ? "ફિલિંગ — દૂધના દાંતનું" : "Filling — milk tooth"}
                   </td>
                   <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/30 border-x border-teal-100">
-                    {language === 'gu' ? "કિંમત માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                    {language === 'gu' ? "₹1,200 થી શરૂ" : "₹1,200 onwards"}
                   </td>
                   <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-700 font-medium'}`}>
                     {language === 'gu' ? "હળવોથી મધ્યમ સડો" : "Mild to moderate dental decay"}
@@ -520,7 +520,7 @@ export const PediatricDentistryView: React.FC<PediatricDentistryViewProps> = ({
                     {language === 'gu' ? "પલ્પપેક્ટોમી (રૂટ કેનાલ) + સ્ટેનલેસ સ્ટીલ ક્રાઉન" : "Pulpectomy + stainless steel crown"}
                   </td>
                   <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/30 border-x border-teal-100">
-                    {language === 'gu' ? "કિંમત માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                    {language === 'gu' ? "₹5,000 થી શરૂ" : "₹5,000 onwards"}
                   </td>
                   <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-700 font-medium'}`}>
                     {language === 'gu' ? "ઊંડો સડો અથવા ચેપગ્રસ્ત દૂધના દાંત" : "Deep decay or infected primary teeth"}
@@ -546,7 +546,7 @@ export const PediatricDentistryView: React.FC<PediatricDentistryViewProps> = ({
                     {language === 'gu' ? "સ્પેસ મેન્ટેનર" : "Space maintainer"}
                   </td>
                   <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/30 border-x border-teal-100">
-                    {language === 'gu' ? "કિંમત માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                    {language === 'gu' ? "₹2,500 થી શરૂ" : "₹2,500 onwards"}
                   </td>
                   <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-700 font-medium'}`}>
                     {language === 'gu' ? "દાંત વહેલા પડી જાય ત્યારે આજુબાજુના દાંતને ખસતા રોકવા" : "Preventing shifting when teeth are lost early"}
@@ -572,7 +572,7 @@ export const PediatricDentistryView: React.FC<PediatricDentistryViewProps> = ({
                     {language === 'gu' ? "જનરલ એનેસ્થેશિયા હેઠળ સારવાર" : "Treatment under general anaesthesia"}
                   </td>
                   <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/30 border-x border-teal-100">
-                    {language === 'gu' ? "કિંમત માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                    {language === 'gu' ? "₹30,000 થી શરૂ" : "₹30,000 onwards"}
                   </td>
                   <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-700 font-medium'}`}>
                     {language === 'gu' ? "અત્યંત ડરેલા અથવા ખાસ જરૂરિયાતવાળા બાળકો" : "Extremely anxious or special needs pediatric care"}

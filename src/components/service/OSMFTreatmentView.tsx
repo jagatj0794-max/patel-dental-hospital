@@ -128,12 +128,12 @@ export const OSMFTreatmentView: React.FC<OSMFTreatmentViewProps> = ({
     {
       title: 'નોન-સર્જિકલ થેરાપી (કન્ઝર્વેટિવ મેનેજમેન્ટ)',
       description: 'સ્થાનિક ઇન્જેક્શન સારવાર, વિટામિન્સ/ન્યુટ્રિશનલ સપોર્ટ અને ફિઝિયોથેરાપી પ્લાન.',
-      price: 'કિંમત માટે સંપર્ક કરો'
+      price: '₹30,000 થી શરૂ'
     },
     {
       title: 'OSMF ફાઇબ્રોટિક બેન્ડ રિલીઝ સર્જરી',
       description: 'મેક્સિલોફેશિયલ સર્જન દ્વારા ગંભીર કેસોમાં કડક તાંતણાઓ દૂર કરી મોં ખુલવાની ક્ષમતા વધારવી.',
-      price: 'કિંમત માટે સંપર્ક કરો'
+      price: '₹25,000 થી શરૂ'
     }
   ] : [
     {
@@ -144,12 +144,12 @@ export const OSMFTreatmentView: React.FC<OSMFTreatmentViewProps> = ({
     {
       title: 'Non-Surgical / Conservative Therapy',
       description: 'Localized injection sessions, nutritional therapeutic support, and structured jaw physical therapy.',
-      price: 'Contact Us for Pricing'
+      price: '₹30,000 onwards'
     },
     {
       title: 'Surgical Release of Fibrotic Bands',
       description: 'Specialist surgical intervention by a senior maxillofacial surgeon to cut dense restrictive bands.',
-      price: 'Contact Us for Pricing'
+      price: '₹25,000 onwards'
     }
   ];
 
@@ -399,20 +399,22 @@ export const OSMFTreatmentView: React.FC<OSMFTreatmentViewProps> = ({
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-8 items-start max-w-7xl mx-auto">
-            {beforeAfterPairs.map((pair, pIdx) => (
+            {beforeAfterPairs.map((pair, pIdx) => {
+              const item = pair as any;
+              return (
               <div 
-                key={pair.id || pIdx} 
+                key={item.id || pIdx} 
                 className="bg-white border border-[#E5EEF5] rounded-[20px] p-4 sm:p-5 shadow-[0_4px_20px_rgba(8,28,58,0.05)] hover:shadow-[0_12px_24px_rgba(8,28,58,0.08)] hover:border-[#B9D1E6] transition-all duration-300"
               >
                 <BeforeAfterSlider
-                  beforeImage={pair.before_image}
-                  afterImage={pair.after_image}
-                  caption={pair.caption}
-                  beforeAltText={pair.before_alt_text || (isGujarati ? "સારવાર પહેલાં" : "Before treatment")}
-                  afterAltText={pair.after_alt_text || (isGujarati ? "સારવાર પછી" : "After treatment")}
+                  beforeImage={item.before_image}
+                  afterImage={item.after_image}
+                  caption={item.caption}
+                  beforeAltText={item.before_alt_text || (isGujarati ? "સારવાર પહેલાં" : "Before treatment")}
+                  afterAltText={item.after_alt_text || (isGujarati ? "સારવાર પછી" : "After treatment")}
                 />
               </div>
-            ))}
+            );})}
           </div>
         </section>
       )}
@@ -565,7 +567,7 @@ export const OSMFTreatmentView: React.FC<OSMFTreatmentViewProps> = ({
                     <td className="p-4 sm:p-5 font-bold text-[#081C3A] bg-slate-50/60">
                       {item.title}
                     </td>
-                    <td className={`p-4 sm:p-5 font-bold bg-teal-50/30 border-x border-teal-100 ${isGujarati ? 'text-slate-700 font-semibold' : 'text-[#0D9488]'}`}>
+                    <td className="p-4 sm:p-5 font-bold bg-teal-50/30 border-x border-teal-100 text-[#0D9488]">
                       {item.price}
                     </td>
                     <td className={`p-4 sm:p-5 ${isGujarati ? 'text-slate-700 font-semibold' : 'text-slate-700 font-medium'}`}>

@@ -5395,6 +5395,48 @@ export default function ServiceDetail({
                           <tbody className="divide-y divide-slate-100 font-sans text-xs sm:text-sm">
                             <tr className="hover:bg-slate-50/50 transition-colors">
                               <td className="p-4 sm:p-5 font-bold text-[#081C3A] bg-slate-50/60">
+                                {language === 'gu' ? "મેટલ ક્રાઉન" : "Metal Crown"}
+                              </td>
+                              <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/30 border-x border-teal-100">
+                                {language === 'gu' ? "₹1,500 થી શરૂ" : "₹1,500 onwards"}
+                              </td>
+                              <td className="p-4 sm:p-5 text-slate-700 font-semibold">
+                                {language === 'gu' ? "વોરંટી" : "Warranty"}
+                              </td>
+                              <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-[#1E3A5F] font-semibold' : 'text-slate-700 font-medium'}`}>
+                                {language === 'gu' ? "ટકાઉપણું માટે સ્ટાન્ડર્ડ મેટલ ક્રાઉન" : "Standard metal crown for durability"}
+                              </td>
+                            </tr>
+                            <tr className="hover:bg-slate-50/50 transition-colors">
+                              <td className="p-4 sm:p-5 font-bold text-[#081C3A] bg-slate-50/60">
+                                {language === 'gu' ? "ઝિર્કોનિયા ક્રાઉન" : "Zirconia Crown"}
+                              </td>
+                              <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/30 border-x border-teal-100">
+                                {language === 'gu' ? "₹6,000 થી શરૂ" : "₹6,000 onwards"}
+                              </td>
+                              <td className="p-4 sm:p-5 text-slate-700 font-semibold">
+                                {language === 'gu' ? "વોરંટી" : "Warranty"}
+                              </td>
+                              <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-[#1E3A5F] font-semibold' : 'text-slate-700 font-medium'}`}>
+                                {language === 'gu' ? "ઉચ્ચ શક્તિવાળી સૌંદર્યલક્ષી ઝિર્કોનિયા રિસ્ટોરેશન" : "High-strength aesthetic zirconia restoration"}
+                              </td>
+                            </tr>
+                            <tr className="hover:bg-slate-50/50 transition-colors">
+                              <td className="p-4 sm:p-5 font-bold text-[#081C3A] bg-slate-50/60">
+                                {language === 'gu' ? "ઇ-મેક્સ ક્રાઉન" : "E-max Crown"}
+                              </td>
+                              <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/30 border-x border-teal-100">
+                                {language === 'gu' ? "₹9,000 થી શરૂ" : "₹9,000 onwards"}
+                              </td>
+                              <td className="p-4 sm:p-5 text-slate-700 font-semibold">
+                                {language === 'gu' ? "વોરંટી" : "Warranty"}
+                              </td>
+                              <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-[#1E3A5F] font-semibold' : 'text-slate-700 font-medium'}`}>
+                                {language === 'gu' ? "આગળના દાંત માટે ઉત્તમ સૌંદર્ય" : "Superior aesthetics for front teeth"}
+                              </td>
+                            </tr>
+                            <tr className="hover:bg-slate-50/50 transition-colors">
+                              <td className="p-4 sm:p-5 font-bold text-[#081C3A] bg-slate-50/60">
                                 {language === 'gu' ? "મેટલ ફ્યુઝ્ડ સિરામિક ક્રાઉન" : "Metal Fused Ceramic Crown"}
                               </td>
                               <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/30 border-x border-teal-100">

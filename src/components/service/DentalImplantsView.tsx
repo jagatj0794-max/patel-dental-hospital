@@ -440,7 +440,7 @@ export const DentalImplantsView: React.FC<DentalImplantsViewProps> = ({
                                 {language === 'gu' ? "એકથી વધુ દાંત માટે ઇમ્પ્લાન્ટ" : "Multiple Teeth Implants"}
                               </td>
                               <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/30 border-x border-teal-100">
-                                {language === 'gu' ? "કિંમત માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                                {language === 'gu' ? "₹48,500 થી શરૂ" : "₹48,500 onwards"}
                               </td>
                               <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-[#000000] font-semibold' : 'text-slate-700 font-medium'}`}>
                                 {language === 'gu' ? "એકથી વધુ ગુમ થયેલા દાંતને બદલવા માટે" : "Replacing multiple missing teeth"}

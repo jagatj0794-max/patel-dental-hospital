@@ -1318,17 +1318,17 @@ export default function DentalTourism({ openAppointmentModal, setCurrentPage }: 
                 </thead>
                 <tbody className="divide-y divide-[#E2E8F0]">
                   {[
-                    { treatment: "Single Dental Implant", usa: "$3,000–$5,000", uk: "£2,500–£4,000", aus: "AUD 4,200–6,500", can: "CAD 3,800–5,500", india: "₹25,000–₹45,000", savings: "84–93%" },
-                    { treatment: "Root Canal Treatment", usa: "$1,000–$1,500", uk: "£800–£1,200", aus: "AUD 1,500–2,500", can: "CAD 1,300–2,000", india: "₹4,000–₹6,000", savings: "94–97%" },
+                    { treatment: "Single Dental Implant", usa: "$3,000–$5,000", uk: "£2,500–£4,000", aus: "AUD 4,200–6,500", can: "CAD 3,800–5,500", india: "₹15,000–₹45,000", savings: "82–96%" },
+                    { treatment: "Root Canal Treatment", usa: "$1,000–$1,500", uk: "£800–£1,200", aus: "AUD 1,500–2,500", can: "CAD 1,300–2,000", india: "₹3,000–₹6,000", savings: "92–97%" },
                     { treatment: "Full Mouth Rehabilitation", usa: "$25,000–$40,000", uk: "£20,000–£32,000", aus: "AUD 35,000–55,000", can: "CAD 32,000–48,000", india: "₹2,50,000–₹4,50,000", savings: "81–93%" },
                     { treatment: "Smile Makeover", usa: "$12,000–$20,000", uk: "£10,000–£16,000", aus: "AUD 18,000–30,000", can: "CAD 16,000–25,000", india: "₹60,000–₹1,50,000", savings: "83–94%" },
-                    { treatment: "Clear Aligners", usa: "$4,000–$7,000", uk: "£3,500–£5,500", aus: "AUD 6,000–9,000", can: "CAD 5,500–8,000", india: "₹60,000–₹1,50,000", savings: "63–91%" },
-                    { treatment: "Crowns & Bridges", usa: "$1,200–$2,000", uk: "£900–£1,500", aus: "AUD 1,800–3,000", can: "CAD 1,600–2,500", india: "₹8,000–₹15,000", savings: "87–96%" },
-                    { treatment: "Teeth Whitening", usa: "$600–$800", uk: "£500–£800", aus: "AUD 900–1,500", can: "CAD 800–1,300", india: "₹7,000–₹10,000", savings: "83–92%" },
-                    { treatment: "Kids Dentistry", usa: "$400–$800", uk: "£300–£600", aus: "AUD 900–1,500", can: "CAD 800–1,300", india: "₹4,500–₹8,000", savings: "83–95%" },
-                    { treatment: "Wisdom Tooth Treatment", usa: "$600–$1,000", uk: "£500–£800", aus: "AUD 250–500", can: "CAD 250–450", india: "₹5,000–₹10,000", savings: "94–98%" },
-                    { treatment: "Composite Filling", usa: "$200–$400", uk: "£150–£300", aus: "AUD 2,000–3,500", can: "CAD 1,800–3,000", india: "₹5,000–₹10,000", savings: "76–91%" },
-                    { treatment: "Dental Veneers", usa: "$1,500–$2,500", uk: "£1,200–£2,000", aus: "AUD 2,000–4,000", can: "CAD 2,000–3,500", india: "₹10,000–₹20,000", savings: "76–92%" },
+                    { treatment: "Clear Aligners", usa: "$4,000–$7,000", uk: "£3,500–£5,500", aus: "AUD 6,000–9,000", can: "CAD 5,500–8,000", india: "₹50,000–₹1,50,000", savings: "55–91%" },
+                    { treatment: "Crowns & Bridges", usa: "$1,200–$2,000", uk: "£900–£1,500", aus: "AUD 1,800–3,000", can: "CAD 1,600–2,500", india: "₹1,500–₹15,000", savings: "85–99%" },
+                    { treatment: "Teeth Whitening", usa: "$600–$800", uk: "£500–£800", aus: "AUD 900–1,500", can: "CAD 800–1,300", india: "₹5,000–₹10,000", savings: "80–92%" },
+                    { treatment: "Kids Dentistry", usa: "$400–$800", uk: "£300–£600", aus: "AUD 900–1,500", can: "CAD 800–1,300", india: "₹1,000–₹8,000", savings: "76–98%" },
+                    { treatment: "Wisdom Tooth Treatment", usa: "$600–$1,000", uk: "£500–£800", aus: "AUD 250–500", can: "CAD 250–450", india: "₹2,000–₹10,000", savings: "80–97%" },
+                    { treatment: "Composite Filling", usa: "$200–$400", uk: "£150–£300", aus: "AUD 2,000–3,500", can: "CAD 1,800–3,000", india: "₹2,000–₹10,000", savings: "41–94%" },
+                    { treatment: "Dental Veneers", usa: "$1,500–$2,500", uk: "£1,200–£2,000", aus: "AUD 2,000–4,000", can: "CAD 2,000–3,500", india: "₹7,000–₹20,000", savings: "84–96%" },
                     { treatment: "Dentures", usa: "$1,500–$3,000", uk: "£1,200–£2,500", aus: "AUD 2,000–4,000", can: "CAD 2,000–3,500", india: "₹20,000–₹50,000", savings: "76–93%" }
                   ].map((row, idx) => (
                     <tr 

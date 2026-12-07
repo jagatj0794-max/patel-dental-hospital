@@ -133,43 +133,43 @@ export const ToothColouredFillingView: React.FC<ToothColouredFillingViewProps> =
     {
       title: 'સિંગલ સરફેસ Composite Filling',
       description: 'એક જ દાંતની સપાટી પરની નાની અને સપાટી પરની કેવિટી માટે સામાન્ય દાંતના રંગની રેસ્ટોરેશન.',
-      price: 'કિંમત માટે સંપર્ક કરો'
+      price: '₹2,000 થી શરૂ'
     },
     {
       title: 'મલ્ટી-સરફેસ Composite Filling',
       description: 'બે અથવા વધુ સડેલી સપાટીઓને આવરી લેતી રેસ્ટોરેશન, જે દાંતના કાર્યાત્મક Bite Contoursને પુનઃસ્થાપિત કરે છે.',
-      price: 'કિંમત માટે સંપર્ક કરો'
+      price: '₹3,000 થી શરૂ'
     },
     {
       title: 'આગળના દાંતની Cosmetic Filling',
       description: 'આગળના દાંતના તૂટેલા ભાગ, ગેપ અથવા દેખાતા સડા માટે ચોક્કસ રંગ સાથે મેળ ખાતું Composite Bonding.',
-      price: 'કિંમત માટે સંપર્ક કરો'
+      price: '₹2,500 થી શરૂ'
     },
     {
       title: 'Composite Core Buildup',
       description: 'વધારે સડી ગયેલા અથવા તૂટેલા દાંત માટે દાંતની રચનાને મજબૂત કરવા માટેની Composite Foundation Restoration.',
-      price: 'વધુ વિગતો માટે સંપર્ક કરો'
+      price: '₹2,000 થી શરૂ'
     }
   ] : [
     {
       title: 'Single Surface Composite Filling',
       description: 'Standard tooth-coloured restoration for small superficial cavities on a single tooth surface.',
-      price: 'Contact Us for Pricing'
+      price: '₹2,000 onwards'
     },
     {
       title: 'Multi-Surface Composite Filling',
       description: 'Restoration covering two or more decayed surfaces, restoring functional bite contours.',
-      price: 'Contact Us for Pricing'
+      price: '₹3,000 onwards'
     },
     {
       title: 'Anterior Cosmetic Filling',
       description: 'Precision shade-matched composite bonding for front teeth chips, gaps, or visible decay.',
-      price: 'Contact Us for Pricing'
+      price: '₹2,500 onwards'
     },
     {
       title: 'Composite Core Buildup',
       description: 'Structural composite foundation restoration for extensively decayed or fractured teeth.',
-      price: 'Contact Us for Details'
+      price: '₹2,000 onwards'
     }
   ];
 
@@ -513,7 +513,7 @@ export const ToothColouredFillingView: React.FC<ToothColouredFillingViewProps> =
                     <td className="p-4 sm:p-5 font-bold text-[#081C3A] bg-slate-50/60">
                       {item.title}
                     </td>
-                    <td className={`p-4 sm:p-5 font-bold bg-teal-50/30 border-x border-teal-100 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-[#0D9488]'}`}>
+                    <td className="p-4 sm:p-5 font-bold bg-teal-50/30 border-x border-teal-100 text-[#0D9488]">
                       {item.price}
                     </td>
                     <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-700 font-medium'}`}>

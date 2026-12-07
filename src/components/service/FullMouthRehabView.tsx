@@ -449,7 +449,7 @@ export const FullMouthRehabView: React.FC<FullMouthRehabViewProps> = ({
                                 {language === 'gu' ? "એક આર્ચનું પુનઃનિર્માણ" : "Single-arch rehabilitation"}
                               </td>
                               <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/30 border-x border-teal-100">
-                                {language === 'gu' ? "કિંમત માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                                {language === 'gu' ? "₹1,35,000 થી શરૂ" : "₹1,35,000 onwards"}
                               </td>
                               <td className={`p-4 sm:p-5 font-medium ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-700'}`}>
                                 {language === 'gu' ? "દાંતની એક સંપૂર્ણ આર્ચનું પુનઃનિર્માણ" : "Rebuilding one entire arch of teeth"}
@@ -460,7 +460,7 @@ export const FullMouthRehabView: React.FC<FullMouthRehabViewProps> = ({
                                 {language === 'gu' ? "સંપૂર્ણ મોઢું (બંને આર્ચ)" : "Full-mouth (both arches)"}
                               </td>
                               <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/30 border-x border-teal-100">
-                                {language === 'gu' ? "કિંમત માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                                {language === 'gu' ? "₹2,50,000 થી શરૂ" : "₹2,50,000 onwards"}
                               </td>
                               <td className={`p-4 sm:p-5 font-medium ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-700'}`}>
                                 {language === 'gu' ? "ઉપરની અને નીચેની બંને આર્ચનું સંપૂર્ણ પુનઃનિર્માણ" : "Comprehensive restoration of both upper and lower arches"}
@@ -482,7 +482,7 @@ export const FullMouthRehabView: React.FC<FullMouthRehabViewProps> = ({
                                 {language === 'gu' ? "ઓલ-ઓન-6 - પ્રતિ આર્ચ, ફિક્સ્ડ દાંત" : "All-on-6  -  per arch, fixed teeth"}
                               </td>
                               <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/30 border-x border-teal-100">
-                                {language === 'gu' ? "કિંમત માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                                {language === 'gu' ? "₹2,50,000 થી શરૂ" : "₹2,50,000 onwards"}
                               </td>
                               <td className={`p-4 sm:p-5 font-medium ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-700'}`}>
                                 {language === 'gu' ? "વધુમાં વધુ સ્થિરતા માટે દરેક આર્ચમાં 6 ડેન્ટલ ઇમ્પ્લાન્ટ પર ફિક્સ્ડ દાંત" : "Fixed teeth on 6 dental implants per arch for maximum stability"}

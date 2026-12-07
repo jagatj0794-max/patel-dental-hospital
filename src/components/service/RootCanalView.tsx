@@ -422,7 +422,7 @@ export const RootCanalView: React.FC<RootCanalViewProps> = ({
                                 {language === 'gu' ? "પ્રીમોલરની રૂટ કેનલ સારવાર" : "Premolar Root Canal Treatment"}
                               </td>
                               <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/30 border-x border-teal-100">
-                                {language === 'gu' ? "કિંમત માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                                {language === 'gu' ? "₹3,000 થી શરૂ" : "₹3,000 onwards"}
                               </td>
                               <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-700 font-medium'}`}>
                                 {language === 'gu' ? "મધ્ય ભાગના પ્રીમોલર દાંત જેમાં 1-2 રૂટ કેનલ હોય" : "Mid-arch premolar teeth with 1-2 root canals"}
@@ -433,7 +433,7 @@ export const RootCanalView: React.FC<RootCanalViewProps> = ({
                                 {language === 'gu' ? "મોલરની રૂટ કેનલ સારવાર" : "Molar Root Canal Treatment"}
                               </td>
                               <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/30 border-x border-teal-100">
-                                {language === 'gu' ? "કિંમત માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                                {language === 'gu' ? "₹3,500 થી શરૂ" : "₹3,500 onwards"}
                               </td>
                               <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-700 font-medium'}`}>
                                 {language === 'gu' ? "બહુવિધ રૂટ ધરાવતા પાછળના મોલર દાંત" : "Multi-rooted posterior molar teeth"}
@@ -444,7 +444,7 @@ export const RootCanalView: React.FC<RootCanalViewProps> = ({
                                 {language === 'gu' ? "રૂટ કેનલ રી-ટ્રીટમેન્ટ" : "Root Canal Re-treatment"}
                               </td>
                               <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/30 border-x border-teal-100">
-                                {language === 'gu' ? "કિંમત માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                                {language === 'gu' ? "₹4,500 થી શરૂ" : "₹4,500 onwards"}
                               </td>
                               <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-700 font-medium'}`}>
                                 {language === 'gu' ? "અગાઉ સારવાર કરાયેલી કેનલનું રિવિઝન અથવા રી-ટ્રીટમેન્ટ" : "Revision or re-treatment of previously treated canals"}
@@ -455,7 +455,7 @@ export const RootCanalView: React.FC<RootCanalViewProps> = ({
                                 {language === 'gu' ? "ક્રાઉન" : "Crown"}
                               </td>
                               <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/30 border-x border-teal-100">
-                                {language === 'gu' ? "₹3,500 થી શરૂ" : "₹3,500 onwards"}
+                                {language === 'gu' ? "₹1,500 થી શરૂ" : "₹1,500 onwards"}
                               </td>
                               <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-700 font-medium'}`}>
                                 {language === 'gu' ? "રૂટ કેનલ સારવાર કરાયેલા દાંતનું લાંબા ગાળાનું રક્ષણ અને મજબૂતીકરણ" : "Long-term protection and reinforcement of root-treated teeth"}
@@ -466,7 +466,7 @@ export const RootCanalView: React.FC<RootCanalViewProps> = ({
                                 {language === 'gu' ? "રૂટ કેનલ + ક્રાઉન સંયુક્ત સારવાર" : "Root Canal + Crown bundled treatment"}
                               </td>
                               <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/30 border-x border-teal-100">
-                                {language === 'gu' ? "કિંમત માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                                {language === 'gu' ? "₹5,500 થી શરૂ" : "₹5,500 onwards"}
                               </td>
                               <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-700 font-medium'}`}>
                                 {language === 'gu' ? "કાયમી ક્રાઉન રિસ્ટોરેશન સાથે સંપૂર્ણ સિંગલ સિટિંગ RCT" : "Complete single-sitting RCT with permanent crown restoration"}

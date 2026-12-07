@@ -669,7 +669,7 @@ export const BracesTreatmentView: React.FC<BracesTreatmentViewProps> = ({
                     {language === 'gu' ? "Metal Braces" : "Metal Braces"}
                   </td>
                   <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/30 border-x border-teal-100">
-                    {language === 'gu' ? "કિંમત જાણવા સંપર્ક કરો" : "Contact Us for Pricing"}
+                    {language === 'gu' ? "₹25,000 થી શરૂ" : "₹25,000 onwards"}
                   </td>
                   <td className={`p-4 sm:p-5 font-medium ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-700'}`}>
                     {language === 'gu' ? "દરેક ઉંમર માટે અત્યંત વિશ્વસનીય અને પરવડે તેવી આર્થિક સારવાર" : "Reliable and highly cost-effective alignment for all ages"}
@@ -680,7 +680,7 @@ export const BracesTreatmentView: React.FC<BracesTreatmentViewProps> = ({
                     {language === 'gu' ? "Ceramic Braces" : "Ceramic Braces"}
                   </td>
                   <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/30 border-x border-teal-100">
-                    {language === 'gu' ? "કિંમત જાણવા સંપર્ક કરો" : "Contact Us for Pricing"}
+                    {language === 'gu' ? "₹40,000 થી શરૂ" : "₹40,000 onwards"}
                   </td>
                   <td className={`p-4 sm:p-5 font-medium ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-700'}`}>
                     {language === 'gu' ? "દાંતના રંગ સાથે મેળ ખાતા Brackets સાથે ઓછો દેખાતો દેખાવ" : "Discrete appearance with tooth-colored brackets"}
@@ -691,10 +691,21 @@ export const BracesTreatmentView: React.FC<BracesTreatmentViewProps> = ({
                     {language === 'gu' ? "Self-Ligating Braces" : "Self-Ligating Braces"}
                   </td>
                   <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/30 border-x border-teal-100">
-                    {language === 'gu' ? "કિંમત જાણવા સંપર્ક કરો" : "Contact Us for Pricing"}
+                    {language === 'gu' ? "₹35,000 થી શરૂ" : "₹35,000 onwards"}
                   </td>
                   <td className={`p-4 sm:p-5 font-medium ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-700'}`}>
                     {language === 'gu' ? "ઓછા ઘર્ષણ સાથે ઝડપી સારવાર અને ઓછી ક્લિનિક મુલાકાતો" : "Fewer clinic visits and faster treatment with low friction"}
+                  </td>
+                </tr>
+                <tr className="hover:bg-slate-50/50 transition-colors">
+                  <td className="p-4 sm:p-5 font-bold text-[#081C3A] bg-slate-50/60">
+                    {language === 'gu' ? "Aligners" : "Aligners"}
+                  </td>
+                  <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/30 border-x border-teal-100">
+                    {language === 'gu' ? "₹50,000 થી શરૂ" : "₹50,000 onwards"}
+                  </td>
+                  <td className={`p-4 sm:p-5 font-medium ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-700'}`}>
+                    {language === 'gu' ? "અદ્રશ્ય રીતે દાંત સીધા કરવા માટે ક્લિયર અને કાઢી શકાય તેવા એલાઇનર્સ" : "Clear, removable aligners for discreet teeth straightening"}
                   </td>
                 </tr>
                 <tr className="hover:bg-slate-50/50 transition-colors">

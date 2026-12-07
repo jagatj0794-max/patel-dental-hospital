@@ -446,8 +446,8 @@ export const TeethWhiteningView: React.FC<TeethWhiteningViewProps> = ({
                   <td className="p-4 sm:p-5 font-bold text-[#081C3A] bg-slate-50/60">
                     {language === 'gu' ? "ઇન-ક્લિનિક પ્રોફેશનલ વ્હાઇટનિંગ" : "In-Clinic Professional Whitening"}
                   </td>
-                  <td className={`p-4 sm:p-5 font-bold bg-teal-50/30 border-x border-teal-100 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-[#0D9488]'}`}>
-                    {language === 'gu' ? "કિંમત માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                  <td className="p-4 sm:p-5 font-bold bg-teal-50/30 border-x border-teal-100 text-[#0D9488]">
+                    {language === 'gu' ? "₹5,000 થી શરૂ" : "₹5,000 onwards"}
                   </td>
                   <td className={`p-4 sm:p-5 font-medium ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-700'}`}>
                     {language === 'gu' ? "માત્ર 30 મિનિટના સત્રમાં તરત જ દેખીતું પરિણામ" : "Immediate visible results in a 30-minute session"}
@@ -457,8 +457,8 @@ export const TeethWhiteningView: React.FC<TeethWhiteningViewProps> = ({
                   <td className="p-4 sm:p-5 font-bold text-[#081C3A] bg-slate-50/60">
                     {language === 'gu' ? "હોમ વ્હાઇટનિંગ કિટ" : "Take-Home Whitening Kit"}
                   </td>
-                  <td className={`p-4 sm:p-5 font-bold bg-teal-50/30 border-x border-teal-100 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-[#0D9488]'}`}>
-                    {language === 'gu' ? "કિંમત માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                  <td className="p-4 sm:p-5 font-bold bg-teal-50/30 border-x border-teal-100 text-[#0D9488]">
+                    {language === 'gu' ? "₹3,000 થી શરૂ" : "₹3,000 onwards"}
                   </td>
                   <td className={`p-4 sm:p-5 font-medium ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-700'}`}>
                     {language === 'gu' ? "ઘરે સરળતાથી ઉપયોગ કરવા માટે ડેન્ટિસ્ટ દ્વારા સૂચવવામાં આવેલી સિસ્ટમ્સ" : "Professional systems prescribed for convenient home use"}
