@@ -225,8 +225,8 @@ export const SmileMakeoverView: React.FC<SmileMakeoverViewProps> = ({
                               <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-600 font-medium'}`}>
                                 {language === 'gu' ? "સારવારના સમયગાળા માટે અમારો સંપર્ક કરો" : "Contact Us for Treatment Timeline"}
                               </td>
-                              <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-600 font-medium'}`}>
-                                {language === 'gu' ? "કિંમત માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                              <td className="p-4 sm:p-5 font-bold text-[#0D9488]">
+                                {language === 'gu' ? "₹2,500 થી શરૂ" : "₹2,500 onwards"}
                               </td>
                             </tr>
                             <tr className="hover:bg-slate-50/50 transition-colors">
@@ -239,8 +239,8 @@ export const SmileMakeoverView: React.FC<SmileMakeoverViewProps> = ({
                               <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-600 font-medium'}`}>
                                 {language === 'gu' ? "સારવારના સમયગાળા માટે અમારો સંપર્ક કરો" : "Contact Us for Treatment Timeline"}
                               </td>
-                              <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-600 font-medium'}`}>
-                                {language === 'gu' ? "કિંમત માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                              <td className="p-4 sm:p-5 font-bold text-[#0D9488]">
+                                {language === 'gu' ? "₹5,000 થી શરૂ" : "₹5,000 onwards"}
                               </td>
                             </tr>
                             <tr className="hover:bg-slate-50/50 transition-colors">
@@ -253,8 +253,8 @@ export const SmileMakeoverView: React.FC<SmileMakeoverViewProps> = ({
                               <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-600 font-medium'}`}>
                                 {language === 'gu' ? "સારવારના સમયગાળા માટે અમારો સંપર્ક કરો" : "Contact Us for Treatment Timeline"}
                               </td>
-                              <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-600 font-medium'}`}>
-                                {language === 'gu' ? "કિંમત માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                              <td className="p-4 sm:p-5 font-bold text-[#0D9488]">
+                                {language === 'gu' ? "₹7,000 થી શરૂ" : "₹7,000 onwards"}
                               </td>
                             </tr>
                             <tr className="hover:bg-slate-50/50 transition-colors">
@@ -267,8 +267,8 @@ export const SmileMakeoverView: React.FC<SmileMakeoverViewProps> = ({
                               <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-600 font-medium'}`}>
                                 {language === 'gu' ? "સારવારના સમયગાળા માટે અમારો સંપર્ક કરો" : "Contact Us for Treatment Timeline"}
                               </td>
-                              <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-600 font-medium'}`}>
-                                {language === 'gu' ? "કિંમત માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                              <td className="p-4 sm:p-5 font-bold text-[#0D9488]">
+                                {language === 'gu' ? "₹25,000 થી શરૂ" : "₹25,000 onwards"}
                               </td>
                             </tr>
                             <tr className="hover:bg-slate-50/50 transition-colors">
@@ -281,7 +281,7 @@ export const SmileMakeoverView: React.FC<SmileMakeoverViewProps> = ({
                               <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-600 font-medium'}`}>
                                 {language === 'gu' ? "સારવારના સમયગાળા માટે અમારો સંપર્ક કરો" : "Contact Us for Treatment Timeline"}
                               </td>
-                              <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-600 font-medium'}`}>
+                              <td className="p-4 sm:p-5 font-bold text-[#0D9488]">
                                 {language === 'gu' ? "કિંમત માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
                               </td>
                             </tr>
@@ -295,8 +295,8 @@ export const SmileMakeoverView: React.FC<SmileMakeoverViewProps> = ({
                               <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-600 font-medium'}`}>
                                 {language === 'gu' ? "સારવારના સમયગાળા માટે અમારો સંપર્ક કરો" : "Contact Us for Treatment Timeline"}
                               </td>
-                              <td className={`p-4 sm:p-5 ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-600 font-medium'}`}>
-                                {language === 'gu' ? "કિંમત માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                              <td className="p-4 sm:p-5 font-bold text-[#0D9488]">
+                                {language === 'gu' ? "₹15,000 થી શરૂ" : "₹15,000 onwards"}
                               </td>
                             </tr>
                           </tbody>
