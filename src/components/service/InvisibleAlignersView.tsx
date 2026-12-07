@@ -444,7 +444,7 @@ export const InvisibleAlignersView: React.FC<InvisibleAlignersViewProps> = ({
                                 {language === 'gu' ? "નાનો સુધારો" : "Minor correction"}
                               </td>
                               <td className="p-4 sm:p-5 font-bold text-[#0D9488] bg-teal-50/30 border-x border-teal-100">
-                                {language === 'gu' ? "કિંમત માટે અમારો સંપર્ક કરો" : "Contact Us for Pricing"}
+                                {language === 'gu' ? "₹50,000 થી શરૂ" : "₹50,000 onwards"}
                               </td>
                               <td className={`p-4 sm:p-5 font-sans ${language === 'gu' ? 'text-slate-700 font-semibold' : 'text-slate-700 font-medium'}`}>
                                 {language === 'gu' ? "નાના ફેરફારો અને હળવા એલાઇનમેન્ટ માટે" : "Minor adjustments and slight alignments"}
