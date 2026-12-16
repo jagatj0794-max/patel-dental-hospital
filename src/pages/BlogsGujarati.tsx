@@ -45,6 +45,20 @@ interface BlogPost {
 
 const BLOG_POSTS: BlogPost[] = [
   {
+    id: 'choose-dentist-in-rajkot',
+    title: 'રાજકોટમાં ડેન્ટિસ્ટ કેવી રીતે પસંદ કરવા: મુલાકાત પહેલાં પૂછવા જેવા 7 પ્રશ્નો',
+    excerpt: 'રાજકોટમાં યોગ્ય ડેન્ટિસ્ટ પસંદ કરવા માટે ધ્યાનમાં રાખવા જેવી બાબતો, પૂછવા જેવા 7 મહત્વના પ્રશ્નો અને ક્લિનિક પસંદગીની સરળ માર્ગદર્શિકા વાંચો.',
+    date: '16 ડિસેમ્બર 2026',
+    readingTime: '5 મિનિટનો સમય',
+    category: 'ડેન્ટલ કેર',
+    image: '/choose-dentist-in-rajkot.webp',
+    imageAlt: 'Guide on how to choose the right dentist in Rajkot by Patel Dental Hospital',
+    seoTitle: 'રાજકોટમાં ડેન્ટિસ્ટ કેવી રીતે પસંદ કરવા: મુલાકાત પહેલાં પૂછવા જેવા 7 પ્રશ્નો',
+    metaDescription: 'રાજકોટમાં યોગ્ય ડેન્ટિસ્ટ પસંદ કરવા માટે ધ્યાનમાં રાખવા જેવી બાબતો, પૂછવા જેવા 7 મહત્વના પ્રશ્નો અને ક્લિનિક પસંદગીની સરળ માર્ગદર્શિકા વાંચો.',
+    primaryKeyword: 'dentist in rajkot',
+    secondaryKeywords: ['best dentist in Rajkot', 'dental clinic in Rajkot', 'dental hospital in Rajkot', 'choose dentist Rajkot']
+  },
+  {
     id: 'dental-implant-cost-in-rajkot',
     title: 'રાજકોટમાં ડેન્ટલ ઈમ્પ્લાન્ટ ખર્ચ: કિંમતને કયા પરિબળો અસર કરે છે?',
     excerpt: 'રાજકોટમાં ડેન્ટલ ઈમ્પ્લાન્ટનો ખર્ચ કેટલો થાય છે? કિંમતને અસર કરતા પરિબળો, ઈમ્પ્લાન્ટના પ્રકારો અને યોગ્ય વિકલ્પ કેવી રીતે પસંદ કરવો તે જાણો પટેલ ડેન્ટલ હોસ્પિટલ ખાતે.',
@@ -164,8 +178,8 @@ export default function BlogsGujarati({ openAppointmentModal, setCurrentPage, cu
       "headline": selectedPost.title,
       "description": selectedPost.metaDescription,
       "image": `${origin}${selectedPost.image}`,
-      "datePublished": selectedPost.id === 'dental-implant-cost-in-rajkot' ? '2026-04-15' : selectedPost.id === 'dental-implants-rajkot' ? '2026-08-08' : selectedPost.id === 'braces-vs-clear-aligners' ? '2026-08-01' : '2026-07-25',
-      "dateModified": selectedPost.id === 'dental-implant-cost-in-rajkot' ? '2026-04-15' : selectedPost.id === 'dental-implants-rajkot' ? '2026-08-08' : selectedPost.id === 'braces-vs-clear-aligners' ? '2026-08-01' : '2026-07-25',
+      "datePublished": selectedPost.id === 'choose-dentist-in-rajkot' ? '2026-12-16' : selectedPost.id === 'dental-implant-cost-in-rajkot' ? '2026-04-15' : selectedPost.id === 'dental-implants-rajkot' ? '2026-08-08' : selectedPost.id === 'braces-vs-clear-aligners' ? '2026-08-01' : '2026-07-25',
+      "dateModified": selectedPost.id === 'choose-dentist-in-rajkot' ? '2026-12-16' : selectedPost.id === 'dental-implant-cost-in-rajkot' ? '2026-04-15' : selectedPost.id === 'dental-implants-rajkot' ? '2026-08-08' : selectedPost.id === 'braces-vs-clear-aligners' ? '2026-08-01' : '2026-07-25',
       "author": {
         "@type": "Organization",
         "name": "Patel Dental Hospital",
@@ -240,7 +254,7 @@ export default function BlogsGujarati({ openAppointmentModal, setCurrentPage, cu
     window.scrollTo({ top: 0, behavior: 'instant' });
   };
 
-  const categories = ['બધા', 'ડેન્ટલ ઈમ્પ્લાન્ટ', 'ઓર્થોડોન્ટિક્સ', 'કોસ્મેટિક ડેન્ટિસ્ટ્રી'];
+  const categories = ['બધા', 'ડેન્ટલ કેર', 'ડેન્ટલ ઈમ્પ્લાન્ટ', 'ઓર્થોડોન્ટિક્સ', 'કોસ્મેટિક ડેન્ટિસ્ટ્રી'];
 
   const filteredPosts = BLOG_POSTS.filter(post => {
     const matchesSearch = post.title.toLowerCase().includes(searchQuery.toLowerCase()) || 
@@ -251,6 +265,282 @@ export default function BlogsGujarati({ openAppointmentModal, setCurrentPage, cu
 
   // Render Single Blog Post Detail
   const renderDetailView = () => {
+    if (selectedPostId === 'choose-dentist-in-rajkot') {
+      return (
+        <article className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+          {/* Back button */}
+          <button 
+            onClick={handleBackToList}
+            className="inline-flex items-center gap-2 text-xs font-black text-[#0D9488] uppercase tracking-wider hover:text-[#081C3A] transition-colors mb-6 cursor-pointer"
+          >
+            <ArrowLeft className="h-4 w-4" /> બ્લોગ લિસ્ટ પર પાછા જાઓ
+          </button>
+
+          {/* Article Header */}
+          <header className="space-y-4 mb-8 text-left">
+            <span className="inline-flex items-center gap-1.5 text-[11px] sm:text-xs font-black text-[#0D9488] uppercase tracking-widest px-3 py-1 bg-teal-50/80 rounded-full border border-teal-100/60 font-sans">
+              <Tag className="h-3 w-3" /> ડેન્ટલ કેર
+            </span>
+            <h1 className="font-sans font-black text-2xl sm:text-3xl lg:text-4xl text-[#081C3A] leading-tight tracking-tight text-left">
+              How to Choose a Dentist in Rajkot: 7 Questions to Ask Before Visiting
+            </h1>
+            <div className="flex flex-wrap items-center gap-4 text-xs font-semibold text-slate-500 pt-1">
+              <span className="flex items-center gap-1.5">
+                <Calendar className="h-4 w-4 text-[#0D9488]" /> 16 December 2026
+              </span>
+              <span className="h-1 w-1 bg-slate-300 rounded-full" />
+              <span className="flex items-center gap-1.5">
+                <Clock className="h-4 w-4 text-[#0D9488]" /> 5 min read
+              </span>
+            </div>
+          </header>
+
+          {/* Featured Image */}
+          <div className="aspect-[16/9] w-full rounded-2xl sm:rounded-3xl overflow-hidden mb-10 border border-slate-100 shadow-2xs">
+            <img 
+              src="/choose-dentist-in-rajkot.webp" 
+              alt="Guide on how to choose the right dentist in Rajkot by Patel Dental Hospital" 
+              className="w-full h-full object-cover object-center"
+              referrerPolicy="no-referrer"
+            />
+          </div>
+
+          {/* Table of Contents & Quick Navigation */}
+          <div className="bg-[#FAFAFC] border border-slate-200/60 rounded-2xl p-5 mb-10 text-left">
+            <h3 className="font-sans font-bold text-[#081C3A] text-sm uppercase tracking-wide mb-3 flex items-center gap-2">
+              <BookOpen className="h-4 w-4 text-[#0D9488]" /> Table of Contents
+            </h3>
+            <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-2 text-xs sm:text-sm font-semibold text-[#0D9488]">
+              <li><a href="#intro" className="hover:underline flex items-center gap-1">1. Introduction <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#why-right-dentist" className="hover:underline flex items-center gap-1">2. Why Choosing the Right Dentist Matters <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#key-questions" className="hover:underline flex items-center gap-1">3. 7 Key Questions to Ask <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#verify-credentials" className="hover:underline flex items-center gap-1">4. How to Verify Credentials <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#red-flags" className="hover:underline flex items-center gap-1">5. Red Flags to Watch Out For <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#why-patel" className="hover:underline flex items-center gap-1">6. Why Choose Patel Dental Hospital <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#checklist" className="hover:underline flex items-center gap-1">7. First-Time Dental Visit Checklist <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#consultation" className="hover:underline flex items-center gap-1">8. Schedule a Consultation <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+            </ul>
+          </div>
+
+          {/* Article Sections */}
+          <div className="prose prose-teal max-w-none text-slate-600 space-y-8 font-sans font-medium text-sm sm:text-base leading-relaxed text-left">
+            
+            {/* Introduction */}
+            <section id="intro" className="scroll-mt-24 space-y-3">
+              <p>
+                Finding the right dental clinic in Rajkot is an important decision for your family’s long-term oral health. With many clinics available, knowing what standards to look for helps you choose a dentist who provides safe, transparent, and effective care.
+              </p>
+              <p>
+                At Patel Dental Hospital, we believe in helping patients make well-informed healthcare choices. In this guide, we outline the key questions to ask, credentials to verify, and red flags to watch out for before your first visit.
+              </p>
+            </section>
+
+            {/* Why Choosing the Right Dentist Matters */}
+            <section id="why-right-dentist" className="scroll-mt-24 space-y-3">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                Why Choosing the Right Dentist Matters
+              </h2>
+              <p>
+                A professional dentist does more than just treat an aching tooth. They:
+              </p>
+              <ul className="space-y-2 pl-4 list-disc text-slate-600">
+                <li>Diagnose dental issues accurately in their early stages.</li>
+                <li>Explain all possible treatment options clearly.</li>
+                <li>Maintain high medical sterilization and hygiene standards.</li>
+                <li>Provide clear post-treatment follow-up and care instructions.</li>
+              </ul>
+              <p>
+                Selecting an unverified or outdated clinic can risk misdiagnosis, procedural complications, or unexpected costs.
+              </p>
+            </section>
+
+            {/* 7 Key Questions to Ask Your Prospective Dentist */}
+            <section id="key-questions" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                7 Key Questions to Ask Your Prospective Dentist
+              </h2>
+              <div className="space-y-5">
+                <div className="space-y-1.5">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">1. Are You Registered with the Dental Council?</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">
+                    Always verify that the dentist is officially registered with the Dental Council of India (DCI) or the State Dental Council. This confirms they hold recognized qualifications and adhere to professional healthcare standards.
+                  </p>
+                </div>
+
+                <div className="space-y-1.5">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">2. What Is Your Experience in This Specific Procedure?</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">
+                    Clinical experience matters, especially for specialized procedures like <a href="/services/dental-implants/" className="text-[#0D9488] font-bold hover:underline">Dental Implants</a>, <a href="/services/root-canal-treatment/" className="text-[#0D9488] font-bold hover:underline">Root Canal Treatment</a>, or <a href="/services/invisible-aligners/" className="text-[#0D9488] font-bold hover:underline">Invisible Aligners</a>. Ask how frequently the clinic performs your required treatment.
+                  </p>
+                </div>
+
+                <div className="space-y-1.5">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">3. What Diagnostic Equipment Do You Use?</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">
+                    Modern diagnostic tools improve accuracy, reduce treatment time, and ensure patient comfort:
+                  </p>
+                  <ul className="space-y-1.5 pl-4 list-disc text-xs sm:text-sm text-slate-600">
+                    <li><strong>Digital X-rays (RVG):</strong> High-resolution imaging with minimal radiation.</li>
+                    <li><strong>3D CBCT Scans:</strong> Critical for precision planning in implant surgeries and complex extractions.</li>
+                    <li><strong>Autoclave Sterilization Units:</strong> Standard protocol for clinical safety.</li>
+                  </ul>
+                </div>
+
+                <div className="space-y-1.5">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">4. What Are the Complete Estimated Fees?</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">
+                    A transparent clinic provides a clear fee structure upfront:
+                  </p>
+                  <ul className="space-y-1.5 pl-4 list-disc text-xs sm:text-sm text-slate-600">
+                    <li>Free consultation or upfront initial evaluation fee</li>
+                    <li>Step-by-step cost breakdown for the recommended treatment</li>
+                    <li>Available payment options or zero-interest EMI plans for extensive procedures</li>
+                  </ul>
+                </div>
+
+                <div className="space-y-1.5">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">5. How Do You Handle Urgent Dental Concerns?</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">
+                    Ask about the clinic’s appointment process for toothaches or emergency dental visits during working hours, and what instructions to follow if pain starts suddenly.
+                  </p>
+                </div>
+
+                <div className="space-y-1.5">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">6. Can You Explain the Treatment Plan in Detail?</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">
+                    A good dentist will explain:
+                  </p>
+                  <ul className="space-y-1.5 pl-4 list-disc text-xs sm:text-sm text-slate-600">
+                    <li>What caused the problem.</li>
+                    <li>Why a particular treatment is recommended.</li>
+                    <li>How many visits will be needed and what the recovery timeline looks like.</li>
+                  </ul>
+                </div>
+
+                <div className="space-y-1.5">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">7. What Sterilization Protocols Do You Follow?</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">
+                    Patient safety depends on strict infection control:
+                  </p>
+                  <ul className="space-y-1.5 pl-4 list-disc text-xs sm:text-sm text-slate-600">
+                    <li>Complete autoclaving of non-disposable instruments between patients.</li>
+                    <li>Use of single-use disposable gloves, suction tips, and barrier films.</li>
+                    <li>Sanitized operatories and clean clinical surroundings.</li>
+                  </ul>
+                </div>
+              </div>
+            </section>
+
+            {/* How to Verify a Dentist's Credentials in Rajkot */}
+            <section id="verify-credentials" className="scroll-mt-24 space-y-3">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                How to Verify a Dentist's Credentials in Rajkot
+              </h2>
+              <ul className="space-y-2 pl-4 list-disc text-slate-600">
+                <li><strong>Check Registration:</strong> Legitimate clinics display the practitioner's degree certificates and state registration numbers in the clinic.</li>
+                <li><strong>Visit the Clinic in Person:</strong> Observe the cleanliness of the waiting area and treatment rooms.</li>
+                <li><strong>Read Real Reviews:</strong> Check verified patient experiences on Google Maps to gauge service quality and staff behavior.</li>
+              </ul>
+            </section>
+
+            {/* Red Flags to Watch Out For */}
+            <section id="red-flags" className="scroll-mt-24 space-y-3">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                Red Flags to Watch Out For
+              </h2>
+              <p>
+                Be cautious if you notice any of the following during a dental visit:
+              </p>
+              <ul className="space-y-2 pl-4 list-disc text-slate-600">
+                <li>No clear qualifications or registration details displayed.</li>
+                <li>Failure to wear standard protective equipment (gloves, masks).</li>
+                <li>Pressure to agree to expensive, complex procedures immediately without explanation.</li>
+                <li>Vague or hidden fee structures without written estimates.</li>
+                <li>Poorly maintained, unhygienic treatment operatories.</li>
+              </ul>
+            </section>
+
+            {/* Why Choose Patel Dental Hospital, Rajkot? */}
+            <section id="why-patel" className="scroll-mt-24 space-y-3">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                Why Choose Patel Dental Hospital, Rajkot?
+              </h2>
+              <p>
+                Serving patients in Rajkot since 2012, Patel Dental Hospital is committed to ethical, transparent, and patient-centered dental care led by Dr. Vipul Patel and Dr. Kinjal Patel.
+              </p>
+              <ul className="space-y-2 pl-4 list-disc text-slate-600">
+                <li><strong>Qualified &amp; Registered Clinicians:</strong> Certified practitioners registered with the dental council.</li>
+                <li><strong>Advanced Technology:</strong> In-house digital X-rays, 3D CBCT imaging, and medical-grade sterilization.</li>
+                <li><strong>Transparent Pricing:</strong> Free Consultation available. Complete, detailed treatment estimates before procedure begins.</li>
+                <li><strong><a href="/services/" className="text-[#0D9488] font-bold hover:underline">Comprehensive Dental Services</a>:</strong> From routine check-ups and root canals to dental implants and aligners under one roof.</li>
+                <li><strong>Two Convenient Locations in Rajkot:</strong> Accessible clinics at Gayatri Nagar and Amin Marg.</li>
+              </ul>
+            </section>
+
+            {/* First-Time Dental Visit Checklist */}
+            <section id="checklist" className="scroll-mt-24 space-y-3">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                First-Time Dental Visit Checklist
+              </h2>
+              <p>
+                Before leaving the clinic, make sure you have:
+              </p>
+              <ul className="space-y-2 pl-4 list-disc text-slate-600">
+                <li>A clear understanding of your diagnosis and treatment options</li>
+                <li>A clear fee estimate before treatment starts</li>
+                <li>Timeline and number of sittings required</li>
+                <li>Post-care instructions or prescription if needed</li>
+              </ul>
+            </section>
+
+            {/* Schedule a Dental Consultation in Rajkot */}
+            <section id="consultation" className="scroll-mt-24 space-y-3">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                Schedule a Dental Consultation in Rajkot
+              </h2>
+              <p>
+                If you have questions about your oral health or wish to get a professional dental assessment:
+              </p>
+              <div className="p-4 sm:p-5 bg-slate-50 border border-slate-200 rounded-xl space-y-2 text-xs sm:text-sm text-slate-700">
+                <p><strong>Consultation:</strong> Free Consultation</p>
+                <p><strong>Gayatri Nagar Branch:</strong> 1st Floor, Rameshwar Complex, Opp. SBI Bank, Jalaram Chowk, Rajkot</p>
+                <p><strong>Amin Marg Branch:</strong> 1st Floor, Business Centrum Complex, Pandit Dindayal Upadhyay Road, Rajkot</p>
+                <p><strong>Timings:</strong> Monday to Saturday: 9:00 AM – 1:00 PM &amp; 4:00 PM – 8:00 PM (Sunday Closed)</p>
+                <p><strong>Appointments / Inquiries:</strong> <a href="tel:+919510397046" className="text-[#0D9488] font-bold hover:underline">+91 95103 97046</a> · <a href="/contact/" className="text-[#0D9488] font-bold hover:underline">Contact Patel Dental Hospital</a></p>
+              </div>
+            </section>
+
+          </div>
+
+          {/* Final CTA Box */}
+          <footer className="mt-12 p-6 sm:p-8 bg-[#081C3A] text-white rounded-2xl sm:rounded-3xl text-center space-y-4">
+            <h3 className="font-sans font-black text-xl sm:text-2xl tracking-tight">
+              Looking for a Trusted Dentist in Rajkot?
+            </h3>
+            <p className="text-slate-300 text-xs sm:text-sm max-w-xl mx-auto font-medium">
+              Book a free dental consultation at Patel Dental Hospital to discuss your oral health with our experienced clinicians.
+            </p>
+            <div className="pt-2 flex flex-wrap justify-center gap-4">
+              <button
+                onClick={() => openAppointmentModal('General Consultation')}
+                className="px-6 py-3 bg-[#0D9488] hover:bg-teal-600 text-white font-bold text-xs sm:text-sm uppercase tracking-wider rounded-xl shadow-md transition-all cursor-pointer"
+              >
+                Book Free Consultation
+              </button>
+              <a
+                href={getWhatsAppUrl("Hello Patel Dental Hospital, I would like to book a dental consultation in Rajkot. Please share the available appointment slots.")}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 px-6 py-3 bg-[#25D366] hover:bg-emerald-600 text-white font-bold text-xs sm:text-sm uppercase tracking-wider rounded-xl shadow-md transition-all cursor-pointer"
+              >
+                <Phone className="h-4 w-4" /> WhatsApp Us
+              </a>
+            </div>
+          </footer>
+        </article>
+      );
+    }
+
     if (selectedPostId === 'dental-implant-cost-in-rajkot') {
       return (
         <article className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
