@@ -243,6 +243,13 @@ const baseRoutes = [
     keywords: 'Tooth Filling, Composite Filling, Tooth Coloured Filling, Dental Filling, Cavity Restoration, Best Dentist in Rajkot, Dental Clinic Rajkot, Preventive Dentistry, Patel Dental Hospital'
   },
   {
+    path: '/blog/dental-implant-cost-in-rajkot',
+    pageId: 'blog/dental-implant-cost-in-rajkot',
+    title: 'રાજકોટમાં ડેન્ટલ ઇમ્પ્લાન્ટ ખર્ચ: કિંમતને કયા પરિબળો અસર કરે છે?',
+    description: 'રાજકોટમાં ડેન્ટલ ઇમ્પ્લાન્ટનો ખર્ચ કેટલો થાય છે, કિંમતને કયા પરિબળો અસર કરે છે અને યોગ્ય વિકલ્પ કેવી રીતે પસંદ કરવો તે જાણો પટેલ ડેન્ટલ હોસ્પિટલ પાસેથી.',
+    keywords: 'dental implant cost in Rajkot, Dental Implants in Rajkot, best dental clinic in Rajkot, dental implant cost'
+  },
+  {
     path: '/blog/dental-implants-rajkot',
     pageId: 'blog/dental-implants-rajkot',
     title: 'રાજકોટમાં ડેન્ટલ ઇમ્પ્લાન્ટ: સારવાર, ફાયદા અને ખર્ચ',
@@ -288,6 +295,7 @@ const englishTitles: Record<string, string> = {
   'blogs': 'Dental Health Blog & Articles | Patel Dental Hospital',
   'doctors': 'Our Doctors in Rajkot | Patel Dental Hospital',
   'contact': 'Contact & Appointments | Patel Dental Hospital Rajkot',
+  'blog/dental-implant-cost-in-rajkot': 'Dental Implant Cost in Rajkot: What Factors Affect the Price? | Patel Dental Hospital',
   'blog/dental-implants-rajkot': 'Dental Implants in Rajkot: Cost, Procedure & Benefits | Patel Dental Hospital',
   'blog/braces-vs-clear-aligners': 'Braces vs Clear Aligners: Which Should You Choose?',
   'blog/maintain-white-teeth-after-whitening': 'Keep Teeth White After Whitening | Patel Dental'
@@ -316,6 +324,7 @@ const englishDescriptions: Record<string, string> = {
   'blogs': 'Read dental care tips and articles on implants, braces, aligners, whitening and oral hygiene from Patel Dental Hospital, Rajkot.',
   'doctors': 'Meet the dentists at Patel Dental Hospital, Rajkot. Learn about their qualifications, experience and areas of treatment, and book an appointment.',
   'contact': 'Find the address, phone number and timings of Patel Dental Hospital, Rajkot. Contact us for a check-up or treatment and book an appointment.',
+  'blog/dental-implant-cost-in-rajkot': 'Looking for dental implant cost in Rajkot? Learn what affects implant pricing, types of implants, and how to choose the right option at Patel Dental Hospital.',
   'blog/dental-implants-rajkot': 'Learn what dental implants are, the treatment stages, benefits and factors that affect cost in Rajkot, in a simple guide from Patel Dental Hospital.',
   'blog/braces-vs-clear-aligners': 'Compare braces and clear aligners in Rajkot: differences, pros and cons, and how to choose the right option for your case.',
   'blog/maintain-white-teeth-after-whitening': 'Simple tips on food habits, brushing and care to help your teeth stay bright for longer after teeth whitening, from Patel Dental Hospital.'
@@ -368,6 +377,7 @@ const ROUTE_LASTMOD: Record<string, string> = {
   'services/teeth-whitening': '2026-12-01',
   'services/wisdom-tooth-surgery': '2026-12-01',
   'services/tooth-coloured-filling': '2026-12-01',
+  'blog/dental-implant-cost-in-rajkot': '2026-04-15',
   'blog/dental-implants-rajkot': '2026-08-08',
   'blog/braces-vs-clear-aligners': '2026-08-01',
   'blog/maintain-white-teeth-after-whitening': '2026-07-25'
@@ -396,6 +406,7 @@ const ROUTE_METADATA: Record<string, { changefreq: string; priority: number }> =
   'services/teeth-whitening': { changefreq: 'monthly', priority: 0.8 },
   'services/wisdom-tooth-surgery': { changefreq: 'monthly', priority: 0.8 },
   'services/tooth-coloured-filling': { changefreq: 'monthly', priority: 0.8 },
+  'blog/dental-implant-cost-in-rajkot': { changefreq: 'monthly', priority: 0.9 },
   'blog/dental-implants-rajkot': { changefreq: 'monthly', priority: 0.9 },
   'blog/braces-vs-clear-aligners': { changefreq: 'monthly', priority: 0.9 },
   'blog/maintain-white-teeth-after-whitening': { changefreq: 'monthly', priority: 0.9 }

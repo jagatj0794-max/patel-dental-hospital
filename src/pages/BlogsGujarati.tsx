@@ -45,6 +45,20 @@ interface BlogPost {
 
 const BLOG_POSTS: BlogPost[] = [
   {
+    id: 'dental-implant-cost-in-rajkot',
+    title: 'રાજકોટમાં ડેન્ટલ ઈમ્પ્લાન્ટ ખર્ચ: કિંમતને કયા પરિબળો અસર કરે છે?',
+    excerpt: 'રાજકોટમાં ડેન્ટલ ઈમ્પ્લાન્ટનો ખર્ચ કેટલો થાય છે? કિંમતને અસર કરતા પરિબળો, ઈમ્પ્લાન્ટના પ્રકારો અને યોગ્ય વિકલ્પ કેવી રીતે પસંદ કરવો તે જાણો પટેલ ડેન્ટલ હોસ્પિટલ ખાતે.',
+    date: '15 એપ્રિલ 2026',
+    readingTime: '6 મિનિટનો સમય',
+    category: 'ડેન્ટલ ઈમ્પ્લાન્ટ',
+    image: '/dental-implant-cost-in-rajkot.webp',
+    imageAlt: 'રાજકોટમાં પટેલ ડેન્ટલ હોસ્પિટલ ખાતે ડેન્ટલ ઈમ્પ્લાન્ટ ખર્ચ અને ટ્રીટમેન્ટ માર્ગદર્શિકા',
+    seoTitle: 'રાજકોટમાં ડેન્ટલ ઈમ્પ્લાન્ટ ખર્ચ: કિંમતને કયા પરિબળો અસર કરે છે?',
+    metaDescription: 'રાજકોટમાં ડેન્ટલ ઈમ્પ્લાન્ટનો ખર્ચ કેટલો થાય છે? કિંમતને અસર કરતા પરિબળો, ઈમ્પ્લાન્ટના પ્રકારો અને યોગ્ય વિકલ્પ કેવી રીતે પસંદ કરવો તે જાણો પટેલ ડેન્ટલ હોસ્પિટલ ખાતે.',
+    primaryKeyword: 'dental implant cost in Rajkot',
+    secondaryKeywords: ['dental implants in Rajkot', 'implant cost Rajkot', 'single tooth implant cost', 'full mouth implant cost Rajkot']
+  },
+  {
     id: 'dental-implants-rajkot',
     title: 'રાજકોટમાં ડેન્ટલ ઈમ્પ્લાન્ટ: ટ્રીટમેન્ટ, ફાયદા અને ખર્ચની સંપૂર્ણ માર્ગદર્શિકા',
     excerpt: 'પટેલ ડેન્ટલ હોસ્પિટલ, રાજકોટ ખાતે ડેન્ટલ ઈમ્પ્લાન્ટ ટ્રીટમેન્ટની સંપૂર્ણ માર્ગદર્શિકા વાંચો: ખર્ચ, પ્રક્રિયા અને ફાયદા.',
@@ -150,8 +164,8 @@ export default function BlogsGujarati({ openAppointmentModal, setCurrentPage, cu
       "headline": selectedPost.title,
       "description": selectedPost.metaDescription,
       "image": `${origin}${selectedPost.image}`,
-      "datePublished": selectedPost.id === 'dental-implants-rajkot' ? '2026-08-08' : selectedPost.id === 'braces-vs-clear-aligners' ? '2026-08-01' : '2026-07-25',
-      "dateModified": selectedPost.id === 'dental-implants-rajkot' ? '2026-08-08' : selectedPost.id === 'braces-vs-clear-aligners' ? '2026-08-01' : '2026-07-25',
+      "datePublished": selectedPost.id === 'dental-implant-cost-in-rajkot' ? '2026-04-15' : selectedPost.id === 'dental-implants-rajkot' ? '2026-08-08' : selectedPost.id === 'braces-vs-clear-aligners' ? '2026-08-01' : '2026-07-25',
+      "dateModified": selectedPost.id === 'dental-implant-cost-in-rajkot' ? '2026-04-15' : selectedPost.id === 'dental-implants-rajkot' ? '2026-08-08' : selectedPost.id === 'braces-vs-clear-aligners' ? '2026-08-01' : '2026-07-25',
       "author": {
         "@type": "Organization",
         "name": "Patel Dental Hospital",
@@ -237,6 +251,382 @@ export default function BlogsGujarati({ openAppointmentModal, setCurrentPage, cu
 
   // Render Single Blog Post Detail
   const renderDetailView = () => {
+    if (selectedPostId === 'dental-implant-cost-in-rajkot') {
+      return (
+        <article className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+          {/* Back button */}
+          <button 
+            onClick={handleBackToList}
+            className="inline-flex items-center gap-2 text-xs font-black text-[#0D9488] uppercase tracking-wider hover:text-[#081C3A] transition-colors mb-6 cursor-pointer"
+          >
+            <ArrowLeft className="h-4 w-4" /> બ્લોગ લિસ્ટ પર પાછા જાઓ
+          </button>
+
+          {/* Article Header */}
+          <header className="space-y-4 mb-8 text-left">
+            <span className="inline-flex items-center gap-1.5 text-[11px] sm:text-xs font-black text-[#0D9488] uppercase tracking-widest px-3 py-1 bg-teal-50/80 rounded-full border border-teal-100/60 font-sans">
+              <Tag className="h-3 w-3" /> ડેન્ટલ ઈમ્પ્લાન્ટ
+            </span>
+            <h1 className="font-sans font-black text-2xl sm:text-3xl lg:text-4xl text-[#081C3A] leading-tight tracking-tight text-left">
+              Dental Implant Cost in Rajkot: What Factors Affect the Price?
+            </h1>
+            <div className="flex flex-wrap items-center gap-4 text-xs font-semibold text-slate-500 pt-1">
+              <span className="flex items-center gap-1.5">
+                <Calendar className="h-4 w-4 text-[#0D9488]" /> 15 April 2026
+              </span>
+              <span className="h-1 w-1 bg-slate-300 rounded-full" />
+              <span className="flex items-center gap-1.5">
+                <Clock className="h-4 w-4 text-[#0D9488]" /> 6 min read
+              </span>
+            </div>
+          </header>
+
+          {/* Featured Image */}
+          <div className="aspect-[16/9] w-full rounded-2xl sm:rounded-3xl overflow-hidden mb-10 border border-slate-100 shadow-2xs">
+            <img 
+              src="/dental-implant-cost-in-rajkot.webp" 
+              alt="Dental implant cost in Rajkot pricing factors and treatment guide at Patel Dental Hospital" 
+              className="w-full h-full object-cover object-center"
+              referrerPolicy="no-referrer"
+            />
+          </div>
+
+          {/* Table of Contents & Quick Navigation */}
+          <div className="bg-[#FAFAFC] border border-slate-200/60 rounded-2xl p-5 mb-10 text-left">
+            <h3 className="font-sans font-bold text-[#081C3A] text-sm uppercase tracking-wide mb-3 flex items-center gap-2">
+              <BookOpen className="h-4 w-4 text-[#0D9488]" /> Table of Contents
+            </h3>
+            <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-2 text-xs sm:text-sm font-semibold text-[#0D9488]">
+              <li><a href="#intro" className="hover:underline flex items-center gap-1">1. Introduction <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#what-is" className="hover:underline flex items-center gap-1">2. What is a Dental Implant? <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#price-range" className="hover:underline flex items-center gap-1">3. Dental Implant Cost: Price Range <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#factors" className="hover:underline flex items-center gap-1">4. Factors That Affect Cost <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#types-table" className="hover:underline flex items-center gap-1">5. Types of Implants Available <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#cost-breakdown" className="hover:underline flex items-center gap-1">6. Cost Breakdown in Rajkot <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#why-choose" className="hover:underline flex items-center gap-1">7. Why Choose Patel Dental Hospital <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#process" className="hover:underline flex items-center gap-1">8. Treatment Process: Step by Step <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#key-factors" className="hover:underline flex items-center gap-1">9. Key Determination Factors <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#payment-emi" className="hover:underline flex items-center gap-1">10. Payment & EMI Options <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#consultation" className="hover:underline flex items-center gap-1">11. Schedule a Consultation <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#faq" className="hover:underline flex items-center gap-1">12. Frequently Asked Questions <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+            </ul>
+          </div>
+
+          {/* Article Sections */}
+          <div className="prose prose-teal max-w-none text-slate-600 space-y-8 font-sans font-medium text-sm sm:text-base leading-relaxed text-left">
+            
+            {/* Section 1: Introduction */}
+            <section id="intro" className="scroll-mt-24 space-y-3">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                1. Introduction
+              </h2>
+              <p>
+                If you're searching for dental implant cost in Rajkot, you're not alone. Many patients want to understand what affects the price before making a decision. At Patel Dental Hospital, we believe in transparent pricing and helping you make an informed choice.
+              </p>
+              <p>
+                In this guide, we'll break down everything you need to know about dental implant pricing in Rajkot. Explore our comprehensive <a href="/services/dental-implants/" className="text-[#0D9488] font-bold hover:underline">dental implants service</a> or browse <a href="/services/" className="text-[#0D9488] font-bold hover:underline">all services</a> to learn more about our complete oral care solutions.
+              </p>
+            </section>
+
+            {/* Section 2: What is a Dental Implant? */}
+            <section id="what-is" className="scroll-mt-24 space-y-3">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                2. What is a Dental Implant?
+              </h2>
+              <p>
+                A dental implant is a titanium post that replaces the root of a missing tooth. Once placed, a crown is attached to restore the tooth's function and appearance. Implants are considered one of the most durable and natural-looking solutions for missing teeth.
+              </p>
+            </section>
+
+            {/* Section 3: Dental Implant Cost in Rajkot: Price Range */}
+            <section id="price-range" className="scroll-mt-24 space-y-3">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                3. Dental Implant Cost in Rajkot: Price Range
+              </h2>
+              <p>
+                At Patel Dental Hospital, dental implants start from ₹15,000 per implant. However, the final cost can vary based on several factors.
+              </p>
+              <div className="p-4 bg-teal-50/50 border border-teal-100 rounded-xl text-xs sm:text-sm text-teal-950 font-medium">
+                <strong>Note:</strong> The price mentioned is a starting point. Your actual cost may vary depending on your specific dental condition, the type of implant chosen, and additional procedures required.
+              </div>
+            </section>
+
+            {/* Section 4: Factors That Affect Dental Implant Cost */}
+            <section id="factors" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                4. Factors That Affect Dental Implant Cost
+              </h2>
+              <div className="space-y-4">
+                <div className="space-y-1">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">1. Type of Implant System</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">Different implant brands offer varying levels of quality and warranty. Premium brands may cost more but come with longer warranties and better success rates.</p>
+                </div>
+                <div className="space-y-1">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">2. Number of Implants Needed</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">Single tooth implant costs less than full mouth rehabilitation. Multiple implants may qualify for package pricing.</p>
+                </div>
+                <div className="space-y-1">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">3. Bone Quality and Quantity</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">If your jawbone has weakened due to prolonged tooth loss, you may need a bone graft before implant placement. This adds to the overall cost.</p>
+                </div>
+                <div className="space-y-1">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">4. Additional Procedures</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">Some patients require sinus lifts, tooth extractions before implant, or temporary prostheses during healing.</p>
+                </div>
+                <div className="space-y-1">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">5. Crown Material</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">The crown attached to the implant can be made from porcelain-fused-to-metal (PFM), Zirconia (more aesthetic, higher cost), or full ceramic.</p>
+                </div>
+                <div className="space-y-1">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">6. Dentist's Experience</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">Experienced implantologists may charge more, but their expertise reduces the risk of complications.</p>
+                </div>
+              </div>
+            </section>
+
+            {/* Section 5: Types of Dental Implants Available */}
+            <section id="types-table" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                5. Types of Dental Implants Available
+              </h2>
+              <div className="overflow-x-auto border border-slate-200 rounded-xl">
+                <table className="w-full text-left border-collapse text-xs sm:text-sm">
+                  <thead>
+                    <tr className="bg-slate-50 border-b border-slate-200 text-[#081C3A] font-bold">
+                      <th className="p-3.5">Implant Type</th>
+                      <th className="p-3.5">Best For</th>
+                      <th className="p-3.5">Estimated Cost Range</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-slate-100 text-slate-600">
+                    <tr>
+                      <td className="p-3.5 font-bold text-[#081C3A]">Single Tooth Implant</td>
+                      <td className="p-3.5">One missing tooth</td>
+                      <td className="p-3.5">₹15,000 – ₹45,000+</td>
+                    </tr>
+                    <tr>
+                      <td className="p-3.5 font-bold text-[#081C3A]">Multiple Implants</td>
+                      <td className="p-3.5">Several missing teeth</td>
+                      <td className="p-3.5">Customized package</td>
+                    </tr>
+                    <tr>
+                      <td className="p-3.5 font-bold text-[#081C3A]">All-on-4 / All-on-6</td>
+                      <td className="p-3.5">Full mouth rehabilitation</td>
+                      <td className="p-3.5">₹2,50,000 - 4,50,000</td>
+                    </tr>
+                    <tr>
+                      <td className="p-3.5 font-bold text-[#081C3A]">Immediate Load Implants</td>
+                      <td className="p-3.5">Same-day teeth</td>
+                      <td className="p-3.5">Higher cost</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            {/* Section 6: How Much Do Dental Implants Cost in Rajkot? */}
+            <section id="cost-breakdown" className="scroll-mt-24 space-y-3">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                6. How Much Do Dental Implants Cost in Rajkot?
+              </h2>
+              <p>
+                The starting prices for dental implant procedures at Patel Dental Hospital are structured as follows:
+              </p>
+              <ul className="space-y-2 pl-4 list-disc text-slate-600">
+                <li><strong>Single Tooth Implant:</strong> Starts from ₹15,000 onwards</li>
+                <li><strong>Multiple Teeth Implants:</strong> Starts from ₹48,500 onwards</li>
+                <li><strong>Full Mouth Dental Implants:</strong> Starts from ₹2,50,000 onwards</li>
+              </ul>
+              <p className="text-xs text-slate-500 italic pt-1">
+                Note: Final treatment cost depends on bone condition, choice of implant brand, and individual clinical assessment.
+              </p>
+            </section>
+
+            {/* Section 7: Why Choose Patel Dental Hospital for Dental Implants? */}
+            <section id="why-choose" className="scroll-mt-24 space-y-3">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                7. Why Choose Patel Dental Hospital for Dental Implants?
+              </h2>
+              <ul className="space-y-2 pl-4 list-disc text-slate-600">
+                <li><strong>Experienced Team:</strong> Our dentists have years of experience in implantology.</li>
+                <li><strong>Advanced Technology:</strong> We use modern equipment for precise implant placement.</li>
+                <li><strong>Transparent Pricing:</strong> No hidden charges. You'll know the full cost before treatment.</li>
+                <li><strong>Personalized Care:</strong> Every patient gets a customized treatment plan.</li>
+              </ul>
+            </section>
+
+            {/* Section 8: Dental Implant Process: Step by Step */}
+            <section id="process" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                8. Dental Implant Process: Step by Step
+              </h2>
+              <div className="space-y-3">
+                <p>1. <strong>Consultation:</strong> We examine your mouth, take X-rays or CBCT scans, and discuss your options.</p>
+                <p>2. <strong>Treatment Planning:</strong> Based on your bone health and budget, we recommend the right implant.</p>
+                <p>3. <strong>Implant Placement:</strong> The titanium post is surgically placed under local anesthesia.</p>
+                <p>4. <strong>Healing Period:</strong> 3–6 months for the implant to fuse with the bone (osseointegration).</p>
+                <p>5. <strong>Crown Placement:</strong> Once healed, a custom crown is attached to restore function.</p>
+              </div>
+            </section>
+
+            {/* Section 9: Key Factors That Determine Dental Implant Cost */}
+            <section id="key-factors" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                9. Key Factors That Determine Dental Implant Cost
+              </h2>
+              <p>
+                The cost of dental implants is not one-size-fits-all. Several clinical and technical factors determine the final estimate:
+              </p>
+              <div className="space-y-3">
+                <p>1. <strong>Number of Implants Needed:</strong> Replacing a single tooth requires one titanium post and crown. Replacing multiple teeth or an entire dental arch requires strategic implant placement (such as All-on-4 or All-on-6 techniques), which varies in material and surgical requirements.</p>
+                <p>2. <strong>Bone Density and Bone Grafting:</strong> Implants require sufficient jawbone density for stability. If bone loss has occurred due to long-term missing teeth or gum disease, additional procedures like bone grafting or a sinus lift may be necessary prior to placement.</p>
+                <p>3. <strong>Type and Brand of Dental Implant:</strong> Implants are made from biocompatible medical-grade titanium or zirconia. International brands with extensive clinical research may differ in cost based on design, surface treatment, and warranty.</p>
+                <p>4. <strong>Choice of Crown (Prosthesis):</strong> The visible crown placed on top of the implant can be ceramic, porcelain-fused-to-metal (PFM), or premium zirconia. Zirconia crowns offer superior strength and lifelike aesthetics.</p>
+                <p>5. <strong>Surgical Expertise and Diagnostic Technology:</strong> Precise implant placement relies on 3D CBCT imaging and digital treatment planning. Guided surgical procedures enhance accuracy and long-term success.</p>
+              </div>
+            </section>
+
+            {/* Section 10: Payment and Flexible EMI Options */}
+            <section id="payment-emi" className="scroll-mt-24 space-y-3">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                10. Payment and Flexible EMI Options
+              </h2>
+              <p>
+                Dental implant treatment is an investment in long-term oral health. To make treatment accessible, Patel Dental Hospital offers:
+              </p>
+              <ul className="space-y-2 pl-4 list-disc text-slate-600">
+                <li>Zero-Interest EMI Options</li>
+                <li>Flexible payment support across leading financial partners</li>
+              </ul>
+            </section>
+
+            {/* Section 11: Schedule a Consultation in Rajkot */}
+            <section id="consultation" className="scroll-mt-24 space-y-3">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                11. Schedule a Consultation in Rajkot
+              </h2>
+              <p>
+                The first step in implant treatment is a comprehensive clinical examination, including digital X-rays and 3D scans, to assess your jawbone and discuss suitable options. Also, if you ever need other restorative procedures like <a href="/services/root-canal-treatment/" className="text-[#0D9488] font-bold hover:underline">root canal treatment</a>, our experts are here to assist you.
+              </p>
+              <div className="p-4 bg-slate-50 border border-slate-200 rounded-xl space-y-2 text-xs sm:text-sm text-slate-700">
+                <p><strong>Consultation:</strong> Free Consultation</p>
+                <p><strong>Gayatri Nagar Branch:</strong> 1st Floor, Rameshwar Complex, Opp. SBI Bank, Rajkot</p>
+                <p><strong>Amin Marg Branch:</strong> 1st Floor, Business Centrum Complex, Pandit Dindayal Upadhyay Road, Rajkot</p>
+                <p><strong>Appointments / Inquiries:</strong> +91 95103 97046</p>
+              </div>
+            </section>
+
+            {/* Section 12: Frequently Asked Questions (FAQs) */}
+            <section id="faq" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                12. Frequently Asked Questions (FAQs)
+              </h2>
+              <div className="space-y-3">
+                {[
+                  {
+                    q: "Q1: How much does a dental implant cost in Rajkot?",
+                    a: "At Patel Dental Hospital, dental implants start from ₹15,000. The final cost depends on the type of implant, additional procedures, and crown material."
+                  },
+                  {
+                    q: "Q2: Are dental implants painful?",
+                    a: "The procedure is done under local anesthesia, so you won't feel pain during surgery. Some discomfort is normal during the healing period."
+                  },
+                  {
+                    q: "Q3: How long do dental implants last?",
+                    a: "With proper care, dental implants can last 15–25 years or even a lifetime."
+                  },
+                  {
+                    q: "Q4: Is bone grafting necessary for everyone?",
+                    a: "No. Bone grafting is only needed if your jawbone has weakened due to prolonged tooth loss or gum disease."
+                  },
+                  {
+                    q: "Q5: Can I get dental implants in one day?",
+                    a: "Immediate load implants (same-day teeth) are possible in some cases. Consult our dentist to see if you're a candidate."
+                  },
+                  {
+                    q: "Q6: Does insurance cover dental implants?",
+                    a: "Most dental insurance plans in India do not cover implants as they are considered cosmetic. However, some policies may cover part of the cost."
+                  },
+                  {
+                    q: "Q7: What is the success rate of dental implants?",
+                    a: "Dental implants have a success rate of 95–98% when placed by experienced dentists and maintained properly."
+                  }
+                ].map((faq, idx) => {
+                  const isOpen = activeFaq === idx;
+                  return (
+                    <div 
+                      key={idx}
+                      className="border border-slate-200 rounded-xl overflow-hidden bg-white transition-all duration-200"
+                    >
+                      <button
+                        onClick={() => setActiveFaq(isOpen ? null : idx)}
+                        className="w-full px-5 py-4 flex items-center justify-between text-left font-bold text-sm sm:text-base text-[#081C3A] hover:bg-slate-50 cursor-pointer focus:outline-none"
+                      >
+                        <span>{faq.q}</span>
+                        <ChevronRight className={`h-4 w-4 text-[#0D9488] shrink-0 transition-transform duration-250 ${isOpen ? 'rotate-90' : ''}`} />
+                      </button>
+                      <AnimatePresence initial={false}>
+                        {isOpen && (
+                          <motion.div
+                            initial={{ height: 0, opacity: 0 }}
+                            animate={{ height: 'auto', opacity: 1 }}
+                            exit={{ height: 0, opacity: 0 }}
+                            transition={{ duration: 0.2 }}
+                            className="border-t border-slate-100 bg-slate-50/40"
+                          >
+                            <div className="px-5 py-4 text-xs sm:text-sm text-slate-600 font-medium leading-relaxed font-sans">
+                              {faq.a}
+                            </div>
+                          </motion.div>
+                        )}
+                      </AnimatePresence>
+                    </div>
+                  );
+                })}
+              </div>
+            </section>
+
+            {/* Section 13: Next Steps */}
+            <section id="next-steps" className="scroll-mt-24 space-y-3">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                13. Next Steps
+              </h2>
+              <p>
+                If you're considering dental implants, the first step is a consultation. During this visit, we'll examine your oral health, take necessary X-rays or scans, discuss your treatment options, and provide a detailed cost estimate. Contact Patel Dental Hospital to schedule your implant consultation today.
+              </p>
+            </section>
+
+          </div>
+
+          {/* Final CTA Box */}
+          <footer className="mt-12 p-6 sm:p-8 bg-[#081C3A] text-white rounded-2xl sm:rounded-3xl text-center space-y-4">
+            <h3 className="font-sans font-black text-xl sm:text-2xl tracking-tight">
+              Ready to Restore Your Smile?
+            </h3>
+            <p className="text-slate-300 text-xs sm:text-sm max-w-xl mx-auto font-medium">
+              Book a consultation with Patel Dental Hospital to discuss your dental implant cost and treatment options.
+            </p>
+            <div className="pt-2 flex flex-wrap justify-center gap-4">
+              <button
+                onClick={() => openAppointmentModal('Dental Implants')}
+                className="px-6 py-3 bg-[#0D9488] hover:bg-teal-600 text-white font-bold text-xs sm:text-sm uppercase tracking-wider rounded-xl shadow-md transition-all cursor-pointer"
+              >
+                Book Free Consultation
+              </button>
+              <a
+                href={getWhatsAppUrl("Hello Patel Dental Hospital, I would like to inquire about Dental Implant Cost in Rajkot. Please share the available appointment slots.")}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 px-6 py-3 bg-[#25D366] hover:bg-emerald-600 text-white font-bold text-xs sm:text-sm uppercase tracking-wider rounded-xl shadow-md transition-all cursor-pointer"
+              >
+                <Phone className="h-4 w-4" /> WhatsApp Us
+              </a>
+            </div>
+          </footer>
+        </article>
+      );
+    }
+
     if (selectedPostId === 'dental-implants-rajkot') {
       return (
         <article className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
