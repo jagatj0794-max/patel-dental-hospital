@@ -243,6 +243,13 @@ const baseRoutes = [
     keywords: 'Tooth Filling, Composite Filling, Tooth Coloured Filling, Dental Filling, Cavity Restoration, Best Dentist in Rajkot, Dental Clinic Rajkot, Preventive Dentistry, Patel Dental Hospital'
   },
   {
+    path: '/blog/root-canal-treatment-in-rajkot-guide',
+    pageId: 'blog/root-canal-treatment-in-rajkot-guide',
+    title: 'રાજકોટમાં રૂટ કેનાલ સારવાર: તબક્કાવાર પ્રક્રિયા, રિકવરી અને પ્રશ્નોત્તરી',
+    description: 'રાજકોટમાં રૂટ કેનાલ સારવાર વિશે દર્દીઓ માટે સરળ માર્ગદર્શિકા: સારવારના તબક્કા, દુખાવાની સારસંભાળ, રિકવરી સમયગાળો અને કાળજી વિશે પટેલ ડેન્ટલ હોસ્પિટલની માહિતી.',
+    keywords: 'root canal treatment rajkot, root canal in Rajkot, RCT cost Rajkot, painless root canal Rajkot'
+  },
+  {
     path: '/blog/aligners-treatment-process-timeline-guide',
     pageId: 'blog/aligners-treatment-process-timeline-guide',
     title: 'રાજકોટમાં એલાઇનર્સ સારવાર: પ્રક્રિયા, સમયગાળો, ખર્ચ અને કાળજી માર્ગદર્શિકા',
@@ -309,6 +316,7 @@ const englishTitles: Record<string, string> = {
   'blogs': 'Dental Health Blog & Articles | Patel Dental Hospital',
   'doctors': 'Our Doctors in Rajkot | Patel Dental Hospital',
   'contact': 'Contact & Appointments | Patel Dental Hospital Rajkot',
+  'blog/root-canal-treatment-in-rajkot-guide': 'Root Canal Treatment in Rajkot: Step-by-Step Process, Recovery & FAQs | Patel Dental Hospital',
   'blog/aligners-treatment-process-timeline-guide': 'Aligners Treatment in Rajkot: Process, Timeline, Cost & Care Guide | Patel Dental Hospital',
   'blog/choose-dentist-in-rajkot': 'How to Choose a Dentist in Rajkot: 7 Questions to Ask Before Visiting | Patel Dental Hospital',
   'blog/dental-implant-cost-in-rajkot': 'Dental Implant Cost in Rajkot: What Factors Affect the Price? | Patel Dental Hospital',
@@ -340,6 +348,7 @@ const englishDescriptions: Record<string, string> = {
   'blogs': 'Read dental care tips and articles on implants, braces, aligners, whitening and oral hygiene from Patel Dental Hospital, Rajkot.',
   'doctors': 'Meet the dentists at Patel Dental Hospital, Rajkot. Learn about their qualifications, experience and areas of treatment, and book an appointment.',
   'contact': 'Find the address, phone number and timings of Patel Dental Hospital, Rajkot. Contact us for a check-up or treatment and book an appointment.',
+  'blog/root-canal-treatment-in-rajkot-guide': 'A complete patient guide to root canal treatment in Rajkot. Understand causes, step-by-step RCT procedure, pain management, recovery timeline, and costs.',
   'blog/aligners-treatment-process-timeline-guide': 'Thinking about dental aligners treatment in Rajkot? Learn about the process, timeline, clear aligners vs braces comparison, starting costs, and FAQs.',
   'blog/choose-dentist-in-rajkot': 'Looking for the right dentist in Rajkot? Here are 7 essential questions to ask, credentials to verify, and red flags to watch out for before your visit.',
   'blog/dental-implant-cost-in-rajkot': 'Looking for dental implant cost in Rajkot? Learn what affects implant pricing, types of implants, and how to choose the right option at Patel Dental Hospital.',
@@ -395,6 +404,7 @@ const ROUTE_LASTMOD: Record<string, string> = {
   'services/teeth-whitening': '2026-12-01',
   'services/wisdom-tooth-surgery': '2026-12-01',
   'services/tooth-coloured-filling': '2026-12-01',
+  'blog/root-canal-treatment-in-rajkot-guide': '2026-12-17',
   'blog/aligners-treatment-process-timeline-guide': '2026-12-16',
   'blog/choose-dentist-in-rajkot': '2026-12-16',
   'blog/dental-implant-cost-in-rajkot': '2026-12-15',
@@ -426,6 +436,7 @@ const ROUTE_METADATA: Record<string, { changefreq: string; priority: number }> =
   'services/teeth-whitening': { changefreq: 'monthly', priority: 0.8 },
   'services/wisdom-tooth-surgery': { changefreq: 'monthly', priority: 0.8 },
   'services/tooth-coloured-filling': { changefreq: 'monthly', priority: 0.8 },
+  'blog/root-canal-treatment-in-rajkot-guide': { changefreq: 'monthly', priority: 0.9 },
   'blog/aligners-treatment-process-timeline-guide': { changefreq: 'monthly', priority: 0.9 },
   'blog/choose-dentist-in-rajkot': { changefreq: 'monthly', priority: 0.9 },
   'blog/dental-implant-cost-in-rajkot': { changefreq: 'monthly', priority: 0.9 },

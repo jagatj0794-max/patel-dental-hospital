@@ -45,6 +45,20 @@ interface BlogPost {
 
 const BLOG_POSTS: BlogPost[] = [
   {
+    id: 'root-canal-treatment-in-rajkot-guide',
+    title: 'રાજકોટમાં રૂટ કેનાલ સારવાર: તબક્કાવાર પ્રક્રિયા, રિકવરી અને પ્રશ્નોત્તરી',
+    excerpt: 'રાજકોટમાં રૂટ કેનાલ સારવાર વિશે દર્દીઓ માટે સરળ માર્ગદર્શિકા: સારવારના તબક્કા, દુખાવાની સારસંભાળ, રિકવરી સમયગાળો અને કાળજી વિશે પટેલ ડેન્ટલ હોસ્પિટલની માહિતી.',
+    date: '17 ડિસેમ્બર 2026',
+    readingTime: '6 મિનિટનો સમય',
+    category: 'ડેન્ટલ કેર',
+    image: '/root-canal-treatment-in-rajkot-guide.webp',
+    imageAlt: 'Root canal treatment in Rajkot step by step process and recovery guide by Patel Dental Hospital',
+    seoTitle: 'રાજકોટમાં રૂટ કેનાલ સારવાર: તબક્કાવાર પ્રક્રિયા, રિકવરી અને પ્રશ્નોત્તરી',
+    metaDescription: 'રાજકોટમાં રૂટ કેનાલ સારવાર વિશે દર્દીઓ માટે સરળ માર્ગદર્શિકા: સારવારના તબક્કા, દુખાવાની સારસંભાળ, રિકવરી સમયગાળો અને કાળજી વિશે પટેલ ડેન્ટલ હોસ્પિટલની માહિતી.',
+    primaryKeyword: 'root canal treatment rajkot',
+    secondaryKeywords: ['root canal in Rajkot', 'RCT cost Rajkot', 'painless root canal Rajkot', 'endodontist in Rajkot']
+  },
+  {
     id: 'aligners-treatment-process-timeline-guide',
     title: 'રાજકોટમાં એલાઇનર્સ સારવાર: પ્રક્રિયા, સમયગાળો, ખર્ચ અને કાળજી માર્ગદર્શિકા',
     excerpt: 'રાજકોટમાં ક્લિયર એલાઇનર્સ સારવાર વિશે સંપૂર્ણ માહિતી: સારવાર પ્રક્રિયા, સમયગાળો, બ્રેસીસ સાથે સરખામણી અને ખર્ચ વિશે પટેલ ડેન્ટલ હોસ્પિટલની માર્ગદર્શિકા.',
@@ -192,8 +206,8 @@ export default function BlogsGujarati({ openAppointmentModal, setCurrentPage, cu
       "headline": selectedPost.title,
       "description": selectedPost.metaDescription,
       "image": `${origin}${selectedPost.image}`,
-      "datePublished": selectedPost.id === 'aligners-treatment-process-timeline-guide' ? '2026-12-16' : selectedPost.id === 'choose-dentist-in-rajkot' ? '2026-12-16' : selectedPost.id === 'dental-implant-cost-in-rajkot' ? '2026-12-15' : selectedPost.id === 'dental-implants-rajkot' ? '2026-08-08' : selectedPost.id === 'braces-vs-clear-aligners' ? '2026-08-01' : '2026-07-25',
-      "dateModified": selectedPost.id === 'aligners-treatment-process-timeline-guide' ? '2026-12-16' : selectedPost.id === 'choose-dentist-in-rajkot' ? '2026-12-16' : selectedPost.id === 'dental-implant-cost-in-rajkot' ? '2026-12-15' : selectedPost.id === 'dental-implants-rajkot' ? '2026-08-08' : selectedPost.id === 'braces-vs-clear-aligners' ? '2026-08-01' : '2026-07-25',
+      "datePublished": selectedPost.id === 'aligners-treatment-process-timeline-guide' ? '2026-12-16' : selectedPost.id === 'choose-dentist-in-rajkot' ? '2026-12-16' : selectedPost.id === 'dental-implant-cost-in-rajkot' ? '2026-04-15' : selectedPost.id === 'dental-implants-rajkot' ? '2026-08-08' : selectedPost.id === 'braces-vs-clear-aligners' ? '2026-08-01' : '2026-07-25',
+      "dateModified": selectedPost.id === 'aligners-treatment-process-timeline-guide' ? '2026-12-16' : selectedPost.id === 'choose-dentist-in-rajkot' ? '2026-12-16' : selectedPost.id === 'dental-implant-cost-in-rajkot' ? '2026-04-15' : selectedPost.id === 'dental-implants-rajkot' ? '2026-08-08' : selectedPost.id === 'braces-vs-clear-aligners' ? '2026-08-01' : '2026-07-25',
       "author": {
         "@type": "Organization",
         "name": "Patel Dental Hospital",
@@ -279,6 +293,396 @@ export default function BlogsGujarati({ openAppointmentModal, setCurrentPage, cu
 
   // Render Single Blog Post Detail
   const renderDetailView = () => {
+    if (selectedPostId === 'root-canal-treatment-in-rajkot-guide') {
+      return (
+        <article className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+          {/* Back button */}
+          <button 
+            onClick={handleBackToList}
+            className="inline-flex items-center gap-2 text-xs font-black text-[#0D9488] uppercase tracking-wider hover:text-[#081C3A] transition-colors mb-6 cursor-pointer"
+          >
+            <ArrowLeft className="h-4 w-4" /> બ્લોગ લિસ્ટ પર પાછા જાઓ
+          </button>
+
+          {/* Article Header */}
+          <header className="space-y-4 mb-8 text-left">
+            <span className="inline-flex items-center gap-1.5 text-[11px] sm:text-xs font-black text-[#0D9488] uppercase tracking-widest px-3 py-1 bg-teal-50/80 rounded-full border border-teal-100/60 font-sans">
+              <Tag className="h-3 w-3" /> ડેન્ટલ કેર
+            </span>
+            <h1 className="font-sans font-black text-2xl sm:text-3xl lg:text-4xl text-[#081C3A] leading-tight tracking-tight text-left">
+              Root Canal Treatment in Rajkot: Step-by-Step Process, Recovery & FAQs
+            </h1>
+            <div className="flex flex-wrap items-center gap-4 text-xs font-semibold text-slate-500 pt-1">
+              <span className="flex items-center gap-1.5">
+                <Calendar className="h-4 w-4 text-[#0D9488]" /> 17 December 2026
+              </span>
+              <span className="h-1 w-1 bg-slate-300 rounded-full" />
+              <span className="flex items-center gap-1.5">
+                <Clock className="h-4 w-4 text-[#0D9488]" /> 6 min read
+              </span>
+            </div>
+          </header>
+
+          {/* Featured Image */}
+          <div className="aspect-[16/9] w-full rounded-2xl sm:rounded-3xl overflow-hidden mb-10 border border-slate-100 shadow-2xs">
+            <img 
+              src="/root-canal-treatment-in-rajkot-guide.webp" 
+              alt="Root canal treatment in Rajkot step by step process and recovery guide by Patel Dental Hospital" 
+              className="w-full h-full object-cover object-center"
+              referrerPolicy="no-referrer"
+            />
+          </div>
+
+          {/* Table of Contents & Quick Navigation */}
+          <div className="bg-[#FAFAFC] border border-slate-200/60 rounded-2xl p-5 mb-10 text-left">
+            <h3 className="font-sans font-bold text-[#081C3A] text-sm uppercase tracking-wide mb-3 flex items-center gap-2">
+              <BookOpen className="h-4 w-4 text-[#0D9488]" /> Table of Contents
+            </h3>
+            <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-2 text-xs sm:text-sm font-semibold text-[#0D9488]">
+              <li><a href="#intro" className="hover:underline flex items-center gap-1">1. Introduction <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#what-is-rct" className="hover:underline flex items-center gap-1">2. What Is Root Canal Treatment? <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#causes-symptoms" className="hover:underline flex items-center gap-1">3. Causes & Symptoms of Infection <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#step-by-step" className="hover:underline flex items-center gap-1">4. Step-by-Step RCT Procedure <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#timeline" className="hover:underline flex items-center gap-1">5. Treatment Timeline <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#is-it-painful" className="hover:underline flex items-center gap-1">6. Is Root Canal Treatment Painful? <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#rct-vs-other" className="hover:underline flex items-center gap-1">7. Root Canal vs Other Options <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#recovery" className="hover:underline flex items-center gap-1">8. Recovery Timeline & Aftercare <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#faq" className="hover:underline flex items-center gap-1">9. Frequently Asked Questions <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#consultation" className="hover:underline flex items-center gap-1">10. Schedule a Consultation <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+            </ul>
+          </div>
+
+          {/* Article Sections */}
+          <div className="prose prose-teal max-w-none text-slate-600 space-y-8 font-sans font-medium text-sm sm:text-base leading-relaxed text-left">
+            
+            {/* Introduction */}
+            <section id="intro" className="scroll-mt-24 space-y-3">
+              <p>
+                Many people feel anxious when they hear they need a root canal, but modern endodontic techniques have made the procedure as routine and comfortable as getting a standard filling. In fact, root canal treatment (RCT) is the most effective way to eliminate severe tooth pain, stop infection, and save your natural tooth from extraction.
+              </p>
+              <p>
+                If you are experiencing toothache or have been advised to get root canal treatment in Rajkot, this complete guide explains why RCT is needed, how the procedure works step by step, recovery timelines, and aftercare. You can also explore our specialized <a href="/services/root-canal-treatment/" className="text-[#0D9488] font-bold hover:underline">root canal treatment service</a>, protective <a href="/services/crowns-bridges/" className="text-[#0D9488] font-bold hover:underline">crowns and bridges</a>, or alternative <a href="/services/dental-implants/" className="text-[#0D9488] font-bold hover:underline">dental implants</a>.
+              </p>
+            </section>
+
+            {/* What Is Root Canal Treatment? */}
+            <section id="what-is-rct" className="scroll-mt-24 space-y-3">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                What Is Root Canal Treatment?
+              </h2>
+              <p>
+                Inside every tooth is a hollow canal containing the dental pulp—a soft tissue made up of nerves, blood vessels, and connective tissue. When bacteria reach this inner chamber due to deep cavities, cracks, or trauma, the pulp becomes inflamed and infected.
+              </p>
+              <p>Root Canal Treatment involves:</p>
+              <ul className="space-y-2 pl-4 list-disc text-slate-600 text-xs sm:text-sm">
+                <li>Removing the infected or damaged pulp tissue.</li>
+                <li>Disinfecting and cleaning the root canal system.</li>
+                <li>Sealing the space with a biocompatible filling material.</li>
+                <li>Restoring the tooth with a dental crown to restore strength and chewing function.</li>
+              </ul>
+            </section>
+
+            {/* Common Causes and Symptoms of Pulp Infection */}
+            <section id="causes-symptoms" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                Common Causes and Symptoms of Pulp Infection
+              </h2>
+              <div className="overflow-x-auto border border-slate-200 rounded-xl">
+                <table className="w-full text-left border-collapse text-xs sm:text-sm">
+                  <thead>
+                    <tr className="bg-slate-50 border-b border-slate-200 text-[#081C3A] font-bold">
+                      <th className="p-3.5">Cause / Trigger</th>
+                      <th className="p-3.5">Typical Symptoms</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-slate-100 text-slate-600">
+                    <tr>
+                      <td className="p-3.5 font-bold text-[#081C3A]">Deep Cavity / Decay</td>
+                      <td className="p-3.5">Persistent throbbing toothache, sensitivity to hot and cold</td>
+                    </tr>
+                    <tr>
+                      <td className="p-3.5 font-bold text-[#081C3A]">Cracked or Chipped Tooth</td>
+                      <td className="p-3.5">Sharp, sudden pain when chewing or biting down</td>
+                    </tr>
+                    <tr>
+                      <td className="p-3.5 font-bold text-[#081C3A]">Repeated Dental Procedures</td>
+                      <td className="p-3.5">Lingering sensitivity or tenderness around the tooth</td>
+                    </tr>
+                    <tr>
+                      <td className="p-3.5 font-bold text-[#081C3A]">Dental Trauma / Injury</td>
+                      <td className="p-3.5">Discoloration of the tooth or nerve damage without visible decay</td>
+                    </tr>
+                    <tr>
+                      <td className="p-3.5 font-bold text-[#081C3A]">Advanced Gum Infection</td>
+                      <td className="p-3.5">Swollen, tender gums near the tooth root or foul taste</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            {/* Step-by-Step Root Canal Treatment Process */}
+            <section id="step-by-step" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                Step-by-Step Root Canal Treatment Process
+              </h2>
+              <p>
+                At Patel Dental Hospital, root canal procedures are performed using digital diagnostic imaging and precision rotary endodontics for maximum comfort:
+              </p>
+              <div className="space-y-4">
+                <div className="space-y-1">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">Step 1: Digital Diagnosis &amp; Assessment</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">The clinician performs an oral examination and takes digital X-rays (RVG) or 3D scans to evaluate the root anatomy, depth of decay, and bone health around the tooth roots.</p>
+                </div>
+                <div className="space-y-1">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">Step 2: Local Anesthesia</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">Local anesthesia is gently administered to completely numb the tooth and surrounding area, ensuring you remain comfortable throughout the treatment.</p>
+                </div>
+                <div className="space-y-1">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">Step 3: Access Opening</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">A small opening is created on the chewing surface of the tooth to access the pulp chamber and root canals.</p>
+                </div>
+                <div className="space-y-1">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">Step 4: Cleaning and Shaping</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">Using micro-endodontic rotary instruments, the infected nerve tissue is gently removed. Each root canal is carefully shaped and disinfected with antibacterial irrigants to eliminate bacteria.</p>
+                </div>
+                <div className="space-y-1">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">Step 5: Canal Sealing (Obturation)</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">Once completely disinfected and dried, the canals are filled and hermetically sealed with Gutta-Percha (a biocompatible rubber-like material) and sealer cement to prevent reinfection.</p>
+                </div>
+                <div className="space-y-1">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">Step 6: Core Buildup &amp; Crown Placement</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">A permanent dental filling seals the access opening. Because a root-canal-treated tooth loses its natural internal hydration, a custom dental crown (ceramic or zirconia) is placed to protect the tooth from fractures and restore full bite strength.</p>
+                </div>
+              </div>
+            </section>
+
+            {/* Root Canal Treatment Timeline */}
+            <section id="timeline" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                Root Canal Treatment Timeline
+              </h2>
+              <div className="overflow-x-auto border border-slate-200 rounded-xl">
+                <table className="w-full text-left border-collapse text-xs sm:text-sm">
+                  <thead>
+                    <tr className="bg-slate-50 border-b border-slate-200 text-[#081C3A] font-bold">
+                      <th className="p-3.5">Stage</th>
+                      <th className="p-3.5">Typical Duration</th>
+                      <th className="p-3.5">What Happens</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-slate-100 text-slate-600">
+                    <tr>
+                      <td className="p-3.5 font-bold text-[#081C3A]">Initial Assessment</td>
+                      <td className="p-3.5">30–45 Mins</td>
+                      <td className="p-3.5">Clinical examination, digital X-rays, and treatment plan</td>
+                    </tr>
+                    <tr>
+                      <td className="p-3.5 font-bold text-[#081C3A]">Root Canal Procedure</td>
+                      <td className="p-3.5">1–2 Sittings</td>
+                      <td className="p-3.5">Pulp removal, canal cleaning, disinfection, and sealing</td>
+                    </tr>
+                    <tr>
+                      <td className="p-3.5 font-bold text-[#081C3A]">Crown Measurement &amp; Fitting</td>
+                      <td className="p-3.5">1–2 Sittings</td>
+                      <td className="p-3.5">Digital impression and placement of custom crown</td>
+                    </tr>
+                    <tr>
+                      <td className="p-3.5 font-bold text-[#081C3A]">Initial Healing</td>
+                      <td className="p-3.5">2–3 Days</td>
+                      <td className="p-3.5">Mild tenderness resolves completely</td>
+                    </tr>
+                    <tr>
+                      <td className="p-3.5 font-bold text-[#081C3A]">Long-Term Protection</td>
+                      <td className="p-3.5">Lifetime</td>
+                      <td className="p-3.5">Restored tooth functions normally with regular hygiene</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            {/* Is Root Canal Treatment Painful? */}
+            <section id="is-it-painful" className="scroll-mt-24 space-y-3">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                Is Root Canal Treatment Painful?
+              </h2>
+              <p>
+                A widespread misconception is that root canals are painful. In reality:
+              </p>
+              <ul className="space-y-2 pl-4 list-disc text-slate-600 text-xs sm:text-sm">
+                <li><strong>During the procedure:</strong> Local anesthesia completely numbs the area, meaning you feel no pain during treatment.</li>
+                <li><strong>After treatment:</strong> Mild tenderness around the jaw or gums for 1–2 days is normal and easily managed with prescribed routine pain relievers.</li>
+              </ul>
+              <p className="text-xs text-slate-500 italic">
+                The treatment relieves the intense pain caused by tooth infection rather than causing pain.
+              </p>
+            </section>
+
+            {/* Root Canal vs Other Treatment Options */}
+            <section id="rct-vs-other" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                Root Canal vs Other Treatment Options
+              </h2>
+              <div className="overflow-x-auto border border-slate-200 rounded-xl">
+                <table className="w-full text-left border-collapse text-xs sm:text-sm">
+                  <thead>
+                    <tr className="bg-slate-50 border-b border-slate-200 text-[#081C3A] font-bold">
+                      <th className="p-3.5">Treatment Option</th>
+                      <th className="p-3.5">When It Is Recommended</th>
+                      <th className="p-3.5">Long-Term Outcome</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-slate-100 text-slate-600">
+                    <tr>
+                      <td className="p-3.5 font-bold text-[#081C3A]">Root Canal Treatment</td>
+                      <td className="p-3.5">Infected pulp in a structurally sound tooth</td>
+                      <td className="p-3.5">Preserves your natural tooth for decades</td>
+                    </tr>
+                    <tr>
+                      <td className="p-3.5 font-bold text-[#081C3A]">Tooth Extraction</td>
+                      <td className="p-3.5">Tooth is severely fractured or non-restorable</td>
+                      <td className="p-3.5">Requires replacement via Dental Implant or bridge</td>
+                    </tr>
+                    <tr>
+                      <td className="p-3.5 font-bold text-[#081C3A]">Apicoectomy (Surgical RCT)</td>
+                      <td className="p-3.5">Infection persists at root tip after previous RCT</td>
+                      <td className="p-3.5">Saves the tooth when standard retreatment is not viable</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p className="text-xs text-slate-500 italic">
+                Preserving your natural tooth through a root canal is always the preferred and most cost-effective clinical choice whenever possible.
+              </p>
+            </section>
+
+            {/* Day-by-Day Recovery Timeline and Aftercare Tips */}
+            <section id="recovery" className="scroll-mt-24 space-y-3">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                Day-by-Day Recovery Timeline and Aftercare Tips
+              </h2>
+              <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">What to Expect:</h3>
+              <ul className="space-y-2 pl-4 list-disc text-slate-600 text-xs sm:text-sm">
+                <li><strong>Days 1–2:</strong> Mild soreness or sensitivity when biting. Stick to soft foods and avoid chewing directly on the treated side.</li>
+                <li><strong>Days 3–5:</strong> Discomfort subsides significantly; you can resume normal chewing once the permanent crown is placed.</li>
+                <li><strong>Week 1 Onward:</strong> Full recovery with no dietary restrictions.</li>
+              </ul>
+              <h3 className="font-bold text-[#081C3A] text-sm sm:text-base pt-2">Recovery Tips:</h3>
+              <ul className="space-y-2 pl-4 list-disc text-slate-600 text-xs sm:text-sm">
+                <li>Avoid biting hard foods on the treated tooth until the final crown is fitted.</li>
+                <li>Maintain gentle brushing and flossing around the treated area.</li>
+                <li>Take any prescribed medications as advised by your dentist.</li>
+                <li>Attend your scheduled appointment for crown placement.</li>
+              </ul>
+            </section>
+
+            {/* Frequently Asked Questions (FAQs) */}
+            <section id="faq" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                Frequently Asked Questions (FAQs)
+              </h2>
+              <div className="space-y-3">
+                {[
+                  {
+                    q: "Q1. Can a root canal be done in a single sitting?",
+                    a: "Yes. Many cases without severe active swelling or anatomical complications can be completed in a single sitting. Severe infections may require two visits with an antibacterial dressing between appointments."
+                  },
+                  {
+                    q: "Q2. Does a root canal make the tooth brittle?",
+                    a: "A treated tooth loses its internal blood supply, which can make it more prone to cracking under heavy chewing forces. Placing a high-quality dental crown protects the tooth and restores its full strength."
+                  },
+                  {
+                    q: "Q3. How long does a root-canal-treated tooth last?",
+                    a: "With proper oral hygiene, daily flossing, and regular dental check-ups, a root-canal-treated tooth with a well-fitted crown can last a lifetime."
+                  },
+                  {
+                    q: "Q4. What should I do if pain returns months later?",
+                    a: "If you experience discomfort long after treatment, visit your dentist promptly. It may indicate a loose filling, crown adjustment issue, or a hidden secondary canal that requires evaluation."
+                  }
+                ].map((faq, idx) => {
+                  const isOpen = activeFaq === idx + 80;
+                  return (
+                    <div 
+                      key={idx}
+                      className="border border-slate-200 rounded-xl overflow-hidden bg-white transition-all duration-200"
+                    >
+                      <button
+                        onClick={() => setActiveFaq(isOpen ? null : idx + 80)}
+                        className="w-full px-5 py-4 flex items-center justify-between text-left font-bold text-sm sm:text-base text-[#081C3A] hover:bg-slate-50 cursor-pointer focus:outline-none"
+                      >
+                        <span>{faq.q}</span>
+                        <ChevronRight className={`h-4 w-4 text-[#0D9488] shrink-0 transition-transform duration-250 ${isOpen ? 'rotate-90' : ''}`} />
+                      </button>
+                      <AnimatePresence initial={false}>
+                        {isOpen && (
+                          <motion.div
+                            initial={{ height: 0, opacity: 0 }}
+                            animate={{ height: 'auto', opacity: 1 }}
+                            exit={{ height: 0, opacity: 0 }}
+                            transition={{ duration: 0.2 }}
+                            className="border-t border-slate-100 bg-slate-50/40"
+                          >
+                            <div className="px-5 py-4 text-xs sm:text-sm text-slate-600 font-medium leading-relaxed font-sans">
+                              {faq.a}
+                            </div>
+                          </motion.div>
+                        )}
+                      </AnimatePresence>
+                    </div>
+                  );
+                })}
+              </div>
+            </section>
+
+            {/* Root Canal Care at Patel Dental Hospital, Rajkot */}
+            <section id="consultation" className="scroll-mt-24 space-y-3">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                Root Canal Care at Patel Dental Hospital, Rajkot
+              </h2>
+              <p>
+                Serving patients across Rajkot since 2012, Patel Dental Hospital provides modern, comfortable endodontic care led by Dr. Vipul Patel and Dr. Kinjal Patel. You can also browse <a href="/services/" className="text-[#0D9488] font-bold hover:underline">all services</a> or contact us via our <a href="/contact/" className="text-[#0D9488] font-bold hover:underline">contact page</a>.
+              </p>
+              <div className="p-4 bg-slate-50 border border-slate-200 rounded-xl space-y-2 text-xs sm:text-sm text-slate-700">
+                <p><strong>Consultation:</strong> Free Consultation</p>
+                <p><strong>Gayatri Nagar Branch:</strong> 1st Floor, Rameshwar Complex, Opp. SBI Bank, Jalaram Chowk, Rajkot</p>
+                <p><strong>Amin Marg Branch:</strong> 1st Floor, Business Centrum Complex, Pandit Dindayal Upadhyay Road, Rajkot</p>
+                <p><strong>Timings:</strong> Monday to Saturday: 9:00 AM – 1:00 PM &amp; 4:00 PM – 8:00 PM (Sunday Closed)</p>
+                <p><strong>Appointments / Inquiries:</strong> +91 95103 97046</p>
+              </div>
+            </section>
+
+          </div>
+
+          {/* Final CTA Box */}
+          <footer className="mt-12 p-6 sm:p-8 bg-[#081C3A] text-white rounded-2xl sm:rounded-3xl text-center space-y-4">
+            <h3 className="font-sans font-black text-xl sm:text-2xl tracking-tight">
+              Relieve Tooth Pain and Save Your Natural Tooth
+            </h3>
+            <p className="text-slate-300 text-xs sm:text-sm max-w-xl mx-auto font-medium">
+              Book a comfortable root canal consultation with Patel Dental Hospital in Rajkot today.
+            </p>
+            <div className="pt-2 flex flex-wrap justify-center gap-4">
+              <button
+                onClick={() => openAppointmentModal('Single Sitting Root Canal Treatment')}
+                className="px-6 py-3 bg-[#0D9488] hover:bg-teal-600 text-white font-bold text-xs sm:text-sm uppercase tracking-wider rounded-xl shadow-md transition-all cursor-pointer"
+              >
+                Book Free Consultation
+              </button>
+              <a
+                href={getWhatsAppUrl("Hello Patel Dental Hospital, I would like to inquire about Root Canal Treatment in Rajkot. Please share the available appointment slots.")}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 px-6 py-3 bg-[#25D366] hover:bg-emerald-600 text-white font-bold text-xs sm:text-sm uppercase tracking-wider rounded-xl shadow-md transition-all cursor-pointer"
+              >
+                <Phone className="h-4 w-4" /> WhatsApp Us
+              </a>
+            </div>
+          </footer>
+        </article>
+      );
+    }
+
     if (selectedPostId === 'aligners-treatment-process-timeline-guide') {
       return (
         <article className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
@@ -940,7 +1344,7 @@ export default function BlogsGujarati({ openAppointmentModal, setCurrentPage, cu
             </h1>
             <div className="flex flex-wrap items-center gap-4 text-xs font-semibold text-slate-500 pt-1">
               <span className="flex items-center gap-1.5">
-                <Calendar className="h-4 w-4 text-[#0D9488]" /> 15 December 2026
+                <Calendar className="h-4 w-4 text-[#0D9488]" /> 15 April 2026
               </span>
               <span className="h-1 w-1 bg-slate-300 rounded-full" />
               <span className="flex items-center gap-1.5">
@@ -2338,4 +2742,3 @@ export default function BlogsGujarati({ openAppointmentModal, setCurrentPage, cu
     </div>
   );
 }
-
