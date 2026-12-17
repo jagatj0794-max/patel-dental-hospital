@@ -113,7 +113,7 @@ export default function Footer({ setCurrentPage, openAppointmentModal, contactIn
 
             {/* Premium Custom Socials follow strip */}
             <div className="space-y-2.5 pt-2">
-              <span className="text-[10px] uppercase font-bold tracking-widest text-slate-500 block gujarati-text">
+              <span className="text-[10px] uppercase font-bold tracking-widest text-slate-300 block gujarati-text">
                 {language === 'gu' ? 'અમારી હોસ્પિટલના અપડેટ્સને ફોલો કરો' : 'Follow Our Hospital updates'}
               </span>
               <div className="flex items-center space-x-2">
@@ -230,14 +230,14 @@ export default function Footer({ setCurrentPage, openAppointmentModal, contactIn
             </div>
 
             <div className="space-y-3">
-              <span className="text-[10px] uppercase font-bold tracking-widest text-slate-500 block gujarati-text">
+              <span className="text-[10px] uppercase font-bold tracking-widest text-slate-300 block gujarati-text">
                 {language === 'gu' ? 'હેડક્વાર્ટર્સ સંપર્ક' : 'Headquarters Contact'}
               </span>
               <a 
                 href={`mailto:${contactInfo?.email || 'Pateldentalhospital1@gmail.com'}`} 
                 className="flex items-center space-x-2 text-xs text-slate-400 hover:text-brand-cyan transition"
               >
-                <Mail className="h-4 w-4 text-slate-500" />
+                <Mail className="h-4 w-4 text-slate-400" />
                 <span>{contactInfo?.email || 'Pateldentalhospital1@gmail.com'}</span>
               </a>
             </div>
@@ -356,10 +356,10 @@ Rajkot – 360002, Gujarat, India.`}
         </div>
 
         {/* Bottom Horizontal Base Bar */}
-        <div className="mt-8 md:mt-12 pt-6 md:pt-8 border-t border-white/[0.05] flex flex-col md:flex-row items-center justify-between gap-4 text-[11px] text-slate-500 font-sans font-medium">
+        <div className="mt-8 md:mt-12 pt-6 md:pt-8 border-t border-white/[0.05] flex flex-col md:flex-row items-center justify-between gap-4 text-[11px] text-slate-300 font-sans font-medium">
           <div className="space-y-1 text-center md:text-left gujarati-text">
             <p>{language === 'gu' ? `© ${currentYear} પટેલ ડેન્ટલ હોસ્પિટલ. સર્વ હકો સુરક્ષિત.` : `© ${currentYear} Patel Dental Hospital. All rights reserved.`}</p>
-            <p className="text-slate-600">{language === 'gu' ? 'તમામ તબીબી/સર્જિકલ પ્રક્રિયાઓ સત્તાવાર રાજ્ય ધોરણો અને જંતુરહિત પ્રક્રિયાઓને સંપૂર્ણપણે અનુરૂપ છે.' : 'All medical/surgical procedures conform perfectly to authorized state standards & sterile procedures.'}</p>
+            <p className="text-slate-400">{language === 'gu' ? 'તમામ તબીબી/સર્જિકલ પ્રક્રિયાઓ સત્તાવાર રાજ્ય ધોરણો અને જંતુરહિત પ્રક્રિયાઓને સંપૂર્ણપણે અનુરૂપ છે.' : 'All medical/surgical procedures conform perfectly to authorized state standards & sterile procedures.'}</p>
           </div>
           <div className="text-center md:text-right space-y-2 flex flex-col items-center md:items-end">
             <div className="gujarati-text">

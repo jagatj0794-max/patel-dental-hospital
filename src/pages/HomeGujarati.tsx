@@ -890,12 +890,12 @@ export default function HomeGujarati({
           <div className="relative z-20 w-full max-w-xl md:max-w-[1200px] lg:max-w-[1600px] mx-auto px-4 sm:px-6 md:px-6 sm:md:px-8 lg:px-12 flex flex-col justify-start md:justify-center lg:justify-between flex-grow h-full pointer-events-auto">
             <div className="w-full md:w-[42%] lg:w-[38%] xl:w-[35%] flex flex-col items-center md:items-start text-center md:text-left pt-4 sm:pt-3 md:pt-4 md:py-4 lg:pt-8 xl:pt-12 lg:pb-12 md:pr-2 lg:pr-4 lg:ml-[90px] -translate-y-1 md:translate-y-0 relative">
               
-              {/* Single H2: Main Sub-headline */}
-              <h2 className="font-display text-[17px] sm:text-[19px] md:text-[21px] lg:text-[26px] xl:text-[32px] leading-[1.25] font-black text-[#1E3A5F] tracking-tight max-w-[95%] md:max-w-none mb-1 md:mb-2 lg:mb-3">
+              {/* Tagline Paragraph */}
+              <p className="font-display text-[17px] sm:text-[19px] md:text-[21px] lg:text-[26px] xl:text-[32px] leading-[1.25] font-black text-[#1E3A5F] tracking-tight max-w-[95%] md:max-w-none mb-1 md:mb-2 lg:mb-3">
                 <span className="md:block md:whitespace-nowrap">આરામથી ખાઓ. આત્મવિશ્વાસથી સ્મિત કરો.</span>
                 <span className="hidden sm:inline md:hidden"> </span>
                 <span className="md:block md:whitespace-nowrap">તમારા સાચા સ્વરૂપને ફરી અનુભવો.</span>
-              </h2>
+              </p>
 
               {/* Sub-paragraph */}
               <p className="text-[11px] sm:text-[12px] md:text-[12.5px] lg:text-[14px] xl:text-[15px] font-semibold text-black leading-relaxed max-w-[95%] md:max-w-none mb-2 md:mb-3.5 lg:mb-6">
@@ -907,7 +907,7 @@ export default function HomeGujarati({
                 <span className="text-[14px] sm:text-[18px] md:text-[14px] lg:text-[22px] leading-none shrink-0 mr-2 lg:mr-3 select-none">🏆</span>
                 <span className="flex flex-col text-left">
                   <span className="gujarati-text">ભારતમાં શ્રેષ્ઠ ડેન્ટલ હોસ્પિટલ તરીકે પુરસ્કૃત</span>
-                  <span className="text-[#00897B] gujarati-text mt-0.5">FAMDENT દ્વારા</span>
+                  <span className="text-[#0D7468] gujarati-text mt-0.5">FAMDENT દ્વારા</span>
                 </span>
               </span>
 
@@ -915,7 +915,7 @@ export default function HomeGujarati({
               <div className="flex flex-col text-center md:text-left space-y-2 lg:space-y-3 max-w-[450px] lg:max-w-[550px]">
                 <h1 className="font-display text-[20px] sm:text-[21px] md:text-[22px] lg:text-[26px] xl:text-[29px] leading-[1.2] md:leading-[1.15] font-black text-[#1E3A5F] tracking-tight uppercase whitespace-nowrap">
                   વર્લ્ડ-ક્લાસ{" "}
-                  <span className="relative inline-block text-[#00897B]">
+                  <span className="relative inline-block text-[#0D7468]">
                     ડેન્ટલ કેર
                     <div className="absolute -bottom-1 lg:-bottom-1.5 left-0 w-full h-[3px] md:h-[4px] bg-[#C9A96E] rounded-full" />
                   </span>
@@ -937,9 +937,9 @@ export default function HomeGujarati({
                   href={getWhatsAppUrl()}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="h-[38px] sm:h-[46px] md:h-[42px] lg:h-[56px] px-3 sm:px-4 lg:px-8 flex-1 bg-white hover:bg-[#00897B]/5 text-[#00897B] text-[10px] sm:text-[12px] md:text-[11px] lg:text-[16.5px] font-extrabold rounded-[10px] sm:rounded-[14px] md:rounded-[12px] lg:rounded-[16px] border-2 border-[#00897B] hover:border-[#00796B] shadow-[0_5px_12px_rgba(0,0,0,0.04)] md:shadow-sm lg:shadow-[0_10px_24px_rgba(0,0,0,0.08)] hover:shadow-[0_14px_30px_rgba(0,0,0,0.12)] cursor-pointer flex items-center justify-center space-x-1.5 md:space-x-1.5 lg:space-x-2.5 transform hover:-translate-y-[2px] lg:hover:-translate-y-[3px] active:scale-98 transition-all duration-300"
+                  className="h-[38px] sm:h-[46px] md:h-[42px] lg:h-[56px] px-3 sm:px-4 lg:px-8 flex-1 bg-white hover:bg-[#00897B]/5 text-[#0D7468] text-[10px] sm:text-[12px] md:text-[11px] lg:text-[16.5px] font-extrabold rounded-[10px] sm:rounded-[14px] md:rounded-[12px] lg:rounded-[16px] border-2 border-[#00897B] hover:border-[#00796B] shadow-[0_5px_12px_rgba(0,0,0,0.04)] md:shadow-sm lg:shadow-[0_10px_24px_rgba(0,0,0,0.08)] hover:shadow-[0_14px_30px_rgba(0,0,0,0.12)] cursor-pointer flex items-center justify-center space-x-1.5 md:space-x-1.5 lg:space-x-2.5 transform hover:-translate-y-[2px] lg:hover:-translate-y-[3px] active:scale-98 transition-all duration-300"
                 >
-                  <MessageCircle className="h-[12px] w-[12px] sm:h-[14px] sm:w-[14px] md:h-4 md:w-4 lg:h-5 lg:w-5 fill-[#00897B]/10 shrink-0 text-[#00897B]" strokeWidth={2.5} />
+                  <MessageCircle className="h-[12px] w-[12px] sm:h-[14px] sm:w-[14px] md:h-4 md:w-4 lg:h-5 lg:w-5 fill-[#00897B]/10 shrink-0 text-[#0D7468]" strokeWidth={2.5} />
                   <span className="whitespace-nowrap">WhatsApp કરો</span>
                 </a>
               </div>
@@ -955,7 +955,7 @@ export default function HomeGujarati({
               <div className="flex flex-col md:flex-row lg:grid lg:grid-cols-2 gap-3.5 md:gap-4 w-full lg:max-w-[550px] animate-fade-in text-left">
                 {/* Dr. Vipul Patel Card */}
                 <div className="bg-white/85 md:bg-white lg:bg-white/80 lg:backdrop-blur-sm border border-slate-200/80 rounded-xl p-3 sm:p-4 md:p-3.5 lg:p-4 shadow-[0_3px_12px_rgba(0,0,0,0.02)] lg:shadow-[0_4px_16px_rgba(0,0,0,0.02)] transition-all hover:shadow-[0_6px_20px_rgba(0,0,0,0.04)] flex-1 text-left">
-                  <h3 className="font-display text-[12px] sm:text-[13px] md:text-[11px] lg:text-[14.5px] xl:text-[15.5px] font-black text-[#1E3A5F] mb-1.5 lg:mb-2 border-b border-[#C9A96E]/20 pb-1 lg:pb-1.5">ડૉ. વિપુલ પટેલ</h3>
+                  <p className="font-display text-[12px] sm:text-[13px] md:text-[11px] lg:text-[14.5px] xl:text-[15.5px] font-black text-[#1E3A5F] mb-1.5 lg:mb-2 border-b border-[#C9A96E]/20 pb-1 lg:pb-1.5">ડૉ. વિપુલ પટેલ</p>
                   <ul className="text-[10px] sm:text-[10.5px] md:text-[9.5px] lg:text-[11px] xl:text-[11.5px] font-semibold text-[#4A5568] leading-tight lg:leading-relaxed space-y-1 md:space-y-0.5 lg:space-y-1">
                     <li className="flex items-start">
                       <span className="text-[#C9A96E] mr-1 lg:mr-1.5 font-bold select-none">•</span>
@@ -974,7 +974,7 @@ export default function HomeGujarati({
 
                 {/* Dr. Kinjal Patel Card */}
                 <div className="bg-white/85 md:bg-white lg:bg-white/80 lg:backdrop-blur-sm border border-slate-200/80 rounded-xl p-3 sm:p-4 md:p-3.5 lg:p-4 shadow-[0_3px_12px_rgba(0,0,0,0.02)] lg:shadow-[0_4px_16px_rgba(0,0,0,0.02)] transition-all hover:shadow-[0_6px_20px_rgba(0,0,0,0.04)] flex-1 text-left">
-                  <h3 className="font-display text-[12px] sm:text-[13px] md:text-[11px] lg:text-[14.5px] xl:text-[15.5px] font-black text-[#1E3A5F] mb-1.5 lg:mb-2 border-b border-[#C9A96E]/20 pb-1 lg:pb-1.5">ડૉ. કિંજલ પટેલ</h3>
+                  <p className="font-display text-[12px] sm:text-[13px] md:text-[11px] lg:text-[14.5px] xl:text-[15.5px] font-black text-[#1E3A5F] mb-1.5 lg:mb-2 border-b border-[#C9A96E]/20 pb-1 lg:pb-1.5">ડૉ. કિંજલ પટેલ</p>
                   <ul className="text-[10px] sm:text-[10.5px] md:text-[9.5px] lg:text-[11px] xl:text-[11.5px] font-semibold text-[#4A5568] leading-tight lg:leading-relaxed space-y-1 md:space-y-0.5 lg:space-y-1">
                     <li className="flex items-start">
                       <span className="text-[#C9A96E] mr-1 lg:mr-1.5 font-bold select-none">•</span>
@@ -1014,7 +1014,7 @@ export default function HomeGujarati({
               <h3 className="font-display font-bold text-[16px] sm:text-[18px] leading-snug text-[#C9A96E] mb-3 max-w-[340px]">
                 તમારી દાંતની સમસ્યા અમને જણાવો અથવા તીવ્ર દુખાવામાં ઇમરજન્સી ડેન્ટલ સારવાર માટે અમને કૉલ કરો
               </h3>
-              <span className="text-[11px] font-bold text-[#E6F6F4] tracking-widest uppercase mb-1">
+              <span className="text-[11px] font-bold text-white tracking-widest uppercase mb-1">
                 કૃપા કરીને અમને આ નંબર પર કૉલ કરો
               </span>
               <a 
@@ -1043,17 +1043,17 @@ export default function HomeGujarati({
                 </h4>
               </div>
               
-              <p className="font-bold text-[14px] text-[#E6F6F4] mb-4">
+              <p className="font-bold text-[14px] text-white mb-4">
                 સોમવાર - શનિવાર
               </p>
 
               <div className="w-full grid grid-cols-2 gap-4 max-w-xs">
                 <div className="text-center">
-                  <span className="text-[11px] font-bold text-[#E6F6F4] tracking-wider uppercase block">સવાર</span>
+                  <span className="text-[11px] font-bold text-white tracking-wider uppercase block">સવાર</span>
                   <span className="font-black text-[14px] block mt-1 text-[#FFFFFF]">09:00 AM - 01:00 PM</span>
                 </div>
                 <div className="text-center">
-                  <span className="text-[11px] font-bold text-[#E6F6F4] tracking-wider uppercase block">સાંજ</span>
+                  <span className="text-[11px] font-bold text-white tracking-wider uppercase block">સાંજ</span>
                   <span className="font-black text-[14px] block mt-1 text-[#FFFFFF]">04:00 PM - 08:00 PM</span>
                 </div>
               </div>
@@ -1064,7 +1064,7 @@ export default function HomeGujarati({
               <h4 className="font-display font-bold text-[18px] text-[#1E3A5F] mb-2">
                 ફ્રી પુછપરછ
               </h4>
-              <p className="font-display font-extrabold text-[12px] tracking-wider uppercase leading-none text-[#00897B]">
+              <p className="font-display font-extrabold text-[12px] tracking-wider uppercase leading-none text-[#0D7468]">
                 પટેલ ડેન્ટલ હોસ્પિટલ
               </p>
               <p className="text-[11px] font-semibold text-[#4B5563] mt-1 max-w-[280px]">
@@ -1084,7 +1084,7 @@ export default function HomeGujarati({
                   href={getWhatsAppUrl()}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="h-[44px] bg-[#FFFFFF] hover:bg-[#00897B] text-[#00897B] hover:text-[#FFFFFF] text-[13px] font-bold rounded-lg border-2 border-[#00897B] flex items-center justify-center active:scale-98 transition-all duration-300 text-center cursor-pointer"
+                  className="h-[44px] bg-[#FFFFFF] hover:bg-[#00897B] text-[#0D7468] hover:text-[#FFFFFF] text-[13px] font-bold rounded-lg border-2 border-[#00897B] flex items-center justify-center active:scale-98 transition-all duration-300 text-center cursor-pointer"
                 >
                   <span className="whitespace-nowrap">WhatsApp કરો</span>
                 </a>
@@ -1752,7 +1752,7 @@ export default function HomeGujarati({
                           {caption && (
                             <div className="text-center px-1 max-w-full">
                               <p className="text-[11px] sm:text-xs font-bold text-slate-800 leading-tight line-clamp-2">{caption.organization}</p>
-                              <p className="text-[10px] sm:text-[11px] font-semibold text-teal-600 leading-tight mt-0.5">
+                              <p className="text-[10px] sm:text-[11px] font-semibold text-teal-800 leading-tight mt-0.5">
                                 {caption.recognition}{caption.category ? ` – ${caption.category}` : ''}
                               </p>
                               <p className="text-[9px] sm:text-[10px] text-slate-500 leading-normal mt-0.5">
@@ -1765,7 +1765,7 @@ export default function HomeGujarati({
                     })}
                   </div>
                   {verticalAwards.length === 0 && (
-                    <div className="text-center py-6 text-slate-400 text-xs w-full">
+                    <div className="text-center py-6 text-slate-600 text-xs w-full">
                       No portrait awards available.
                     </div>
                   )}
@@ -1841,7 +1841,7 @@ export default function HomeGujarati({
                                   {caption && (
                                     <div className="text-center px-1 max-w-full">
                                       <p className="text-[10px] sm:text-[11px] font-bold text-slate-800 leading-tight line-clamp-2">{caption.organization}</p>
-                                      <p className="text-[9px] sm:text-[10px] font-semibold text-teal-600 leading-tight mt-0.5">
+                                      <p className="text-[9px] sm:text-[10px] font-semibold text-teal-800 leading-tight mt-0.5">
                                         {caption.recognition}
                                         {caption.specialization ? ` – ${caption.specialization}` : ''}
                                         {caption.category ? ` – ${caption.category}` : ''}
@@ -1888,7 +1888,7 @@ export default function HomeGujarati({
                                   {caption && (
                                     <div className="text-center px-1 max-w-full">
                                       <p className="text-[10px] sm:text-[11px] font-bold text-slate-800 leading-tight line-clamp-2">{caption.organization}</p>
-                                      <p className="text-[9px] sm:text-[10px] font-semibold text-teal-600 leading-tight mt-0.5">
+                                      <p className="text-[9px] sm:text-[10px] font-semibold text-teal-800 leading-tight mt-0.5">
                                         {caption.recognition}
                                         {caption.specialization ? ` – ${caption.specialization}` : ''}
                                         {caption.category ? ` – ${caption.category}` : ''}
@@ -1907,7 +1907,7 @@ export default function HomeGujarati({
                     </div>
                   </div>
                 ) : (
-                  <div className="text-center py-6 text-slate-400 text-xs w-full">
+                  <div className="text-center py-6 text-slate-600 text-xs w-full">
                     No landscape awards available.
                   </div>
                 )}
@@ -2306,7 +2306,7 @@ export default function HomeGujarati({
                       <PhoneCall className="h-4.5 w-4.5 stroke-[2.5]" />
                     </div>
                     <div>
-                      <p className="text-slate-400 text-[11px] font-bold tracking-wider uppercase leading-none gujarati-text">ઇમરજન્સી કૉલ અને બુકિંગ</p>
+                      <p className="text-slate-600 text-[11px] font-bold tracking-wider uppercase leading-none gujarati-text">ઇમરજન્સી કૉલ અને બુકિંગ</p>
                       <a href={`tel:${phoneRaw}`} className="text-[#081C3A] text-lg font-black hover:text-[#0D9488] transition-colors duration-200">
                         {displayPhone}
                       </a>
@@ -2549,7 +2549,7 @@ export default function HomeGujarati({
                   <Phone className="w-5 h-5 stroke-[2.5]" />
                 </div>
                 <div>
-                  <span className="block text-[11px] font-bold text-slate-400 tracking-wider uppercase mb-0.5 gujarati-text">
+                  <span className="block text-[11px] font-bold text-slate-600 tracking-wider uppercase mb-0.5 gujarati-text">
                     સીધો સંપર્ક હોટલાઇન
                   </span>
                   <a 
@@ -2649,7 +2649,7 @@ export default function HomeGujarati({
                     <span className="font-display font-extrabold text-[#081C3A] text-[15px] sm:text-[16.5px] leading-snug group-hover:text-[#0D9488] transition-colors duration-200 gujarati-title">
                       {faq.question}
                     </span>
-                    <div className={`p-1.5 rounded-lg border border-slate-100/70 flex items-center justify-center shrink-0 transition-all duration-300 ${isOpen ? 'bg-[#EBFDFB] border-[#CCFBF1] text-[#0D9488] rotate-180' : 'bg-slate-50 text-slate-400 group-hover:bg-slate-100/70 group-hover:text-[#081C3A]'}`}>
+                    <div className={`p-1.5 rounded-lg border border-slate-100/70 flex items-center justify-center shrink-0 transition-all duration-300 ${isOpen ? 'bg-[#EBFDFB] border-[#CCFBF1] text-[#0D9488] rotate-180' : 'bg-slate-50 text-slate-600 group-hover:bg-slate-100/70 group-hover:text-[#081C3A]'}`}>
                       <ChevronDown className="w-4 h-4 stroke-[2.5]" />
                     </div>
                   </button>
@@ -2699,14 +2699,14 @@ export default function HomeGujarati({
                   <h3 className="font-display font-[900] text-[#1E3A5F] text-lg sm:text-xl md:text-2xl flex items-center gap-2 gujarati-title">
                     <span className="shrink-0">🏥</span> પટેલ ડેન્ટલ હોસ્પિટલ
                   </h3>
-                  <p className="text-xs sm:text-sm font-bold text-[#00897B] tracking-wider uppercase mt-1 gujarati-text">
+                  <p className="text-xs sm:text-sm font-bold text-[#0D7468] tracking-wider uppercase mt-1 gujarati-text">
                     એમિન માર્ગ બ્રાન્ચ
                   </p>
                 </div>
 
                 {/* Address */}
                 <div className="pt-3 border-t border-slate-100 space-y-1.5">
-                  <span className="text-[10px] font-bold text-slate-400 tracking-wider uppercase flex items-center gap-1.5 gujarati-text">
+                  <span className="text-[10px] font-bold text-slate-600 tracking-wider uppercase flex items-center gap-1.5 gujarati-text">
                     <span className="shrink-0 text-sm">📍</span> સરનામું
                   </span>
                   <p className="text-[#4B5563] font-semibold text-[13.5px] sm:text-[14px] leading-relaxed whitespace-pre-line gujarati-text">
@@ -2719,7 +2719,7 @@ export default function HomeGujarati({
                   <span className="shrink-0 text-sm">☎</span>
                   <a 
                     href="tel:+919510397046" 
-                    className="text-[#00897B] font-extrabold text-[14.5px] hover:underline"
+                    className="text-[#0D7468] font-extrabold text-[14.5px] hover:underline"
                   >
                     +91 9510397046
                   </a>
@@ -2756,14 +2756,14 @@ export default function HomeGujarati({
                   <h3 className="font-display font-[900] text-[#1E3A5F] text-lg sm:text-xl md:text-2xl flex items-center gap-2 gujarati-title">
                     <span className="shrink-0">🏥</span> પટેલ ડેન્ટલ હોસ્પિટલ
                   </h3>
-                  <p className="text-xs sm:text-sm font-bold text-[#00897B] tracking-wider uppercase mt-1 gujarati-text">
+                  <p className="text-xs sm:text-sm font-bold text-[#0D7468] tracking-wider uppercase mt-1 gujarati-text">
                     ગાયત્રીનગર બ્રાન્ચ
                   </p>
                 </div>
 
                 {/* Address */}
                 <div className="pt-3 border-t border-slate-100 space-y-1.5">
-                  <span className="text-[10px] font-bold text-slate-400 tracking-wider uppercase flex items-center gap-1.5 gujarati-text">
+                  <span className="text-[10px] font-bold text-slate-600 tracking-wider uppercase flex items-center gap-1.5 gujarati-text">
                     <span className="shrink-0 text-sm">📍</span> સરનામું
                   </span>
                   <p className="text-[#4B5563] font-semibold text-[13.5px] sm:text-[14px] leading-relaxed whitespace-pre-line gujarati-text">
@@ -2776,7 +2776,7 @@ export default function HomeGujarati({
                   <span className="shrink-0 text-sm">☎</span>
                   <a 
                     href="tel:+919510397046" 
-                    className="text-[#00897B] font-extrabold text-[14.5px] hover:underline"
+                    className="text-[#0D7468] font-extrabold text-[14.5px] hover:underline"
                   >
                     +91 9510397046
                   </a>

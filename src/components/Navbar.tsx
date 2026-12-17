@@ -386,13 +386,13 @@ export default function Navbar({ currentPage, setCurrentPage, openAppointmentMod
               <div id="mobile-language-toggle" className="inline-flex items-center bg-slate-100 rounded-lg p-0.5 border border-slate-200">
                 <button 
                   onClick={() => setLanguage('gu')} 
-                  className={`px-2 py-1 rounded-md text-[11px] font-bold transition-all ${language === 'gu' ? 'bg-white text-[#0D9488] shadow-sm' : 'text-slate-500 hover:text-[#0D9488]'}`}
+                  className={`px-2 py-1 rounded-md text-[11px] font-bold transition-all ${language === 'gu' ? 'bg-white text-[#0D9488] shadow-sm' : 'text-slate-700 hover:text-[#0D9488]'}`}
                 >
                   ગુજરાતી
                 </button>
                 <button 
                   onClick={() => setLanguage('en')} 
-                  className={`px-2 py-1 rounded-md text-[11px] font-bold transition-all ${language === 'en' ? 'bg-white text-[#0D9488] shadow-sm' : 'text-slate-500 hover:text-[#0D9488]'}`}
+                  className={`px-2 py-1 rounded-md text-[11px] font-bold transition-all ${language === 'en' ? 'bg-white text-[#0D9488] shadow-sm' : 'text-slate-700 hover:text-[#0D9488]'}`}
                 >
                   EN
                 </button>
@@ -400,6 +400,8 @@ export default function Navbar({ currentPage, setCurrentPage, openAppointmentMod
 
               <button
                 id="mobile-menu-burger"
+                aria-label="Open Navigation Menu"
+                aria-expanded={isOpen}
                 onClick={() => setIsOpen(!isOpen)}
                 className="p-1.5 sm:p-2 rounded-xl text-[#12355B] hover:bg-gray-100 focus:outline-none"
               >
@@ -497,17 +499,17 @@ export default function Navbar({ currentPage, setCurrentPage, openAppointmentMod
 
               <div className="pt-6 mt-2 pb-6 space-y-4">
                 <div className="pt-4 flex flex-col items-center justify-center space-y-2 border-t border-gray-100">
-                  <span className="text-[11px] font-bold text-slate-400 uppercase tracking-wider">Select Language / ભાષા પસંદ કરો</span>
+                  <span className="text-[11px] font-bold text-slate-600 uppercase tracking-wider">Select Language / ભાષા પસંદ કરો</span>
                   <div className="inline-flex items-center bg-slate-100 rounded-xl p-1 border border-slate-200 w-full max-w-xs">
                     <button 
                       onClick={() => setLanguage('gu')} 
-                      className={`flex-1 text-center py-2.5 rounded-lg text-xs font-bold transition-all ${language === 'gu' ? 'bg-white text-[#0D9488] shadow-md' : 'text-slate-500 hover:text-[#0D9488]'}`}
+                      className={`flex-1 text-center py-2.5 rounded-lg text-xs font-bold transition-all ${language === 'gu' ? 'bg-white text-[#0D9488] shadow-md' : 'text-slate-700 hover:text-[#0D9488]'}`}
                     >
                       ગુજરાતી (Default)
                     </button>
                     <button 
                       onClick={() => setLanguage('en')} 
-                      className={`flex-1 text-center py-2.5 rounded-lg text-xs font-bold transition-all ${language === 'en' ? 'bg-white text-[#0D9488] shadow-md' : 'text-slate-500 hover:text-[#0D9488]'}`}
+                      className={`flex-1 text-center py-2.5 rounded-lg text-xs font-bold transition-all ${language === 'en' ? 'bg-white text-[#0D9488] shadow-md' : 'text-slate-700 hover:text-[#0D9488]'}`}
                     >
                       English
                     </button>
