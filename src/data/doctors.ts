@@ -11,6 +11,8 @@ export const DEFAULT_DOCTORS: Doctor[] = [
 
 Dr. Kinjal Patel is an Aesthetic Dentist and Dental Implant Surgeon practicing in Rajkot since 2012.
 
+DCI Registration Number: A8196 (Gujarat Dental Council / Dental Council of India)
+
 She completed her Bachelor of Dental Surgery (BDS) from Government Dental College, Jamnagar.
 
 She has more than 14 years of clinical experience with extensive expertise in oral surgery and aesthetic dentistry.
@@ -106,6 +108,8 @@ AWARDS & RECOGNITION
     briefIntro: `PROFESSIONAL PROFILE
 
 Dr. Vipul Patel has been practicing as a Dental Implant Surgeon in Rajkot since 2012.
+
+DCI Registration Number: A7495 (Gujarat Dental Council / Dental Council of India)
 
 He completed his Master of Dental Surgery (MDS) in Oral Medicine and Radiology from Bhavnagar University.
 

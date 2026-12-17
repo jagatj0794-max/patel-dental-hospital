@@ -891,7 +891,13 @@ function generateSchemasForRoute(route: typeof routes[number]) {
           "@type": "Dentist",
           "name": "Patel Dental Hospital"
         },
-        "description": "Dr. Vipul Patel is the Director of Patel Dental Hospital, with 14+ years of clinical experience in advanced dental implants, computer guided surgeries, and full mouth rehabilitation."
+        "description": "Dr. Vipul Patel is the Director of Patel Dental Hospital, with 14+ years of clinical experience in advanced dental implants, computer guided surgeries, and full mouth rehabilitation.",
+        "identifier": {
+          "@type": "PropertyValue",
+          "name": "DCI Registration Number",
+          "value": "A7495"
+        },
+        "alumniOf": "Government Dental College, Ahmedabad"
       });
       schemas.push({
         "@context": "https://schema.org",
@@ -902,7 +908,13 @@ function generateSchemasForRoute(route: typeof routes[number]) {
           "@type": "Dentist",
           "name": "Patel Dental Hospital"
         },
-        "description": "Dr. Kinjal Patel specializes in pediatric dentistry, child preventive care, and aesthetic smile correction procedures."
+        "description": "Dr. Kinjal Patel specializes in pediatric dentistry, child preventive care, and aesthetic smile correction procedures.",
+        "identifier": {
+          "@type": "PropertyValue",
+          "name": "DCI Registration Number",
+          "value": "A8196"
+        },
+        "alumniOf": "Government Dental College, Jamnagar"
       });
     } else if (route.path === '/contact' || route.path === '/en/contact') {
       schemas.push({

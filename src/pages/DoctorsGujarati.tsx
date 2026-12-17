@@ -998,6 +998,19 @@ export default function DoctorsGujarati({ openAppointmentModal, doctorsList }: D
                         </div>
                       </div>
                     )}
+
+                    <div className="bg-slate-50/80 p-3 rounded-xl border border-slate-100 flex items-start space-x-2.5">
+                      <ShieldCheck className="h-4.5 w-4.5 text-[#0D9488] shrink-0 mt-0.5" />
+                      <div>
+                        <p className="text-[11px] font-extrabold text-[#0B1B33]">મેડિકલ કાઉન્સિલ રજિસ્ટ્રેશન</p>
+                        <div className="text-xs text-gray-500 font-sans mt-0.5 leading-normal space-y-0.5">
+                          <span className="block">
+                            {doctor.id === 'vipul' ? 'DCI રજિસ્ટ્રેશન નં: A7495' : doctor.id === 'kinjal' ? 'DCI રજિસ્ટ્રેશન નં: A8196' : 'DCI રજિસ્ટ્રેશન નં'}
+                          </span>
+                          <span className="block">ગુજરાત ડેન્ટલ કાઉન્સિલ</span>
+                        </div>
+                      </div>
+                    </div>
                   </div>
 
                   {/* Quick Stats Grid */}
@@ -1246,7 +1259,9 @@ export default function DoctorsGujarati({ openAppointmentModal, doctorsList }: D
                           <ShieldCheck className="h-5 w-5 text-[#0D9488] shrink-0 mt-0.5" />
                           <div>
                             <h5 className="font-display font-bold text-sm text-[#0B1B33]">Authorized Practicing License</h5>
-                            <p className="text-gray-400 text-[10px] uppercase font-bold leading-relaxed">Official Dental Council Register</p>
+                            <p className="text-gray-400 text-[10px] uppercase font-bold leading-relaxed">
+                              {activeDoctor.id === 'vipul' ? 'DCI રજિસ્ટ્રેશન નં: A7495 (ગુજરાત ડેન્ટલ કાઉન્સિલ)' : activeDoctor.id === 'kinjal' ? 'DCI રજિસ્ટ્રેશન નં: A8196 (ગુજરાત ડેન્ટલ કાઉન્સિલ)' : 'Official Dental Council Register'}
+                            </p>
                             <p className="text-gray-500 text-xs font-sans mt-1">Registered Senior Dental clinician maintaining fully sterile Class-B operatory center standards.</p>
                           </div>
                         </div>
