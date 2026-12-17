@@ -45,6 +45,20 @@ interface BlogPost {
 
 const BLOG_POSTS: BlogPost[] = [
   {
+    id: 'aligners-treatment-process-timeline-guide',
+    title: 'Aligners Treatment in Rajkot: Process, Timeline, Cost & Care Guide',
+    excerpt: 'Thinking about dental aligners treatment in Rajkot? Learn about the process, timeline, clear aligners vs braces comparison, starting costs, and FAQs.',
+    date: '16 December 2026',
+    readingTime: '6 min read',
+    category: 'Orthodontics',
+    image: '/aligners-treatment-process-timeline-guide.webp',
+    imageAlt: 'Dental aligners treatment in Rajkot process timeline and care guide at Patel Dental Hospital',
+    seoTitle: 'Aligners Treatment in Rajkot: Process, Timeline, Cost & Care Guide',
+    metaDescription: 'Thinking about dental aligners treatment in Rajkot? Learn about the process, timeline, clear aligners vs braces comparison, starting costs, and FAQs.',
+    primaryKeyword: 'dental aligners treatment',
+    secondaryKeywords: ['invisible aligners in Rajkot', 'clear aligners Rajkot', 'aligners cost Rajkot', 'teeth aligners process']
+  },
+  {
     id: 'choose-dentist-in-rajkot',
     title: 'How to Choose a Dentist in Rajkot: 7 Questions to Ask Before Visiting',
     excerpt: 'Looking for the right dentist in Rajkot? Here are 7 essential questions to ask, credentials to verify, and red flags to watch out for before your visit.',
@@ -62,7 +76,7 @@ const BLOG_POSTS: BlogPost[] = [
     id: 'dental-implant-cost-in-rajkot',
     title: 'Dental Implant Cost in Rajkot: What Factors Affect the Price?',
     excerpt: 'Looking for dental implant cost in Rajkot? Learn what affects implant pricing, types of implants, and how to choose the right option at Patel Dental Hospital.',
-    date: '15 April 2026',
+    date: '15 December 2026',
     readingTime: '6 min read',
     category: 'Dental Implants',
     image: '/dental-implant-cost-in-rajkot.webp',
@@ -178,8 +192,8 @@ export default function Blogs({ openAppointmentModal, setCurrentPage, currentPag
       "headline": selectedPost.title,
       "description": selectedPost.metaDescription,
       "image": `${origin}${selectedPost.image}`,
-      "datePublished": selectedPost.id === 'choose-dentist-in-rajkot' ? '2026-12-16' : selectedPost.id === 'dental-implant-cost-in-rajkot' ? '2026-04-15' : selectedPost.id === 'dental-implants-rajkot' ? '2026-08-08' : selectedPost.id === 'braces-vs-clear-aligners' ? '2026-08-01' : '2026-07-25',
-      "dateModified": selectedPost.id === 'choose-dentist-in-rajkot' ? '2026-12-16' : selectedPost.id === 'dental-implant-cost-in-rajkot' ? '2026-04-15' : selectedPost.id === 'dental-implants-rajkot' ? '2026-08-08' : selectedPost.id === 'braces-vs-clear-aligners' ? '2026-08-01' : '2026-07-25',
+      "datePublished": selectedPost.id === 'aligners-treatment-process-timeline-guide' ? '2026-12-16' : selectedPost.id === 'choose-dentist-in-rajkot' ? '2026-12-16' : selectedPost.id === 'dental-implant-cost-in-rajkot' ? '2026-12-15' : selectedPost.id === 'dental-implants-rajkot' ? '2026-08-08' : selectedPost.id === 'braces-vs-clear-aligners' ? '2026-08-01' : '2026-07-25',
+      "dateModified": selectedPost.id === 'aligners-treatment-process-timeline-guide' ? '2026-12-16' : selectedPost.id === 'choose-dentist-in-rajkot' ? '2026-12-16' : selectedPost.id === 'dental-implant-cost-in-rajkot' ? '2026-12-15' : selectedPost.id === 'dental-implants-rajkot' ? '2026-08-08' : selectedPost.id === 'braces-vs-clear-aligners' ? '2026-08-01' : '2026-07-25',
       "author": {
         "@type": "Organization",
         "name": "Patel Dental Hospital",
@@ -265,6 +279,370 @@ export default function Blogs({ openAppointmentModal, setCurrentPage, currentPag
 
   // Render Single Blog Post Detail: Dental Implants Guide
   const renderDetailView = () => {
+    if (selectedPostId === 'aligners-treatment-process-timeline-guide') {
+      return (
+        <article className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+          {/* Back button */}
+          <button 
+            onClick={handleBackToList}
+            className="inline-flex items-center gap-2 text-xs font-black text-[#0D9488] uppercase tracking-wider hover:text-[#081C3A] transition-colors mb-6 cursor-pointer"
+          >
+            <ArrowLeft className="h-4 w-4" /> Back to Blog List
+          </button>
+
+          {/* Article Header */}
+          <header className="space-y-4 mb-8">
+            <span className="inline-flex items-center gap-1 bg-teal-50 text-[#0D9488] border border-teal-100 text-[10px] sm:text-xs font-extrabold uppercase px-3 py-1 rounded-full">
+              <Tag className="h-3 w-3" /> Orthodontics
+            </span>
+            <h1 className="font-sans font-black text-2xl sm:text-3xl lg:text-4xl text-[#081C3A] leading-tight tracking-tight">
+              Aligners Treatment in Rajkot: Process, Timeline, Cost & Care Guide
+            </h1>
+            <div className="flex flex-wrap items-center gap-4 text-xs font-semibold text-slate-500 pt-1">
+              <span className="flex items-center gap-1.5">
+                <Calendar className="h-4 w-4 text-[#0D9488]" /> 16 December 2026
+              </span>
+              <span className="h-1 w-1 bg-slate-300 rounded-full" />
+              <span className="flex items-center gap-1.5">
+                <Clock className="h-4 w-4 text-[#0D9488]" /> 6 min read
+              </span>
+            </div>
+          </header>
+
+          {/* Featured Image */}
+          <div className="aspect-[16/9] w-full rounded-2xl sm:rounded-3xl overflow-hidden mb-10 border border-slate-100 shadow-2xs">
+            <img 
+              src="/aligners-treatment-process-timeline-guide.webp" 
+              alt="Dental aligners treatment in Rajkot process timeline and care guide at Patel Dental Hospital" 
+              className="w-full h-full object-cover object-center"
+              referrerPolicy="no-referrer"
+            />
+          </div>
+
+          {/* Table of Contents & Quick Navigation */}
+          <div className="bg-[#FAFAFC] border border-slate-200/60 rounded-2xl p-5 mb-10">
+            <h3 className="font-sans font-bold text-[#081C3A] text-sm uppercase tracking-wide mb-3 flex items-center gap-2">
+              <BookOpen className="h-4 w-4 text-[#0D9488]" /> Table of Contents
+            </h3>
+            <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-2 text-xs sm:text-sm font-semibold text-[#0D9488]">
+              <li><a href="#intro" className="hover:underline flex items-center gap-1">1. Introduction <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#what-are-aligners" className="hover:underline flex items-center gap-1">2. What Are Clear Aligners? <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#comparison" className="hover:underline flex items-center gap-1">3. Aligners vs Braces Comparison <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#candidates" className="hover:underline flex items-center gap-1">4. Who Is a Good Candidate? <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#process" className="hover:underline flex items-center gap-1">5. Step-by-Step Treatment Process <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#timeline" className="hover:underline flex items-center gap-1">6. Treatment Timeline <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#cost" className="hover:underline flex items-center gap-1">7. Clear Aligners Cost in Rajkot <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#aftercare" className="hover:underline flex items-center gap-1">8. Essential Daily Care Tips <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#faq" className="hover:underline flex items-center gap-1">9. Frequently Asked Questions <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#consultation" className="hover:underline flex items-center gap-1">10. Schedule a Consultation <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+            </ul>
+          </div>
+
+          {/* Article Sections */}
+          <div className="prose prose-teal max-w-none text-slate-600 space-y-8 font-sans font-medium text-sm sm:text-base leading-relaxed">
+            
+            {/* Introduction */}
+            <section id="intro" className="scroll-mt-24 space-y-3">
+              <p>
+                Crooked, crowded, or spaced teeth can affect both your smile and your oral health. While traditional braces have long been the conventional option, clear aligners have become one of the most popular orthodontic treatments for patients seeking a discreet, comfortable way to straighten their teeth.
+              </p>
+              <p>
+                If you are considering dental aligners treatment in Rajkot, this comprehensive guide covers the treatment process, timeline, suitability, costs, and daily care essentials. You can also explore our dedicated <a href="/en/services/invisible-aligners/" className="text-[#0D9488] font-bold hover:underline">invisible aligners service</a> or compare options with our <a href="/en/services/braces-treatment/" className="text-[#0D9488] font-bold hover:underline">braces treatment page</a>.
+              </p>
+            </section>
+
+            {/* What Are Clear Aligners? */}
+            <section id="what-are-aligners" className="scroll-mt-24 space-y-3">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                What Are Clear Aligners?
+              </h2>
+              <p>
+                Clear aligners are custom-made, transparent orthodontic trays made from medical-grade, BPA-free plastic. Designed to fit snugly over your teeth, they apply gentle, continuous pressure to gradually shift teeth into their planned positions without metal brackets or wires.
+              </p>
+            </section>
+
+            {/* Clear Aligners vs Traditional Braces: Quick Comparison */}
+            <section id="comparison" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                Clear Aligners vs Traditional Braces: Quick Comparison
+              </h2>
+              <div className="overflow-x-auto border border-slate-200 rounded-xl">
+                <table className="w-full text-left border-collapse text-xs sm:text-sm">
+                  <thead>
+                    <tr className="bg-slate-50 border-b border-slate-200 text-[#081C3A] font-bold">
+                      <th className="p-3.5">Feature</th>
+                      <th className="p-3.5">Clear Aligners</th>
+                      <th className="p-3.5">Traditional Metal Braces</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-slate-100 text-slate-600">
+                    <tr>
+                      <td className="p-3.5 font-bold text-[#081C3A]">Appearance</td>
+                      <td className="p-3.5">Nearly invisible and discreet</td>
+                      <td className="p-3.5">Visible metal brackets and wires</td>
+                    </tr>
+                    <tr>
+                      <td className="p-3.5 font-bold text-[#081C3A]">Comfort</td>
+                      <td className="p-3.5">Smooth plastic; minimal soft tissue irritation</td>
+                      <td className="p-3.5">Brackets may cause cheek or gum irritation</td>
+                    </tr>
+                    <tr>
+                      <td className="p-3.5 font-bold text-[#081C3A]">Dietary Freedom</td>
+                      <td className="p-3.5">Removable; no food restrictions</td>
+                      <td className="p-3.5">Restrictions on sticky, hard, or crunchy foods</td>
+                    </tr>
+                    <tr>
+                      <td className="p-3.5 font-bold text-[#081C3A]">Oral Hygiene</td>
+                      <td className="p-3.5">Easy to brush and floss normally</td>
+                      <td className="p-3.5">Requires special brushes and floss threaders</td>
+                    </tr>
+                    <tr>
+                      <td className="p-3.5 font-bold text-[#081C3A]">Clinic Visits</td>
+                      <td className="p-3.5">Routine checks every 6–8 weeks</td>
+                      <td className="p-3.5">Regular visits for wire tightening and adjustments</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            {/* Who Is a Good Candidate for Dental Aligners? */}
+            <section id="candidates" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                Who Is a Good Candidate for Dental Aligners?
+              </h2>
+              <p>
+                Clear aligners are highly effective for mild to moderate orthodontic corrections:
+              </p>
+              <div className="space-y-3">
+                <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">Suitable For:</h3>
+                <ul className="space-y-2 pl-4 list-disc text-slate-600 text-xs sm:text-sm">
+                  <li><strong>Mild to Moderate Crowding:</strong> Overlapping teeth that make cleaning difficult.</li>
+                  <li><strong>Spacing / Gaps:</strong> Noticeable gaps between front teeth.</li>
+                  <li><strong>Mild Overbite or Underbite:</strong> Minor vertical or horizontal bite misalignment.</li>
+                  <li><strong>Mild Crossbite:</strong> Certain upper teeth fitting inside the lower teeth.</li>
+                  <li><strong>Orthodontic Relapse:</strong> Teeth that have shifted after previous braces treatment.</li>
+                </ul>
+              </div>
+              <div className="space-y-3 pt-2">
+                <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">May Require Alternative Orthodontic Treatment:</h3>
+                <ul className="space-y-2 pl-4 list-disc text-slate-600 text-xs sm:text-sm">
+                  <li>Severe skeletal jaw discrepancies.</li>
+                  <li>Complex tooth rotations or severe vertical movements.</li>
+                  <li>Impacted teeth requiring surgical exposure.</li>
+                </ul>
+              </div>
+              <p className="text-xs text-slate-500 italic">
+                A clinical examination and digital scan determine whether aligners are the right choice for your specific dental anatomy.
+              </p>
+            </section>
+
+            {/* The Step-by-Step Aligners Treatment Process */}
+            <section id="process" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                The Step-by-Step Aligners Treatment Process
+              </h2>
+              <p>
+                At Patel Dental Hospital, aligner treatment is planned using digital precision:
+              </p>
+              <div className="space-y-4">
+                <div className="space-y-1">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">Step 1: Initial Assessment &amp; Digital Scanning</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">Your orthodontic journey begins with a clinical evaluation. High-resolution digital intraoral scans and X-rays are taken to capture your exact dental structure without messy impression trays.</p>
+                </div>
+                <div className="space-y-1">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">Step 2: 3D Digital Treatment Planning</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">Specialized 3D software maps out each tooth's movement in micro-increments (typically 0.25 mm per stage). You can view a digital 3D preview of your expected final smile before your aligners are fabricated.</p>
+                </div>
+                <div className="space-y-1">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">Step 3: Custom Fabrication</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">A series of custom aligner trays are fabricated according to your digital plan. Each set is sequentially numbered.</p>
+                </div>
+                <div className="space-y-1">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">Step 4: Active Wear Phase</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">You will wear each set of aligners for 20 to 22 hours per day, advancing to the next tray every 1 to 2 weeks as instructed by your dentist. Routine check-ups every 6 to 8 weeks ensure teeth are tracking according to plan.</p>
+                </div>
+                <div className="space-y-1">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">Step 5: Retention Phase</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">After active movement is complete, custom retainers are provided to stabilize the teeth and keep your new smile in place long-term.</p>
+                </div>
+              </div>
+            </section>
+
+            {/* Aligners Treatment Timeline */}
+            <section id="timeline" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                Aligners Treatment Timeline
+              </h2>
+              <div className="overflow-x-auto border border-slate-200 rounded-xl">
+                <table className="w-full text-left border-collapse text-xs sm:text-sm">
+                  <thead>
+                    <tr className="bg-slate-50 border-b border-slate-200 text-[#081C3A] font-bold">
+                      <th className="p-3.5">Stage</th>
+                      <th className="p-3.5">Typical Duration</th>
+                      <th className="p-3.5">What Happens</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-slate-100 text-slate-600">
+                    <tr>
+                      <td className="p-3.5 font-bold text-[#081C3A]">Stage 1: Assessment &amp; Scans</td>
+                      <td className="p-3.5">1 Week</td>
+                      <td className="p-3.5">Consultation, digital 3D scans, and treatment planning</td>
+                    </tr>
+                    <tr>
+                      <td className="p-3.5 font-bold text-[#081C3A]">Stage 2: Fabrication</td>
+                      <td className="p-3.5">2–3 Weeks</td>
+                      <td className="p-3.5">Custom aligner sets are precision-manufactured</td>
+                    </tr>
+                    <tr>
+                      <td className="p-3.5 font-bold text-[#081C3A]">Stage 3: Active Treatment</td>
+                      <td className="p-3.5">6–12 Months</td>
+                      <td className="p-3.5">Wearing 15–30 sequential aligner trays</td>
+                    </tr>
+                    <tr>
+                      <td className="p-3.5 font-bold text-[#081C3A]">Stage 4: Retention Phase</td>
+                      <td className="p-3.5">Ongoing</td>
+                      <td className="p-3.5">Retainers worn to maintain long-term alignment</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            {/* Clear Aligners Cost in Rajkot */}
+            <section id="cost" className="scroll-mt-24 space-y-3">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                Clear Aligners Cost in Rajkot
+              </h2>
+              <p>
+                Transparent pricing ensures you know what to expect before starting treatment:
+              </p>
+              <ul className="space-y-2 pl-4 list-disc text-slate-600 text-xs sm:text-sm">
+                <li><strong>Minor Correction Aligners:</strong> Starts from ₹50,000 onwards at Patel Dental Hospital.</li>
+                <li><strong>Moderate to Complex Cases:</strong> Final pricing is determined based on total aligner trays required and case complexity.</li>
+                <li><strong>Flexible Payment:</strong> Zero-Interest EMI options and structured payment plans are available.</li>
+              </ul>
+            </section>
+
+            {/* Essential Daily Care Tips for Aligners */}
+            <section id="aftercare" className="scroll-mt-24 space-y-3">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                Essential Daily Care Tips for Aligners
+              </h2>
+              <ul className="space-y-2 pl-4 list-disc text-slate-600 text-xs sm:text-sm">
+                <li><strong>Wear 20–22 Hours Daily:</strong> Only remove aligners for eating, drinking (except plain cool water), and brushing.</li>
+                <li><strong>Rinse and Clean Daily:</strong> Gently brush aligners with a soft-bristled brush and cool water. Avoid hot water, which can distort the plastic.</li>
+                <li><strong>Brush Before Wearing:</strong> Always brush or rinse your teeth after meals before re-inserting your aligners.</li>
+                <li><strong>Use a Storage Case:</strong> Whenever aligners are not in your mouth, store them in their protective container to prevent loss or damage.</li>
+              </ul>
+            </section>
+
+            {/* Frequently Asked Questions (FAQs) */}
+            <section id="faq" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                Frequently Asked Questions (FAQs)
+              </h2>
+              <div className="space-y-3">
+                {[
+                  {
+                    q: "Q1. Is clear aligner treatment painful?",
+                    a: "Some mild pressure or tightness is normal during the first 1–2 days of wearing a new tray. This indicates the aligners are actively working and usually subsides quickly."
+                  },
+                  {
+                    q: "Q2. Can I eat and drink with aligners on?",
+                    a: "You should remove aligners before consuming any food or hot/sugary beverages. You can drink plain cool water while wearing them."
+                  },
+                  {
+                    q: "Q3. What should I do if I lose an aligner tray?",
+                    a: "Contact your dental clinic promptly. In most cases, you will be advised to wear your previous set or move to the next set depending on your treatment progress."
+                  },
+                  {
+                    q: "Q4. Are retainers necessary after aligners?",
+                    a: "Yes. Teeth have a natural tendency to shift over time. Wearing retainers as advised maintains your alignment and protects your investment in your smile."
+                  }
+                ].map((faq, idx) => {
+                  const isOpen = activeFaq === idx + 50;
+                  return (
+                    <div 
+                      key={idx}
+                      className="border border-slate-200 rounded-xl overflow-hidden bg-white transition-all duration-200"
+                    >
+                      <button
+                        onClick={() => setActiveFaq(isOpen ? null : idx + 50)}
+                        className="w-full px-5 py-4 flex items-center justify-between text-left font-bold text-sm sm:text-base text-[#081C3A] hover:bg-slate-50 cursor-pointer focus:outline-none"
+                      >
+                        <span>{faq.q}</span>
+                        <ChevronRight className={`h-4 w-4 text-[#0D9488] shrink-0 transition-transform duration-250 ${isOpen ? 'rotate-90' : ''}`} />
+                      </button>
+                      <AnimatePresence initial={false}>
+                        {isOpen && (
+                          <motion.div
+                            initial={{ height: 0, opacity: 0 }}
+                            animate={{ height: 'auto', opacity: 1 }}
+                            exit={{ height: 0, opacity: 0 }}
+                            transition={{ duration: 0.2 }}
+                            className="border-t border-slate-100 bg-slate-50/40"
+                          >
+                            <div className="px-5 py-4 text-xs sm:text-sm text-slate-600 font-medium leading-relaxed font-sans">
+                              {faq.a}
+                            </div>
+                          </motion.div>
+                        )}
+                      </AnimatePresence>
+                    </div>
+                  );
+                })}
+              </div>
+            </section>
+
+            {/* Schedule an Aligners Consultation in Rajkot */}
+            <section id="consultation" className="scroll-mt-24 space-y-3">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                Schedule an Aligners Consultation in Rajkot
+              </h2>
+              <p>
+                To learn if you are a candidate for clear aligners, visit Patel Dental Hospital for a digital smile assessment led by Dr. Vipul Patel and Dr. Kinjal Patel. You can also browse <a href="/en/services/" className="text-[#0D9488] font-bold hover:underline">all services</a> or reach out via our <a href="/en/contact/" className="text-[#0D9488] font-bold hover:underline">contact page</a>.
+              </p>
+              <div className="p-4 bg-slate-50 border border-slate-200 rounded-xl space-y-2 text-xs sm:text-sm text-slate-700">
+                <p><strong>Consultation:</strong> Free Consultation</p>
+                <p><strong>Gayatri Nagar Branch:</strong> 1st Floor, Rameshwar Complex, Opp. SBI Bank, Jalaram Chowk, Rajkot</p>
+                <p><strong>Amin Marg Branch:</strong> 1st Floor, Business Centrum Complex, Pandit Dindayal Upadhyay Road, Rajkot</p>
+                <p><strong>Timings:</strong> Monday to Saturday: 9:00 AM – 1:00 PM &amp; 4:00 PM – 8:00 PM (Sunday Closed)</p>
+                <p><strong>Appointments / Inquiries:</strong> +91 95103 97046</p>
+              </div>
+            </section>
+
+          </div>
+
+          {/* Final CTA Box */}
+          <footer className="mt-12 p-6 sm:p-8 bg-[#081C3A] text-white rounded-2xl sm:rounded-3xl text-center space-y-4">
+            <h3 className="font-sans font-black text-xl sm:text-2xl tracking-tight">
+              Ready for Your Dream Smile?
+            </h3>
+            <p className="text-slate-300 text-xs sm:text-sm max-w-xl mx-auto font-medium">
+              Book a consultation at Patel Dental Hospital to explore clear aligner treatment options in Rajkot.
+            </p>
+            <div className="pt-2 flex flex-wrap justify-center gap-4">
+              <button
+                onClick={() => openAppointmentModal('Invisible Aligners')}
+                className="px-6 py-3 bg-[#0D9488] hover:bg-teal-600 text-white font-bold text-xs sm:text-sm uppercase tracking-wider rounded-xl shadow-md transition-all cursor-pointer"
+              >
+                Book Free Consultation
+              </button>
+              <a
+                href={getWhatsAppUrl("Hello Patel Dental Hospital, I would like to inquire about Invisible Aligners treatment in Rajkot. Please share the available appointment slots.")}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center gap-2 px-6 py-3 bg-[#25D366] hover:bg-emerald-600 text-white font-bold text-xs sm:text-sm uppercase tracking-wider rounded-xl shadow-md transition-all cursor-pointer"
+              >
+                <Phone className="h-4 w-4" /> WhatsApp Us
+              </a>
+            </div>
+          </footer>
+        </article>
+      );
+    }
+
     if (selectedPostId === 'choose-dentist-in-rajkot') {
       return (
         <article className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
@@ -562,7 +940,7 @@ export default function Blogs({ openAppointmentModal, setCurrentPage, currentPag
             </h1>
             <div className="flex flex-wrap items-center gap-4 text-xs font-semibold text-slate-500 pt-1">
               <span className="flex items-center gap-1.5">
-                <Calendar className="h-4 w-4 text-[#0D9488]" /> 15 April 2026
+                <Calendar className="h-4 w-4 text-[#0D9488]" /> 15 December 2026
               </span>
               <span className="h-1 w-1 bg-slate-300 rounded-full" />
               <span className="flex items-center gap-1.5">
@@ -1966,3 +2344,4 @@ export default function Blogs({ openAppointmentModal, setCurrentPage, currentPag
     </div>
   );
 }
+
