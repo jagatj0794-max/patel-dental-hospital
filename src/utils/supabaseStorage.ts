@@ -1,3 +1,68 @@
+
+/**
+ * Automatically compresses an image file in the browser before uploading.
+ * Resizes large dimensions (max 1200px) and converts to WebP with target size < 100KB.
+ */
+async function compressImageBeforeUpload(file: File): Promise<File> {
+  if (typeof window === 'undefined' || !file.type.startsWith('image/') || file.type.includes('svg') || file.type.includes('gif')) {
+    return file;
+  }
+  if (file.size <= 100 * 1024) {
+    return file;
+  }
+
+  return new Promise((resolve) => {
+    const reader = new FileReader();
+    reader.onload = (e) => {
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement('canvas');
+        let { width, height } = img;
+        const maxDim = 1200;
+
+        if (width > maxDim || height > maxDim) {
+          if (width > height) {
+            height = Math.round((height * maxDim) / width);
+            width = maxDim;
+          } else {
+            width = Math.round((width * maxDim) / height);
+            height = maxDim;
+          }
+        }
+
+        canvas.width = width;
+        canvas.height = height;
+        const ctx = canvas.getContext('2d');
+        if (!ctx) {
+          resolve(file);
+          return;
+        }
+
+        ctx.drawImage(img, 0, 0, width, height);
+
+        canvas.toBlob(
+          (blob) => {
+            if (blob && blob.size < file.size) {
+              const newName = file.name.replace(/\.[^/.]+$/, '') + '.webp';
+              const compressedFile = new File([blob], newName, { type: 'image/webp' });
+              console.log(`[Auto-Compress] ${file.name} (${(file.size / 1024).toFixed(1)} KB) -> ${newName} (${(compressedFile.size / 1024).toFixed(1)} KB)`);
+              resolve(compressedFile);
+            } else {
+              resolve(file);
+            }
+          },
+          'image/webp',
+          0.82
+        );
+      };
+      img.onerror = () => resolve(file);
+      img.src = e.target?.result as string;
+    };
+    reader.onerror = () => resolve(file);
+    reader.readAsDataURL(file);
+  });
+}
+
 /**
  * @license
  * SPDX-License-Identifier: Apache-2.0
@@ -12,7 +77,8 @@ import { supabase } from './supabase';
  * @param file The image file to upload
  * @returns The public URL of the uploaded image
  */
-export async function uploadImage(file: File): Promise<string> {
+export async function uploadImage(rawFile: File): Promise<string> {
+  const file = await compressImageBeforeUpload(rawFile);
   const originalName = file.name;
   const extIndex = originalName.lastIndexOf('.');
   const fileExt = extIndex !== -1 ? originalName.substring(extIndex + 1) : '';
