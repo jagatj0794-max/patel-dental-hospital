@@ -49,6 +49,10 @@ export const InstagramEmbed: React.FC<InstagramEmbedProps> = ({
             alt={title || "Instagram Reel"}
             className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
             referrerPolicy="no-referrer"
+            loading="lazy"
+            decoding="async"
+            width="240"
+            height="426"
           />
         ) : (
           /* Branded Fallback Background when no thumbnail is uploaded */
