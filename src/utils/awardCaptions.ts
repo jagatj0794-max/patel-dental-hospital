@@ -228,7 +228,16 @@ export function parseAwardMetaFromUrl(_imageUrl: string): { title?: string; subt
 
 export function cleanAwardImageUrl(imageUrl: string): string {
   if (!imageUrl) return '';
-  return imageUrl.split('#')[0];
+  const clean = imageUrl.split('#')[0];
+  if (clean.includes('/storage/v1/object/public/media/')) {
+    const parts = clean.split('/');
+    const rawFileName = (parts[parts.length - 1] || '').split('?')[0];
+    const baseName = rawFileName.replace(/\.(png|jpg|jpeg|webp)$/i, '');
+    if (baseName) {
+      return '/media-optimized/' + baseName + '.webp';
+    }
+  }
+  return clean;
 }
 
 export function getAwardSavedText(id: string, _imageUrl?: string): { title?: string; subtitle?: string; person_name?: string; date?: string; alt_text?: string } | null {
