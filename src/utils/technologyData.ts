@@ -318,3 +318,117 @@ export const technologyService = {
     }
   }
 };
+
+
+export const DEFAULT_TECHNOLOGY: TechnologyItem[] = [
+  {
+    id: "7f8edb1a-3a19-4283-9f8c-d7dbb0356541",
+    image_url: "https://wmgzhqtqmnddfjykaykm.supabase.co/storage/v1/object/public/media/f1b95c7d-29d3-403a-9f81-bd443a86e362/1786468977021_l9siudlb.webp",
+    title: "3D CBCT Scanner",
+    short_description: "We see your exact bone volume and nerve position in 3D before implant surgery. No surprises during the procedure.",
+    description: "We see your exact bone volume and nerve position in 3D before implant surgery. No surprises during the procedure.",
+    display_order: 0,
+    is_active: true,
+    alt_text: "Digital CBCT 3D scanner for advanced dental imaging and diagnostics."
+  },
+  {
+    id: "1670e875-07f3-488a-b7f1-37421867a0cf",
+    image_url: "https://wmgzhqtqmnddfjykaykm.supabase.co/storage/v1/object/public/media/f1b95c7d-29d3-403a-9f81-bd443a86e362/1787662200878_a75mciue.webp",
+    title: "Advanced Dental Treatment Chair",
+    short_description: "Designed for comfortable, precise and efficient dental care, helping patients experience a smoother and more relaxed treatment.",
+    description: "Designed for comfortable, precise and efficient dental care, helping patients experience a smoother and more relaxed treatment.",
+    display_order: 1,
+    is_active: true,
+    alt_text: "Advanced dental treatment chair inside the modern operatory of Patel Dental Hospital, Rajkot."
+  },
+  {
+    id: "bb81a4a8-804d-41d8-bff7-dcb19a08b124",
+    image_url: "https://wmgzhqtqmnddfjykaykm.supabase.co/storage/v1/object/public/media/f1b95c7d-29d3-403a-9f81-bd443a86e362/1786469110730_pr7myrf3.webp",
+    title: "Advanced Implant Surgery System",
+    short_description: "Precision-controlled implant surgery technology designed to support accurate, safe, and efficient dental implant procedures with improved control and reliability.",
+    description: "Precision-controlled implant surgery technology designed to support accurate, safe, and efficient dental implant procedures with improved control and reliability.",
+    display_order: 2,
+    is_active: true,
+    alt_text: "Advanced physiodispenser implant surgery system used for high-precision dental implant procedures."
+  },
+  {
+    id: "22db6afa-ab5c-4ecb-b4d3-679dd0a57a14",
+    image_url: "https://wmgzhqtqmnddfjykaykm.supabase.co/storage/v1/object/public/media/f1b95c7d-29d3-403a-9f81-bd443a86e362/1786469192842_noo0os6h.webp",
+    title: "Piezoelectric Surgical Unit",
+    short_description: "Cuts bone without cutting nerves or soft tissue. Used when a wisdom tooth or implant site sits close to a nerve.",
+    description: "Cuts bone without cutting nerves or soft tissue. Used when a wisdom tooth or implant site sits close to a nerve.",
+    display_order: 3,
+    is_active: true,
+    alt_text: "Piezoelectric surgical unit for high-precision, minimally invasive bone surgery."
+  },
+  {
+    id: "aa2f95f6-d445-4d80-9b66-f28756059bf9",
+    image_url: "https://wmgzhqtqmnddfjykaykm.supabase.co/storage/v1/object/public/media/f1b95c7d-29d3-403a-9f81-bd443a86e362/1786469249434_3bf572bp.webp",
+    title: "Dental Laser Unit",
+    short_description: "Gum treatment with less bleeding and faster healing.",
+    description: "Gum treatment with less bleeding and faster healing.",
+    display_order: 4,
+    is_active: true,
+    alt_text: "Dental Laser Unit used for state-of-the-art dental treatments at Patel Dental Hospital, Rajkot."
+  },
+  {
+    id: "0ea9ddc6-e5d7-425f-ba5e-c8a5227dbcb4",
+    image_url: "https://wmgzhqtqmnddfjykaykm.supabase.co/storage/v1/object/public/media/f1b95c7d-29d3-403a-9f81-bd443a86e362/1787317375351_er0vjw95.webp",
+    title: "3D Intraoral Scanner",
+    short_description: "Digital impressions. No gagging on impression putty.",
+    description: "Digital impressions. No gagging on impression putty.",
+    display_order: 5,
+    is_active: true,
+    alt_text: "Digital intraoral scanner used for 3D digital impressions and custom crown design."
+  },
+  {
+    id: "35895d74-cdd4-4cbf-bec3-f590858d9077",
+    image_url: "https://wmgzhqtqmnddfjykaykm.supabase.co/storage/v1/object/public/media/f1b95c7d-29d3-403a-9f81-bd443a86e362/1787317477249_z48mjk1y.webp",
+    title: "Digital Ultrasonic Cleaner",
+    short_description: "Advanced ultrasonic cleaning technology for thorough and effective cleaning of dental instruments and equipment.",
+    description: "Advanced ultrasonic cleaning technology for thorough and effective cleaning of dental instruments and equipment.",
+    display_order: 6,
+    is_active: true,
+    alt_text: "Digital Ultrasonic Cleaner used for state-of-the-art dental treatments at Patel Dental Hospital, Rajkot."
+  },
+  {
+    id: "9bfff327-e051-4773-8b7f-1cac9d986d20",
+    image_url: "https://wmgzhqtqmnddfjykaykm.supabase.co/storage/v1/object/public/media/f1b95c7d-29d3-403a-9f81-bd443a86e362/1787317527232_1jqvyl8h.webp",
+    title: "Class B Autoclave MELAG",
+    short_description: "Hospital-grade sterilisation of every instrument, tracked and validated.",
+    description: "Hospital-grade sterilisation of every instrument, tracked and validated.",
+    display_order: 7,
+    is_active: true,
+    alt_text: "Class B Autoclave MELAG used for state-of-the-art dental sterilization at Patel Dental Hospital, Rajkot."
+  },
+  {
+    id: "89755b67-1327-49af-96c4-8daec1900494",
+    image_url: "https://wmgzhqtqmnddfjykaykm.supabase.co/storage/v1/object/public/media/f1b95c7d-29d3-403a-9f81-bd443a86e362/1787317644248_anusuikm.webp",
+    title: "Digital X-Ray / RVG",
+    short_description: "Image on screen in seconds for faster diagnosis and treatment planning.",
+    description: "Image on screen in seconds for faster diagnosis and treatment planning.",
+    display_order: 8,
+    is_active: true,
+    alt_text: "Digital X-Ray / RVG used for state-of-the-art dental treatments at Patel Dental Hospital, Rajkot."
+  },
+  {
+    id: "74cb3a9e-f3e7-43cc-92a2-88f10c0d7bfa",
+    image_url: "https://wmgzhqtqmnddfjykaykm.supabase.co/storage/v1/object/public/media/f1b95c7d-29d3-403a-9f81-bd443a86e362/1787317735144_dpun17ky.webp",
+    title: "Intraoral Camera",
+    short_description: "Clear, close-up images of your teeth to help you understand your diagnosis and treatment.",
+    description: "Clear, close-up images of your teeth to help you understand your diagnosis and treatment.",
+    display_order: 9,
+    is_active: true,
+    alt_text: "Intraoral Camera used for state-of-the-art dental treatments at Patel Dental Hospital, Rajkot."
+  },
+  {
+    id: "957ce6b9-b048-4a36-a39a-77c4ffa033bd",
+    image_url: "https://wmgzhqtqmnddfjykaykm.supabase.co/storage/v1/object/public/media/f1b95c7d-29d3-403a-9f81-bd443a86e362/1787317781507_jfe9s0dr.webp",
+    title: "Clinical Photography with DSLR Camera",
+    short_description: "High-quality clinical photographs for accurate documentation, treatment planning, and tracking your smile transformation.",
+    description: "High-quality clinical photographs for accurate documentation, treatment planning, and tracking your smile transformation.",
+    display_order: 10,
+    is_active: true,
+    alt_text: "Clinical Photography with DSLR Camera used for state-of-the-art dental treatments at Patel Dental Hospital, Rajkot."
+  }
+];

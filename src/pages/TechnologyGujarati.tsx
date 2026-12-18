@@ -7,7 +7,7 @@ import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { X, ChevronLeft, ChevronRight, ImageIcon, Cpu } from 'lucide-react';
 import { TechnologyItem } from '../types';
-import { technologyService } from '../utils/technologyData';
+import { TechnologyItem, DEFAULT_TECHNOLOGY } from '../utils/technologyData';
 import { useSEO } from '../utils/seo';
 
 // Helper function to deduplicate text that may have been concatenated or duplicated in the database fallback
@@ -138,8 +138,8 @@ export default function TechnologyGujarati() {
     keywords: 'ડિજિટલ ડેન્ટિસ્ટ્રી, ડેન્ટલ ટેકનોલોજી રાજકોટ, 3D CBCT સ્કેન રાજકોટ, લેસર ડેન્ટિસ્ટ્રી, ઇન્ટ્રાઓરલ સ્કેનર, અદ્યતન દંત સારવાર, પટેલ ડેન્ટલ હોસ્પિટલ'
   });
 
-  const [items, setItems] = useState<TechnologyItem[]>([]);
-  const [loading, setLoading] = useState(true);
+  const [items, setItems] = useState<TechnologyItem[]>(DEFAULT_TECHNOLOGY);
+  const [loading, setLoading] = useState(false);
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
 
   useEffect(() => {

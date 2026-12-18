@@ -7,7 +7,7 @@ import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Maximize2, X, ChevronLeft, ChevronRight, ImageIcon, Cpu } from 'lucide-react';
 import { TechnologyItem } from '../types';
-import { technologyService } from '../utils/technologyData';
+import { TechnologyItem, DEFAULT_TECHNOLOGY } from '../utils/technologyData';
 import { useSEO } from '../utils/seo';
 
 // Helper function to deduplicate text that may have been concatenated or duplicated in the database fallback
@@ -41,8 +41,8 @@ export default function Technology() {
     keywords: 'Digital Dentistry, Dental Technology Rajkot, 3D CBCT Scan Rajkot, Laser Dentistry, CAD CAM Dental, Intraoral Scanner, Advanced Dental Care, Patel Dental Hospital Technology'
   });
 
-  const [items, setItems] = useState<TechnologyItem[]>([]);
-  const [loading, setLoading] = useState(true);
+  const [items, setItems] = useState<TechnologyItem[]>(DEFAULT_TECHNOLOGY);
+  const [loading, setLoading] = useState(false);
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null);
 
   useEffect(() => {
