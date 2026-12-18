@@ -840,49 +840,32 @@ export default function HomeGujarati({
         
         {/* UNIFIED RESPONSIVE HERO BANNER */}
         <div className="relative w-full h-[640px] sm:h-[720px] md:h-[540px] lg:h-[900px] lg:min-h-[810px] overflow-hidden bg-white md:bg-[#EEF5F3] lg:bg-transparent pt-[88px] sm:pt-[100px] md:pt-[88px] lg:pt-[140px] pb-0 border-b border-[#00897B]/20 lg:border-b-0 flex flex-col justify-start md:justify-center lg:justify-between">
-          {/* DESKTOP BACKGROUND IMAGE (Visible on lg: >= 1024px) */}
-          <div className="hidden lg:block absolute inset-0 w-full h-full z-0 pointer-events-none overflow-hidden">
-            {/* 
-              TODO:
-              Replace hero collage with doctor's original photo / hospital photo / staff photo once assets are provided.
-            */}
-            <img
-              src={heroBgImage || "/patel-doctors-transparent.webp"}
-              alt="પટેલ ડેન્ટલ હોસ્પિટલ રાજકોટના રિસેપ્શન ખાતે ડૉ. વિપુલ પટેલ અને ડૉ. કિંજલ પટેલ"
-              className="w-full h-full object-cover object-top lg:object-[right_top]"
-              referrerPolicy="no-referrer"
-              loading="eager"
-              fetchPriority="high"
-            />
+          {/* RESPONSIVE HERO BACKGROUND IMAGE (Prevents hidden desktop/tablet hero contention on mobile) */}
+          <div className="absolute inset-0 w-full h-full z-0 pointer-events-none overflow-hidden">
+            <picture className="block w-full h-full">
+              <source media="(min-width: 1024px)" srcSet={heroBgImage || "/patel-doctors-transparent.webp"} />
+              <source media="(min-width: 768px)" srcSet="/patel-tablet-bg.webp" />
+              <img
+                src={heroBgImageMobile || heroBgImage || "/patel-tablet-bg.webp"}
+                alt="પટેલ ડેન્ટલ હોસ્પિટલ રાજકોટના રિસેપ્શન ખાતે ડૉ. વિપુલ પટેલ અને ડૉ. કિંજલ પટેલ"
+                className="w-full h-full object-cover object-[center_top] md:object-center lg:object-[right_top]"
+                referrerPolicy="no-referrer"
+                loading="eager"
+                fetchPriority="high"
+                decoding="async"
+              />
+            </picture>
           </div>
 
-          {/* TABLET BACKGROUND & DOCTOR CUTOUT (Visible on md: 768px - 1023px) */}
-          <div className="hidden md:block lg:hidden absolute inset-0 w-full h-full pointer-events-none overflow-hidden z-0">
-            <img
-              src="/patel-tablet-bg.webp"
-              alt="પટેલ ડેન્ટલ હોસ્પિટલનું આધુનિક ક્લિનિક"
-              className="w-full h-full object-cover"
-              referrerPolicy="no-referrer"
-            />
-          </div>
+          {/* TABLET DOCTOR CUTOUT (Visible on md: 768px - 1023px) */}
           <div className="hidden md:flex lg:hidden absolute right-0 bottom-0 top-0 h-full w-[56%] md:w-[58%] z-10 items-end justify-end pointer-events-none pr-1 md:pr-4">
             <img
               src="/tablet-hero-image-1.webp"
               alt="ડૉ. વિપુલ પટેલ અને ડૉ. કિંજલ પટેલ - પટેલ ડેન્ટલ હોસ્પિટલ"
               className="h-full w-full object-contain object-bottom drop-shadow-xl select-none"
               referrerPolicy="no-referrer"
-            />
-          </div>
-
-          {/* MOBILE BACKGROUND IMAGE (Visible on < 768px) */}
-          <div className="block md:hidden absolute inset-0 w-full h-full z-0 pointer-events-none overflow-hidden">
-            <img 
-              src={heroBgImageMobile || heroBgImage || "/patel-tablet-bg.webp"} 
-              alt="ડૉ. વિપુલ પટેલ અને ડૉ. કિંજલ પટેલ, રાજકોટના ડેન્ટલ નિષ્ણાતો" 
-              className="w-full h-full object-cover object-[center_top]"
-              referrerPolicy="no-referrer"
-              loading="eager"
-              fetchPriority="high"
+              loading="lazy"
+              decoding="async"
             />
           </div>
 
@@ -1303,6 +1286,8 @@ export default function HomeGujarati({
                           alt={item.text} 
                           className={`w-full h-full object-contain ${item.scaleClass || 'scale-100'}`} 
                           referrerPolicy="no-referrer"
+                          loading="lazy"
+                          decoding="async"
                         />
                       ) : IconComponent ? (
                         <IconComponent className="w-full h-full object-contain" />
@@ -1369,6 +1354,10 @@ export default function HomeGujarati({
                     <img 
                       src="/1-1.webp" 
                       alt="ડિજિટલ ડેન્ટલ નિષ્ણાતો" 
+                      width={80}
+                      height={80}
+                      loading="lazy"
+                      decoding="async"
                       className="h-20 w-20 object-contain" 
                       referrerPolicy="no-referrer" 
                     />
@@ -1387,6 +1376,10 @@ export default function HomeGujarati({
                     <img 
                       src="/2-1.webp" 
                       alt="ડેન્ટલ ઇમ્પ્લાન્ટ નિષ્ણાતો" 
+                      width={80}
+                      height={80}
+                      loading="lazy"
+                      decoding="async"
                       className="h-20 w-20 object-contain" 
                       referrerPolicy="no-referrer" 
                     />
@@ -1405,6 +1398,10 @@ export default function HomeGujarati({
                     <img 
                       src="/3-1.webp" 
                       alt="બ્રેસિસ અને ઇનવિઝિબલ અલાઈનર નિષ્ણાતો" 
+                      width={80}
+                      height={80}
+                      loading="lazy"
+                      decoding="async"
                       className="h-20 w-20 object-contain" 
                       referrerPolicy="no-referrer" 
                     />
@@ -1423,6 +1420,10 @@ export default function HomeGujarati({
                     <img 
                       src="/4-1.webp" 
                       alt="FMR અને રૂટ કેનાલ નિષ્ણાતો" 
+                      width={80}
+                      height={80}
+                      loading="lazy"
+                      decoding="async"
                       className="h-20 w-20 object-contain" 
                       referrerPolicy="no-referrer" 
                     />
@@ -1441,6 +1442,10 @@ export default function HomeGujarati({
                     <img 
                       src="/5-1.webp" 
                       alt="ઓરલ અને મેક્સિલોફેશિયલ સર્જરી" 
+                      width={80}
+                      height={80}
+                      loading="lazy"
+                      decoding="async"
                       className="h-20 w-20 object-contain" 
                       referrerPolicy="no-referrer" 
                     />
@@ -1622,6 +1627,10 @@ export default function HomeGujarati({
                         <img 
                           src={item.icon || null} 
                           alt={item.titleGuj || item.title} 
+                          width={80}
+                          height={80}
+                          loading="lazy"
+                          decoding="async"
                           className={item.title === "Root Canal Treatments" || item.title === "Dental Implants"
                             ? "h-[50px] w-[34px] md:h-[66px] md:w-[44px] object-contain mx-auto"
                             : item.title === "Aligners"
@@ -1746,6 +1755,7 @@ export default function HomeGujarati({
                               alt={item.alt_text || "એવોર્ડ અને સન્માન"}
                               className="h-full w-auto object-contain object-center rounded-lg shadow-sm"
                               loading="lazy"
+                              decoding="async"
                               referrerPolicy="no-referrer"
                             />
                           </motion.div>
@@ -1834,7 +1844,8 @@ export default function HomeGujarati({
                                       src={cleanAwardImageUrl(item.image_url) || null}
                                       alt={item.alt_text || "એવોર્ડ અને સન્માન"}
                                       className="h-full w-auto object-contain object-center rounded-lg"
-                                      loading={idx < 9 ? "eager" : "lazy"}
+                                      loading="lazy"
+                                      decoding="async"
                                       referrerPolicy="no-referrer"
                                     />
                                   </div>
@@ -1882,6 +1893,7 @@ export default function HomeGujarati({
                                       alt={item.alt_text || "એવોર્ડ અને સન્માન"}
                                       className="h-full w-auto object-contain object-center rounded-lg"
                                       loading="lazy"
+                                      decoding="async"
                                       referrerPolicy="no-referrer"
                                     />
                                   </div>
@@ -2018,6 +2030,7 @@ export default function HomeGujarati({
                       className="w-full h-auto object-contain transition-transform duration-500 ease-out group-hover:scale-105 block"
                       referrerPolicy="no-referrer"
                       loading="lazy"
+                      decoding="async"
                     />
                     {/* Hover Overlay */}
                     <div className="absolute inset-0 bg-slate-900/30 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
@@ -2193,6 +2206,8 @@ export default function HomeGujarati({
                         alt={cardData.title}
                         className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-102"
                         referrerPolicy="no-referrer"
+                        loading="lazy"
+                        decoding="async"
                       />
                     </div>
 
@@ -2351,6 +2366,8 @@ export default function HomeGujarati({
                     src="/IMG_20190521_190345.jpg"
                     alt="પટેલ ડેન્ટલ હોસ્પિટલનું આધુનિક ટ્રીટમેન્ટ સેન્ટર"
                     referrerPolicy="no-referrer"
+                    loading="lazy"
+                    decoding="async"
                   />
                 </motion.div>
               </div>
@@ -2420,6 +2437,7 @@ export default function HomeGujarati({
                    alt="પટેલ ડેન્ટલ હોસ્પિટલમાં અદ્યતન ક્લિનિકલ સંભાળ"
                    referrerPolicy="no-referrer"
                    loading="lazy"
+                   decoding="async"
                 />
               </div>
             </motion.div>
@@ -2599,6 +2617,8 @@ export default function HomeGujarati({
                   alt="રાજકોટમાં પટેલ ડેન્ટલ હોસ્પિટલનું રિસેપ્શન લાઉન્જ"
                   className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-103"
                   referrerPolicy="no-referrer"
+                  loading="lazy"
+                  decoding="async"
                 />
                 
                 {/* Visual Accent Badge */}
