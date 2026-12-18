@@ -283,6 +283,7 @@ export default function Navbar({ currentPage, setCurrentPage, openAppointmentMod
             >
               <img 
                 id="navbar-brand-logo-img"
+                  fetchPriority="high"
                 src="/best-dental-hospital-rajkot.png" 
                 alt="Patel Dental Hospital Logo"
                 width={204}
