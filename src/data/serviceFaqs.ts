@@ -239,6 +239,20 @@ export const dentalImplantsFaqs: ServiceFaq[] = [
     question: 'Can I get a second opinion before starting implant treatment?',
     answer: 'Yes. You can discuss your treatment plan, ask questions and seek a second opinion before making your decision.',
     display_order: 80
+  },
+  {
+    id: 'implants-faq-9',
+    service_id: 'dental-implants',
+    question: 'How much do dental implants cost in Rajkot?',
+    answer: 'Single tooth dental implants at Patel Dental Hospital in Rajkot start from ₹15,000 onwards using international FDA & CE approved materials with a Lifetime Work Warranty. We provide a Free Consultation and digital treatment planning using our in-house 3D CBCT scanner for precise, safe implant placement.',
+    display_order: 90
+  },
+  {
+    id: 'implants-faq-10',
+    service_id: 'dental-implants',
+    question: 'Can dental implants and fixed teeth be completed in same-day or short visits?',
+    answer: 'Yes. With our in-house 3D CBCT imaging, computer-guided planning, and digital lab, Patel Dental Hospital routinely performs Same Day Fix Teeth and full mouth rehabilitation in 3 to 7 days. This allows local, NRI, and outstation patients to comfortably complete their entire treatment without long waiting periods.',
+    display_order: 100
   }
 ];
 
