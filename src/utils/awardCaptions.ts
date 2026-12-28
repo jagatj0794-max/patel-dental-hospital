@@ -16,6 +16,13 @@ export interface AwardCaption {
 }
 
 const captionsEN: Record<string, AwardCaption> = {
+  "5e9c12a4-7890-4bcd-ef12-34567890abcd": {
+    organization: "Master of Dental Surgery",
+    recognition: "Oral & Maxillofacial Surgery",
+    recipient: "Dr. Vipul Gothi",
+    date: "21 October 2026"
+  },
+
   // Vertical / Portrait Awards (5)
   "3a7cc3e0-bfe6-4300-99fb-b5a153c5fc69": {
     organization: "Master of Dental Surgery",
@@ -109,6 +116,13 @@ const captionsEN: Record<string, AwardCaption> = {
 };
 
 const captionsGU: Record<string, AwardCaption> = {
+  "5e9c12a4-7890-4bcd-ef12-34567890abcd": {
+    organization: "?????? ?? ?????? ??????",
+    recognition: "??? ??? ?????????????? ??????",
+    recipient: "??. ????? ????",
+    date: "?? ??????? ????"
+  },
+
   // Vertical / Portrait Awards (5)
   "3a7cc3e0-bfe6-4300-99fb-b5a153c5fc69": {
     organization: "માસ્ટર ઓફ ડેન્ટલ સર્જરી",
@@ -203,6 +217,8 @@ const captionsGU: Record<string, AwardCaption> = {
 
 // Fallback matching by image filenames substring for extra robustness
 const filenameMap: Record<string, string> = {
+  "mds-oral-surgery": "5e9c12a4-7890-4bcd-ef12-34567890abcd",
+
   "1786191360880_eabeig2y": "4392637d-0d40-44f5-a651-5dac06faa458",
   "1786191346578_mgh8lg8j": "69dcf784-5006-4f3e-944a-0ca39904e634",
   "1786191333898_gzt71uzg": "c56700a3-75d7-479d-b674-bf9469b29a3b",

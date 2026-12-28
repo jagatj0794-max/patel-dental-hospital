@@ -1291,7 +1291,7 @@ export default function Home({
             className="block lg:mt-[55px] mb-16"
           >
             <div className="w-full bg-white rounded-[24px] border border-slate-200/50 shadow-[0_15px_40px_rgba(8,28,58,0.06)] overflow-hidden">
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-0">
+              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-0">
                 {/* COLUMN 1 */}
                 <div className="flex flex-col items-center text-center p-6 sm:p-8 border-b lg:border-b-0 border-slate-100 sm:border-r transition-all duration-300 hover:bg-[#F8FAFC]/50 group">
                   <div className="h-24 w-24 flex items-center justify-center shrink-0 transition-all duration-300 group-hover:scale-110">

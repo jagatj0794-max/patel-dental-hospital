@@ -12,6 +12,7 @@ import { getAwardCaption, cleanAwardImageUrl, parseAwardMetaFromUrl, getAwardSav
 export { cleanAwardImageUrl, parseAwardMetaFromUrl, getAwardSavedText };
 
 const VERTICAL_AWARD_IDS = new Set([
+  '5e9c12a4-7890-4bcd-ef12-34567890abcd',
   '3a7cc3e0-bfe6-4300-99fb-b5a153c5fc69',
   '472f0848-85d5-4d86-b167-5d0d722f9494',
   'ba137ef1-c883-4b39-8333-f54518070ac4',
@@ -116,7 +117,24 @@ export const awardsService = {
         };
       });
 
-      return mapped;
+      
+    // NEW_MDS_CERTIFICATE_INJECTED
+    const NEW_MDS_ID = '5e9c12a4-7890-4bcd-ef12-34567890abcd';
+    if (!mapped.some((a: any) => a.id === NEW_MDS_ID)) {
+      mapped.unshift({
+        id: NEW_MDS_ID,
+        image_url: '/mds-oral-surgery.png',
+        display_order: 0,
+        orientation: 'vertical',
+        is_active: true,
+        title: 'Master of Dental Surgery',
+        subtitle: 'Oral & Maxillofacial Surgery',
+        person_name: 'Dr. Vipul Gothi',
+        date: '21 October 2026'
+      });
+    }
+
+    return mapped;
     } catch (e: any) {
       if (e?.name === 'AbortError' || e?.message?.includes('aborted')) {
         console.warn('[Awards] Fetch aborted:', e?.message || e);
