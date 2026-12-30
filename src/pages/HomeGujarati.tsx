@@ -935,7 +935,7 @@ export default function HomeGujarati({
         </div>
 
         {/* SINGLE RESPONSIVE DOCTOR CARDS (Below hero on mobile & tablet; inside hero left column on desktop) */}
-        <div className="w-full px-4 sm:px-6 md:px-8 lg:px-0 mt-6 md:mt-6 lg:mt-0 mb-2 md:mb-0 lg:absolute lg:top-[600px] xl:top-[630px] lg:left-0 lg:right-0 lg:pointer-events-none z-20">
+        <div className="w-full px-4 sm:px-6 md:px-8 lg:px-0 mt-6 md:mt-6 lg:mt-0 mb-2 md:mb-0 lg:absolute lg:top-[572px] xl:top-[602px] lg:left-0 lg:right-0 lg:pointer-events-none z-20">
           <div className="max-w-[280px] sm:max-w-[380px] md:max-w-3xl lg:max-w-[1600px] mx-auto lg:px-12 w-full">
             <div className="w-full lg:w-[38%] xl:w-[35%] lg:ml-[90px] lg:pointer-events-auto">
               <div className="flex flex-col md:flex-row lg:grid lg:grid-cols-2 gap-3.5 md:gap-4 w-full lg:max-w-[550px] animate-fade-in text-left">
