@@ -853,7 +853,7 @@ export default function Home({
               </div>
 
               {/* Two CTA Buttons */}
-              <div className="w-full flex flex-row items-center justify-center md:justify-start gap-2 md:gap-3 lg:gap-4 max-w-[280px] sm:max-w-[380px] md:max-w-[340px] lg:max-w-[450px] pt-4 sm:pt-3 md:pt-0 md:mt-5 lg:mt-8 -translate-y-3 sm:-translate-y-3 md:translate-y-0">
+              <div className="w-full flex flex-row items-center justify-center md:justify-start gap-2 md:gap-3 lg:gap-4 max-w-[280px] sm:max-w-[380px] md:max-w-[340px] lg:max-w-[450px] pt-4 sm:pt-3 md:pt-0 md:mt-4 lg:mt-5 -translate-y-3 sm:-translate-y-3 md:translate-y-0">
                 <button
                   id="hero-primary-cta"
                   onClick={openAppointmentModal}
@@ -879,7 +879,7 @@ export default function Home({
         </div>
 
         {/* SINGLE RESPONSIVE DOCTOR CARDS (Below hero on mobile & tablet; inside hero left column on desktop) */}
-        <div className="w-full px-4 sm:px-6 md:px-8 lg:px-0 mt-6 md:mt-6 lg:mt-0 mb-2 md:mb-0 lg:absolute lg:top-[530px] xl:top-[560px] lg:left-0 lg:right-0 lg:pointer-events-none z-20">
+        <div className="w-full px-4 sm:px-6 md:px-8 lg:px-0 mt-6 md:mt-6 lg:mt-0 mb-2 md:mb-0 lg:absolute lg:top-[600px] xl:top-[630px] lg:left-0 lg:right-0 lg:pointer-events-none z-20">
           <div className="max-w-[280px] sm:max-w-[380px] md:max-w-3xl lg:max-w-[1600px] mx-auto lg:px-12 w-full">
             <div className="w-full lg:w-[38%] xl:w-[35%] lg:ml-[90px] lg:pointer-events-auto">
               <div className="flex flex-col md:flex-row lg:grid lg:grid-cols-2 gap-3.5 md:gap-4 w-full lg:max-w-[550px] animate-fade-in text-left">
