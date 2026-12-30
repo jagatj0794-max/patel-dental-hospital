@@ -840,13 +840,16 @@ export default function Home({
 
               {/* Single H1: World Class Dental Care */}
               <div className="flex flex-col text-center md:text-left space-y-2 lg:space-y-3 max-w-[450px] lg:max-w-[550px]">
-                <h1 className="font-display text-[20px] sm:text-[21px] md:text-[22px] lg:text-[26px] xl:text-[29px] leading-[1.2] md:leading-[1.15] font-black text-[#1E3A5F] tracking-tight uppercase whitespace-nowrap">
-                  WORLD CLASS{" "}
+                <h1 className="font-display text-[18px] sm:text-[20px] md:text-[22px] lg:text-[26px] xl:text-[28px] leading-[1.25] md:leading-[1.2] font-black text-[#1E3A5F] tracking-tight uppercase">
+                BEST DENTAL HOSPITAL IN RAJKOT{" "}
+                <span className="block sm:inline mt-1 sm:mt-0">
+                  <span className="hidden sm:inline text-[#C9A96E] font-normal">— </span>
                   <span className="relative inline-block text-[#0D7468]">
-                    DENTAL CARE
+                    ADVANCED DENTAL CARE
                     <div className="absolute -bottom-1 lg:-bottom-1.5 left-0 w-full h-[3px] md:h-[4px] bg-[#C9A96E] rounded-full" />
                   </span>
-                </h1>
+                </span>
+              </h1>
               </div>
 
               {/* Two CTA Buttons */}

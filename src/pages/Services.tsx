@@ -42,8 +42,8 @@ interface ServiceCardMeta {
 const SERVICES_HUB_DATA: ServiceCardMeta[] = [
   {
     slug: 'dental-implants',
-    enTitle: 'Dental Implants',
-    guTitle: 'ડેન્ટલ ઇમ્પ્લાન્ટ્સ (ફિક્સ દાંત)',
+    enTitle: 'Dental Implants in Rajkot',
+    guTitle: 'ડેન્ટલ ઇમ્પ્લાન્ટ્સ રાજકોટ (ફિક્સ દાંત)',
     enDesc: 'Titanium tooth replacements designed with computer-guided 3D precision for natural chewing and long-term stability.',
     guDesc: 'ગુમ થયેલા દાંત માટે આધુનિક 3D કમ્પ્યુટર-ગાઇડેડ ટાઇટેનિયમ ડેન્ટલ ઇમ્પ્લાન્ટ્સ, જે કુદરતી દાંત જેવી મજબૂતી અને લાંબા ગાળાની સ્થિરતા આપે છે.',
     badgeEn: 'Specialized Care',
@@ -66,7 +66,7 @@ const SERVICES_HUB_DATA: ServiceCardMeta[] = [
   },
   {
     slug: 'pediatric-dentistry',
-    enTitle: 'Pediatric Dentistry (Kids Dental Care)',
+    enTitle: 'Paediatric Dentistry',
     guTitle: 'પીડિયાટ્રિક ડેન્ટિસ્ટ્રી (બાળકોની સારવાર)',
     enDesc: 'Gentle, child-friendly preventive and restorative dental care led by pediatric specialists in a comfortable, fear-free atmosphere.',
     guDesc: 'બાળકો માટે સ્નેહપૂર્ણ, ભયમુક્ત વાતાવરણમાં કેવિટી પ્રિવેન્શન, ફ્લોરાઈડ એપ્લિકેશન અને દાંતની સલામત કાળજી.',
@@ -78,7 +78,7 @@ const SERVICES_HUB_DATA: ServiceCardMeta[] = [
   },
   {
     slug: 'braces-treatment',
-    enTitle: 'Orthodontic Braces Treatment',
+    enTitle: 'Braces & Invisible Aligners',
     guTitle: 'ઓર્થોડોન્ટિક બ્રેસીસ ટ્રીટમેન્ટ (દાંતના તાર)',
     enDesc: 'Ceramic, metal, and self-ligating braces treatment for teens and adults to correct irregular, crowded, or forwardly placed teeth.',
     guDesc: 'વાંકાચૂંકા, આગળ પડતા કે છૂટા દાંત માટે મેટલ, સિરામિક અને સેલ્ફ-લિગેટિંગ બ્રેસીસ દ્વારા વ્યવસ્થિત ગોઠવણ.',
@@ -90,7 +90,7 @@ const SERVICES_HUB_DATA: ServiceCardMeta[] = [
   },
   {
     slug: 'smile-makeover',
-    enTitle: 'Smile Makeover & Cosmetic Designing',
+    enTitle: 'Smile Makeover & Veneers',
     guTitle: 'સ્માઇલ મેકઓવર અને કોસ્મેટિક ડિઝાઇઇનિંગ',
     enDesc: 'Artistic smile enhancement with porcelain veneers, cosmetic contouring, and aesthetic shade matching for an irresistible smile.',
     guDesc: 'પોર્સેલેઈન વિનિયર્સ, ડિજિટલ સ્માઇલ ડિઝાઇન અને કસ્ટમ શેડ દ્વારા આકર્ષક અને આત્મવિશ્વાસપૂર્ણ સ્મિત મેળવો.',
@@ -126,8 +126,8 @@ const SERVICES_HUB_DATA: ServiceCardMeta[] = [
   },
   {
     slug: 'root-canal-treatment',
-    enTitle: 'Single Sitting Root Canal Treatment',
-    guTitle: 'સિંગલ સીટિંગ રૂટ કેનાલ ટ્રીટમેન્ટ (RCT)',
+    enTitle: 'Painless Root Canal Treatment (RCT)',
+    guTitle: 'પેઈનલેસ રૂટ કેનાલ ટ્રીટમેન્ટ (RCT)',
     enDesc: 'Comfortable, single-visit root canal therapy using Japanese rotary endomotors, apex locators, and biocompatible sealers.',
     guDesc: 'માત્ર ૧ જ મુલાકાતમાં આરામદાયક આધુનિક સિંગલ-સિટિંગ રૂટ કેનાલ સારવાર. તમારા કુદરતી દાંતને બચાવવાનો એક અસરકારક ઉપાય.',
     badgeEn: 'Comfortable RCT',
@@ -138,7 +138,7 @@ const SERVICES_HUB_DATA: ServiceCardMeta[] = [
   },
   {
     slug: 'teeth-whitening',
-    enTitle: 'Professional Laser Teeth Whitening',
+    enTitle: 'Teeth Whitening in Rajkot',
     guTitle: 'પ્રોફેશનલ લેસર ટીથ વ્હાઇટનિંગ',
     enDesc: 'Advanced in-clinic laser teeth whitening removing stubborn enamel stains safely in under 60 minutes for a dazzling bright smile.',
     guDesc: 'માત્ર ૬૦ મિનિટમાં સુરક્ષિત લેસર ટીથ વ્હાઇટનિંગ. ચા-કોફી અને ડાઘ દૂર કરી દાંતને ચમકદાર સફેદ બનાવો.',
@@ -174,7 +174,7 @@ const SERVICES_HUB_DATA: ServiceCardMeta[] = [
   },
   {
     slug: 'oral-submucous-fibrosis-osmf-treatment-rajkot',
-    enTitle: 'Oral Submucous Fibrosis (OSMF) Treatment',
+    enTitle: 'OSMF Treatment in Rajkot',
     guTitle: 'ઓરલ સબમ્યુકસ ફાઇબ્રોસિસ (OSMF) ટ્રીટમેન્ટ',
     enDesc: 'Specialized medical and surgical therapy for restricted mouth opening, burning sensation, and tissue stiffness caused by chewing areca nut.',
     guDesc: 'સોપારી-ગુટખાના કારણે મોં ઓછું ખુલવું, બળતરા થવી કે ફાઇબ્રોસિસની સમસ્યા માટે અત્યાધુનિક સારવાર અને સર્જરી.',
@@ -243,10 +243,10 @@ export default function Services({
         </div>
 
         <h1 className="font-sans font-black text-3xl sm:text-4xl lg:text-5xl text-[#081C3A] tracking-tight leading-tight max-w-4xl mx-auto">
-          {language === 'gu' 
-            ? 'રાજકોટમાં અદ્યતન ડેન્ટલ સારવાર અને સ્પેશિયાલાઇઝ્ડ કેર' 
-            : 'Comprehensive Dental Treatments & Care in Rajkot'}
-        </h1>
+            {language === 'gu'
+              ? 'રાજકોટમાં ડેન્ટલ સારવાર — પેઇનલેસ અને એડવાન્સ્ડ કેર'
+              : 'Dental Treatments in Rajkot — Painless & Advanced Care'}
+          </h1>
 
         <p className="text-slate-600 font-medium text-sm sm:text-base lg:text-lg max-w-2xl mx-auto leading-relaxed">
           {language === 'gu'
@@ -277,7 +277,7 @@ export default function Services({
           {SERVICES_HUB_DATA.map((item) => {
             const dbRecord = (servicesList || []).find(s => s.slug === item.slug);
 
-            const title = language === 'gu' ? item.guTitle : (dbRecord?.title || item.enTitle);
+            const title = language === 'gu' ? item.guTitle : item.enTitle;
             const desc = language === 'gu' ? item.guDesc : (dbRecord?.short_description || dbRecord?.homepage_short_description || item.enDesc);
             const badge = language === 'gu' ? item.badgeGu : item.badgeEn;
             const highlights = language === 'gu' ? item.highlightsGu : item.highlightsEn;

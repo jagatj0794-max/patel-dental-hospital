@@ -294,8 +294,8 @@ const baseRoutes = [
 ];
 
 const englishTitles: Record<string, string> = {
-  'home': 'Patel Dental Hospital | Dental Care in Rajkot',
-  'services': 'Dental Treatments in Rajkot | Patel Dental Hospital',
+  'home': 'Best Dental Hospital in Rajkot | Patel Dental Hospital',
+  'services': 'Dental Treatments in Rajkot | Implants, RCT, Braces | PDH',
   'services/dental-implants': 'Dental Implants in Rajkot | Patel Dental Hospital',
   'services/invisible-aligners': 'Invisible Aligners in Rajkot | Patel Dental Hospital',
   'services/pediatric-dentistry': 'Pediatric Dentist in Rajkot | Patel Dental Hospital',
@@ -1419,7 +1419,7 @@ async function prerender() {
       );
 
       // Replace html lang attribute
-      html = html.replace('<html lang="en">', () => `<html lang="${route.language}">`);
+      html = html.replace(/<html lang="[^"]*">/, () => `<html lang="${route.language}">`);
 
       // Inject route-specific meta tags and title
       html = html.replace(
