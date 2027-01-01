@@ -526,8 +526,18 @@ function generateSchemasForRoute(route: typeof routes[number]) {
 
   const parentDentistSchema = {
     "@context": "https://schema.org",
-    "@type": "Dentist",
+    "@type": ["MedicalClinic", "Dentist", "LocalBusiness"],
     "@id": `https://pdhrajkot.com${prefix}/#dentist`,
+    "alternateName": "પટેલ ડેન્ટલ હોસ્પિટલ",
+    "medicalSpecialty": ["Dentistry", "Oral and Maxillofacial Surgery", "Implantology", "Orthodontics", "Pediatric Dentistry"],
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "4.9",
+      "bestRating": "5",
+      "worstRating": "1",
+      "ratingCount": "569",
+      "reviewCount": "569"
+    },
     "name": "Patel Dental Hospital",
     "url": `https://pdhrajkot.com${prefix}/`,
     "logo": "https://pdhrajkot.com/best-dental-hospital-rajkot.png",
@@ -680,6 +690,31 @@ function generateSchemasForRoute(route: typeof routes[number]) {
     schemas.push(parentDentistSchema);
     schemas.push(aminMargBranchSchema);
     schemas.push(gayatrinagarBranchSchema);
+    schemas.push({
+      "@context": "https://schema.org",
+      "@type": ["Physician", "Person"],
+      "@id": `https://pdhrajkot.com${prefix}/#dr-vipul-patel`,
+      "name": "Dr. Vipul Patel",
+      "jobTitle": "Chief Dental Implant Surgeon & Director",
+      "medicalSpecialty": ["Dentistry", "Oral and Maxillofacial Surgery", "Implantology"],
+      "alumniOf": "Government Dental College, Ahmedabad",
+      "worksFor": {
+        "@id": `https://pdhrajkot.com${prefix}/#dentist`
+      },
+      "description": "Dr. Vipul Patel (M.D.S., Master of Implantology USA) with 14+ years experience, pioneer of Same Day Fixed Teeth in Rajkot."
+    });
+    schemas.push({
+      "@context": "https://schema.org",
+      "@type": ["Physician", "Person"],
+      "@id": `https://pdhrajkot.com${prefix}/#dr-kinjal-patel`,
+      "name": "Dr. Kinjal Patel",
+      "jobTitle": "Pediatric Dentist & Aesthetic Consultant",
+      "medicalSpecialty": ["Dentistry", "Pediatric Dentistry", "Orthodontics"],
+      "worksFor": {
+        "@id": `https://pdhrajkot.com${prefix}/#dentist`
+      },
+      "description": "Dr. Kinjal Patel (B.D.S.) specializing in painless pediatric dentistry, preventive child care, and aesthetic aligners."
+    });
   } else {
     // Breadcrumb schema
     const pathParts = route.path.split('/').filter(p => p && p !== 'en');
@@ -768,21 +803,37 @@ function generateSchemasForRoute(route: typeof routes[number]) {
       // Dentist with clinical service catalog offer
       schemas.push({
         "@context": "https://schema.org",
-        "@type": "Dentist",
+        "@type": "MedicalProcedure",
+        "name": route.title.split('|')[0].trim(),
+        "description": route.description,
+        "procedureType": "SurgicalProcedure",
+        "bodyLocation": "Mouth",
+        "relevantSpecialty": {
+          "@type": "MedicalSpecialty",
+          "name": "Dentistry"
+        },
+        "provider": {
+          "@id": `https://pdhrajkot.com${prefix}/#dentist`
+        },
+        "offers": {
+          "@type": "Offer",
+          "priceCurrency": "INR",
+          "availability": "https://schema.org/InStock",
+          "url": canonicalUrl
+        }
+      });
+      schemas.push({
+        "@context": "https://schema.org",
+        "@type": ["MedicalClinic", "Dentist", "LocalBusiness"],
         "@id": `https://pdhrajkot.com${prefix}/#dentist`,
-        "hasOfferCatalog": {
-          "@type": "OfferCatalog",
-          "name": "Dental Services",
-          "itemListElement": [
-            {
-              "@type": "Offer",
-              "itemOffered": {
-                "@type": "MedicalSpecialty",
-                "name": route.title.split('|')[0].trim(),
-                "description": route.description
-              }
-            }
-          ]
+        "name": "Patel Dental Hospital",
+        "alternateName": "પટેલ ડેન્ટલ હોસ્પિટલ",
+        "url": `https://pdhrajkot.com${prefix}/`,
+        "telephone": "+919510397046",
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "reviewCount": "569"
         }
       });
 
