@@ -736,10 +736,10 @@ export default function Blogs({ openAppointmentModal, setCurrentPage, currentPag
                 </p>
                 <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
                   <a
-                    href="tel:+919428224884"
+                    href="tel:+919510397046"
                     className="inline-flex items-center gap-2 bg-white text-[#081C3A] hover:bg-slate-100 px-5 py-2.5 rounded-xl font-bold text-xs uppercase tracking-wider transition-all"
                   >
-                    <Phone className="h-4 w-4 text-[#0D9488]" /> Call: +91 94282 24884
+                    <Phone className="h-4 w-4 text-[#0D9488]" /> Call: +91 9510397046
                   </a>
                   <a
                     href={getWhatsAppUrl('Wisdom Tooth Removal Consultation')}
