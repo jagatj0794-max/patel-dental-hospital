@@ -242,6 +242,13 @@ const baseRoutes = [
     description: 'રાજકોટમાં કેવિટી માટે દાંતના રંગ સાથે મેળ ખાતી ફિલિંગ. સમયસર સારવારથી દાંત બચાવી શકાય અને રૂટ કેનાલની જરૂર ટાળી શકાય.',
     keywords: 'Tooth Filling, Composite Filling, Tooth Coloured Filling, Dental Filling, Cavity Restoration, Best Dentist in Rajkot, Dental Clinic Rajkot, Preventive Dentistry, Patel Dental Hospital'
   },
+    {
+    path: '/blog/wisdom-tooth-removal-rajkot-guide',
+    pageId: 'blog/wisdom-tooth-removal-rajkot-guide',
+    title: 'રાજકોટમાં ડહાપણની દાઢ કઢાવવી | વિઝડમ ટૂથ રીમુવલ ખર્ચ & સારવાર | પટેલ ડેન્ટલ હોસ્પિટલ',
+    description: 'રાજકોટમાં ડહાપણની દાઢનું પેઇનલેસ એક્સટ્રેક્શન ડૉ. વિપુલ પટેલ (MDS ઓરલ સર્જન) દ્વારા. પિઝો ટેકનોલોજી, ₹૨,૦૦૦ થી શરૂ, ૩-૫ દિવસમાં રિકવરી. ફ્રી કન્સલ્ટેશન માટે સંપર્ક કરો!',
+    keywords: 'wisdom tooth removal in Rajkot, ડહાપણની દાઢ રાજકોટ, wisdom tooth extraction cost Rajkot, painless wisdom tooth surgery Rajkot'
+  },
   {
     path: '/blog/root-canal-treatment-in-rajkot-guide',
     pageId: 'blog/root-canal-treatment-in-rajkot-guide',
@@ -316,6 +323,7 @@ const englishTitles: Record<string, string> = {
   'blogs': 'Dental Health Blog & Articles | Patel Dental Hospital',
   'doctors': 'Our Doctors in Rajkot | Patel Dental Hospital',
   'contact': 'Contact & Appointments | Patel Dental Hospital Rajkot',
+  'blog/wisdom-tooth-removal-rajkot-guide': 'Wisdom Tooth Removal in Rajkot: Painless Extraction, Cost, Recovery & Diet Guide | Patel Dental Hospital',
   'blog/root-canal-treatment-in-rajkot-guide': 'Root Canal Treatment in Rajkot: Step-by-Step Process, Recovery & FAQs | Patel Dental Hospital',
   'blog/aligners-treatment-process-timeline-guide': 'Aligners Treatment in Rajkot: Process, Timeline, Cost & Care Guide | Patel Dental Hospital',
   'blog/choose-dentist-in-rajkot': 'How to Choose a Dentist in Rajkot: 7 Questions to Ask Before Visiting | Patel Dental Hospital',
@@ -348,6 +356,7 @@ const englishDescriptions: Record<string, string> = {
   'blogs': 'Read dental care tips and articles on implants, braces, aligners, whitening and oral hygiene from Patel Dental Hospital, Rajkot.',
   'doctors': 'Meet the dentists at Patel Dental Hospital, Rajkot. Learn about their qualifications, experience and areas of treatment, and book an appointment.',
   'contact': 'Find the address, phone number and timings of Patel Dental Hospital, Rajkot. Contact us for a check-up or treatment and book an appointment.',
+  'blog/wisdom-tooth-removal-rajkot-guide': 'Expert wisdom tooth removal in Rajkot by Dr. Vipul Patel (MDS Oral Surgery). Painless piezo surgery, ₹2,000 onwards, 3-day recovery. Free consult. Book now!',
   'blog/root-canal-treatment-in-rajkot-guide': 'A complete patient guide to root canal treatment in Rajkot. Understand causes, step-by-step RCT procedure, pain management, recovery timeline, and costs.',
   'blog/aligners-treatment-process-timeline-guide': 'Thinking about dental aligners treatment in Rajkot? Learn about the process, timeline, clear aligners vs braces comparison, starting costs, and FAQs.',
   'blog/choose-dentist-in-rajkot': 'Looking for the right dentist in Rajkot? Here are 7 essential questions to ask, credentials to verify, and red flags to watch out for before your visit.',
@@ -404,6 +413,7 @@ const ROUTE_LASTMOD: Record<string, string> = {
   'services/teeth-whitening': '2026-12-01',
   'services/wisdom-tooth-surgery': '2026-12-01',
   'services/tooth-coloured-filling': '2026-12-01',
+  'blog/wisdom-tooth-removal-rajkot-guide': '2027-01-02',
   'blog/root-canal-treatment-in-rajkot-guide': '2026-12-17',
   'blog/aligners-treatment-process-timeline-guide': '2026-12-16',
   'blog/choose-dentist-in-rajkot': '2026-12-16',
@@ -436,6 +446,7 @@ const ROUTE_METADATA: Record<string, { changefreq: string; priority: number }> =
   'services/teeth-whitening': { changefreq: 'monthly', priority: 0.8 },
   'services/wisdom-tooth-surgery': { changefreq: 'monthly', priority: 0.8 },
   'services/tooth-coloured-filling': { changefreq: 'monthly', priority: 0.8 },
+  'blog/wisdom-tooth-removal-rajkot-guide': { changefreq: 'monthly', priority: 0.9 },
   'blog/root-canal-treatment-in-rajkot-guide': { changefreq: 'monthly', priority: 0.9 },
   'blog/aligners-treatment-process-timeline-guide': { changefreq: 'monthly', priority: 0.9 },
   'blog/choose-dentist-in-rajkot': { changefreq: 'monthly', priority: 0.9 },
@@ -914,7 +925,11 @@ function generateSchemasForRoute(route: typeof routes[number]) {
         ...((d: string | undefined) => d ? { "datePublished": d, "dateModified": d } : {})(ROUTE_LASTMOD['blog/' + route.path.replace(/^\/(en\/)?blog\//, '')]),
         "headline": route.title,
         "description": route.description,
-        "image": "https://pdhrajkot.com/best-dental-hospital-rajkot.png",
+        "image": route.path.includes('wisdom-tooth-removal-rajkot-guide')
+          ? "https://pdhrajkot.com/wisdom-tooth-removal-in-rajkot.webp"
+          : route.path.includes('root-canal-treatment-in-rajkot-guide')
+          ? "https://pdhrajkot.com/root-canal-treatment-in-rajkot-guide.webp"
+          : "https://pdhrajkot.com/best-dental-hospital-rajkot.png",
         "author": {
           "@type": "Organization",
           "name": "Patel Dental Hospital"
@@ -932,6 +947,150 @@ function generateSchemasForRoute(route: typeof routes[number]) {
           "@id": canonicalUrl
         }
       });
+
+      if (route.path.includes('wisdom-tooth-removal-rajkot-guide')) {
+        const isGu = !route.path.startsWith('/en/');
+        schemas.push({
+          "@context": "https://schema.org",
+          "@type": "MedicalProcedure",
+          "name": isGu ? "ડહાપણની દાઢની દર્દ રહિત સર્જરી (Wisdom Tooth Removal)" : "Wisdom Tooth Removal & Painless Surgical Extraction",
+          "alternateName": isGu ? "પિઝોસર્જરી વિઝડમ ટૂથ એક્સટ્રેક્શન" : "Ultrasonic Piezosurgery Wisdom Tooth Extraction",
+          "procedureType": "https://schema.org/SurgicalProcedure",
+          "description": isGu
+            ? "રાજકોટમાં પટેલ ડેન્ટલ હોસ્પિટલ ખાતે ડૉ. વિપુલ પટેલ (MDS ઓરલ સર્જન) દ્વારા 3D CBCT અને અલ્ટ્રાસોનિક પિઝોસર્જરીથી ડહાપણની દાઢનું દર્દ રહિત નિવારણ."
+            : "Painless surgical extraction of impacted third molars using 3D CBCT digital nerve mapping and ultrasonic Piezosurgery by Dr. Vipul Patel (MDS Oral Surgery) in Rajkot.",
+          "howPerformed": isGu
+            ? "3D CBCT સ્કેનિંગ, કોમ્પ્યુટરાઈઝ્ડ લોકલ એનેસ્થેસિયા, અલ્ટ્રાસોનિક પિઝો બોન એક્સેસ, માઇક્રો સેક્શનિંગ અને રિસોર્બેબલ ટાંકા."
+            : "3D CBCT nerve mapping, computerized local anesthesia, ultrasonic piezo bone access, micro-sectioning, socket cleansing, and resorbable suturing.",
+          "status": "https://schema.org/EventScheduled",
+          "bodyLocation": "Mandibular and Maxillary Third Molars",
+          "performer": {
+            "@type": "Physician",
+            "name": "Dr. Vipul Patel",
+            "jobTitle": isGu ? "મુખ્ય ઓરલ અને મેક્સિલોફેસિયલ સર્જન" : "Oral & Maxillofacial Surgeon",
+            "medicalSpecialty": "Dentistry"
+          }
+        });
+
+        schemas.push({
+          "@context": "https://schema.org",
+          "@type": "HowTo",
+          "name": isGu ? "ડહાપણની દાઢ કઢાવવાની દર્દ રહિત પ્રક્રિયા" : "How Painless Wisdom Tooth Extraction Is Performed",
+          "description": isGu ? "પટેલ ડેન્ટલ હોસ્પિટલ રાજકોટ ખાતે વિઝડમ ટૂથ રીમુવલના ૫ તબક્કા" : "5-step painless surgical protocol for wisdom tooth extraction at Patel Dental Hospital, Rajkot",
+          "step": [
+            {
+              "@type": "HowToStep",
+              "position": 1,
+              "name": isGu ? "3D CBCT & ડિજિટલ OPG સ્કેનિંગ" : "3D CBCT Diagnostics & Nerve Mapping",
+              "text": isGu ? "દાઢના મૂળના વળાંક અને જડબાના હાડકાની ઊંડાઈનું 3D મૂલ્યાંકન." : "3D scan maps root curvature and distance from the inferior alveolar nerve."
+            },
+            {
+              "@type": "HowToStep",
+              "position": 2,
+              "name": isGu ? "કોમ્પ્યુટરાઈઝ્ડ લોકલ એનેસ્થેસિયા" : "Computerized Local Anesthesia",
+              "text": isGu ? "સમગ્ર જડબાના ભાગને સંપૂર્ણ દર્દ રહિત બનાવવું." : "Ensures the entire jaw quadrant is numb with zero sensation of pain."
+            },
+            {
+              "@type": "HowToStep",
+              "position": 3,
+              "name": isGu ? "જેન્ટલ પિઝો બોન એક્સેસ" : "Atraumatic Piezo Bone Access",
+              "text": isGu ? "અલ્ટ્રાસોનિક પિઝોસર્જરી દ્વારા હાડકા પર દબાણ આપ્યા વગર દાઢ મુક્ત કરવી." : "Ultrasonic micro-vibrations free the tooth without heating or jarring bone."
+            },
+            {
+              "@type": "HowToStep",
+              "position": 4,
+              "name": isGu ? "માઇક્રો-સેક્શનિંગ" : "Micro-Sectioning & Safe Removal",
+              "text": isGu ? "આડી ફસાયેલી દાઢને નાના ટુકડાઓમાં હળવેથી બહાર કાઢવી." : "Horizontal impacted molars are sectioned into fragments for gentle delivery."
+            },
+            {
+              "@type": "HowToStep",
+              "position": 5,
+              "name": isGu ? "સોકેટ સફાઈ અને ટાંકા" : "Socket Cleansing & Resorbable Sutures",
+              "text": isGu ? "એન્ટીસેપ્ટિક વોશ અને આપમેળે ઓગળી જાય તેવા ટાંકા." : "Sterile saline irrigation and soft dissolving sutures placed for rapid healing."
+            }
+          ]
+        });
+
+        schemas.push({
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": isGu ? [
+            {
+              "@type": "Question",
+              "name": "શું ડહાપણની દાઢ કઢાવતી વખતે દુખાવો થાય છે?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "ના. આધુનિક લોકલ એનેસ્થેસિયા અને પિઝોસર્જરી ટેકનોલોજીને કારણે સારવાર દરમિયાન દર્દીને જરાય દુખાવો થતો નથી."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "રાજકોટમાં ડહાપણની દાઢ કઢાવવાનો ખર્ચ કેટલો થાય છે?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "પટેલ ડેન્ટલ હોસ્પિટલમાં સાદી દાઢ માટે ₹૨,૦૦૦ થી અને સર્જિકલ ઇમ્પેક્ટેડ દાઢ માટે ₹૩,૫૦૦ થી ₹૫,૦૦૦ સુધીનો ખર્ચ થાય છે."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "દાઢ કઢાવ્યા પછી રિકવરીમાં કેટલો સમય લાગે છે?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "મોટાભાગના દર્દીઓ ૩ થી ૫ દિવસમાં સંપૂર્ણ સાજા થઈ જાય છે અને ૨૪ થી ૪૮ કલાકમાં પોતાની ઓફિસ કે કોલેજનું રૂટિન કામ શરૂ કરી શકે છે."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "શું પટેલ ડેન્ટલ હોસ્પિટલમાં તપાસ ફ્રી છે?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "હા, પટેલ ડેન્ટલ હોસ્પિટલના અમીન માર્ગ અને ગાયત્રીનગર બંને ક્લિનિક પર પ્રાથમિક તપાસ (Free Consultation) તદ્દન મફત છે."
+              }
+            }
+          ] : [
+            {
+              "@type": "Question",
+              "name": "Is wisdom tooth extraction painful at Patel Dental Hospital?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Advanced computerized local anesthesia and ultrasonic Piezosurgery ensure zero pain during the procedure with gentle patient care."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How much does wisdom tooth removal cost in Rajkot?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "At Patel Dental Hospital, simple extractions start from ₹2,000, surgical impacted extractions start from ₹3,500, and complex impactions start from ₹5,000 onwards."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long is the recovery time after wisdom tooth removal?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Most patients recover completely within 3 to 5 days and resume routine desk work within 24 to 48 hours."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can all four wisdom teeth be removed in one sitting?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. Removing all four wisdom teeth in a single sitting is convenient, requiring only one recovery period and one medication cycle."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is consultation free at Patel Dental Hospital Rajkot?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes! Patel Dental Hospital provides 100% Free Initial Consultations for all dental and oral surgery patients in Rajkot."
+              }
+            }
+          ]
+        });
+      }
     } else if (route.path === '/doctors' || route.path === '/en/doctors') {
       schemas.push({
         "@context": "https://schema.org",

@@ -45,6 +45,21 @@ interface BlogPost {
 
 const BLOG_POSTS: BlogPost[] = [
   {
+    id: 'wisdom-tooth-removal-rajkot-guide',
+    title: 'Wisdom Tooth Removal in Rajkot: Painless Extraction, Cost, Recovery & Diet Guide',
+    excerpt: 'Complete patient guide to painless wisdom tooth removal in Rajkot by Dr. Vipul Patel (MDS Oral Surgery). Learn step-by-step piezo extraction, exact clinic costs (₹2,000 onwards), day-by-day recovery, and diet tips.',
+    date: '2 January 2027',
+    readingTime: '8 min read',
+    category: 'Oral Surgery',
+    image: '/wisdom-tooth-removal-in-rajkot.webp',
+    imageAlt: 'Painless wisdom tooth removal and extraction surgery in Rajkot at Patel Dental Hospital',
+    seoTitle: 'Wisdom Tooth Removal in Rajkot | Painless Extraction Cost & Recovery | Patel Dental Hospital',
+    metaDescription: 'Expert wisdom tooth removal in Rajkot by Dr. Vipul Patel (MDS Oral Surgery). Painless piezo surgery, ₹2,000 onwards, 3-day recovery. Free consult. Book now!',
+    primaryKeyword: 'wisdom tooth removal in Rajkot',
+    secondaryKeywords: ['wisdom tooth extraction cost Rajkot', 'painless wisdom tooth surgery Rajkot', 'impacted wisdom tooth Rajkot', 'Dr Vipul Patel oral surgeon Rajkot']
+  },
+
+  {
     id: 'root-canal-treatment-in-rajkot-guide',
     title: 'Root Canal Treatment in Rajkot: Step-by-Step Process, Recovery & FAQs',
     excerpt: 'A complete patient guide to root canal treatment in Rajkot. Understand causes, step-by-step RCT procedure, pain management, recovery timeline, and costs.',
@@ -206,8 +221,8 @@ export default function Blogs({ openAppointmentModal, setCurrentPage, currentPag
       "headline": selectedPost.title,
       "description": selectedPost.metaDescription,
       "image": `${origin}${selectedPost.image}`,
-      "datePublished": selectedPost.id === 'root-canal-treatment-in-rajkot-guide' ? '2026-12-17' : selectedPost.id === 'aligners-treatment-process-timeline-guide' ? '2026-12-16' : selectedPost.id === 'choose-dentist-in-rajkot' ? '2026-12-16' : selectedPost.id === 'dental-implant-cost-in-rajkot' ? '2026-12-15' : selectedPost.id === 'dental-implants-rajkot' ? '2026-08-08' : selectedPost.id === 'braces-vs-clear-aligners' ? '2026-08-01' : '2026-07-25',
-      "dateModified": selectedPost.id === 'root-canal-treatment-in-rajkot-guide' ? '2026-12-17' : selectedPost.id === 'aligners-treatment-process-timeline-guide' ? '2026-12-16' : selectedPost.id === 'choose-dentist-in-rajkot' ? '2026-12-16' : selectedPost.id === 'dental-implant-cost-in-rajkot' ? '2026-12-15' : selectedPost.id === 'dental-implants-rajkot' ? '2026-08-08' : selectedPost.id === 'braces-vs-clear-aligners' ? '2026-08-01' : '2026-07-25',
+      "datePublished": selectedPost.id === 'wisdom-tooth-removal-rajkot-guide' ? '2027-01-02' : selectedPost.id === 'root-canal-treatment-in-rajkot-guide' ? '2026-12-17' : selectedPost.id === 'aligners-treatment-process-timeline-guide' ? '2026-12-16' : selectedPost.id === 'choose-dentist-in-rajkot' ? '2026-12-16' : selectedPost.id === 'dental-implant-cost-in-rajkot' ? '2026-12-15' : selectedPost.id === 'dental-implants-rajkot' ? '2026-08-08' : selectedPost.id === 'braces-vs-clear-aligners' ? '2026-08-01' : '2026-07-25',
+      "dateModified": selectedPost.id === 'wisdom-tooth-removal-rajkot-guide' ? '2027-01-02' : selectedPost.id === 'root-canal-treatment-in-rajkot-guide' ? '2026-12-17' : selectedPost.id === 'aligners-treatment-process-timeline-guide' ? '2026-12-16' : selectedPost.id === 'choose-dentist-in-rajkot' ? '2026-12-16' : selectedPost.id === 'dental-implant-cost-in-rajkot' ? '2026-12-15' : selectedPost.id === 'dental-implants-rajkot' ? '2026-08-08' : selectedPost.id === 'braces-vs-clear-aligners' ? '2026-08-01' : '2026-07-25',
       "author": {
         "@type": "Organization",
         "name": "Patel Dental Hospital",
@@ -293,6 +308,456 @@ export default function Blogs({ openAppointmentModal, setCurrentPage, currentPag
 
   // Render Single Blog Post Detail: Dental Implants Guide
   const renderDetailView = () => {
+    if (selectedPostId === 'wisdom-tooth-removal-rajkot-guide') {
+      return (
+        <article className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+          {/* Back button */}
+          <button
+            onClick={handleBackToList}
+            className="inline-flex items-center gap-2 text-xs font-black text-[#0D9488] uppercase tracking-wider hover:text-[#081C3A] transition-colors mb-6 cursor-pointer"
+          >
+            <ArrowLeft className="h-4 w-4" /> Back to Blog List
+          </button>
+
+          {/* Article Header */}
+          <header className="space-y-4 mb-8">
+            <span className="inline-flex items-center gap-1 bg-teal-50 text-[#0D9488] border border-teal-100 text-[10px] sm:text-xs font-extrabold uppercase px-3 py-1 rounded-full">
+              <Tag className="h-3 w-3" /> Oral Surgery &amp; Impaction
+            </span>
+            <h1 className="font-sans font-black text-2xl sm:text-3xl lg:text-4xl text-[#081C3A] leading-tight tracking-tight">
+              Wisdom Tooth Removal in Rajkot: Painless Extraction, Cost, Recovery &amp; Diet Guide
+            </h1>
+            <div className="flex flex-wrap items-center gap-4 text-xs font-semibold text-slate-500 pt-1">
+              <span className="flex items-center gap-1.5">
+                <Calendar className="h-4 w-4 text-[#0D9488]" /> 2 January 2027
+              </span>
+              <span className="h-1 w-1 bg-slate-300 rounded-full" />
+              <span className="flex items-center gap-1.5">
+                <Clock className="h-4 w-4 text-[#0D9488]" /> 8 min read
+              </span>
+              <span className="h-1 w-1 bg-slate-300 rounded-full" />
+              <span className="flex items-center gap-1.5 text-[#0D9488]">
+                <Award className="h-4 w-4" /> By Dr. Vipul Patel (M.D.S. Oral &amp; Maxillofacial Surgeon)
+              </span>
+            </div>
+          </header>
+
+          {/* Featured Image */}
+          <div className="aspect-[16/9] w-full rounded-2xl sm:rounded-3xl overflow-hidden mb-10 border border-slate-100 shadow-2xs">
+            <img
+              src="/wisdom-tooth-removal-in-rajkot.webp"
+              alt="Painless wisdom tooth removal and extraction surgery in Rajkot at Patel Dental Hospital"
+              className="w-full h-full object-cover object-center"
+              referrerPolicy="no-referrer"
+            />
+          </div>
+
+          {/* Quick Direct Answer Summary Box (AEO Featured Snippet Target) */}
+          <div className="bg-gradient-to-br from-teal-50/80 to-blue-50/50 border border-teal-200/70 rounded-2xl p-5 sm:p-6 mb-10 text-slate-800">
+            <div className="flex items-start gap-3">
+              <div className="w-9 h-9 rounded-xl bg-[#0D9488] text-white flex items-center justify-center shrink-0 mt-0.5">
+                <CheckCircle className="h-5 w-5" />
+              </div>
+              <div className="space-y-2">
+                <h3 className="font-sans font-black text-[#081C3A] text-base sm:text-lg">
+                  Quick Answer: Wisdom Tooth Removal in Rajkot
+                </h3>
+                <p className="text-xs sm:text-sm font-medium leading-relaxed text-slate-700">
+                  Wisdom tooth removal in Rajkot at <strong>Patel Dental Hospital</strong> is performed painlessly by <strong>Dr. Vipul Patel (M.D.S. Oral &amp; Maxillofacial Surgeon)</strong> using 3D CBCT digital nerve mapping and ultrasonic Piezosurgery. The procedure takes 20&ndash;30 minutes, clinic pricing starts at <strong>₹2,000</strong> for simple extractions and <strong>₹3,500</strong> for surgical impactions, with complete recovery in 3 to 5 days. Free consultations are available at Amin Marg and Gayatrinagar branches.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          {/* Table of Contents & Quick Navigation */}
+          <div className="bg-[#FAFAFC] border border-slate-200/60 rounded-2xl p-5 mb-10">
+            <h3 className="font-sans font-bold text-[#081C3A] text-sm uppercase tracking-wide mb-3 flex items-center gap-2">
+              <BookOpen className="h-4 w-4 text-[#0D9488]" /> Table of Contents
+            </h3>
+            <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-2 text-xs sm:text-sm font-semibold text-[#0D9488]">
+              <li><a href="#what-is-wisdom-tooth" className="hover:underline flex items-center gap-1">1. What Are Wisdom Teeth &amp; Why Do They Hurt? <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#signs-symptoms" className="hover:underline flex items-center gap-1">2. Signs You Need Wisdom Tooth Removal <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#piezo-technology" className="hover:underline flex items-center gap-1">3. Painless Piezosurgery &amp; 3D CBCT Tech <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#step-by-step" className="hover:underline flex items-center gap-1">4. Step-by-Step Surgical Extraction Process <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#cost-rajkot" className="hover:underline flex items-center gap-1">5. Wisdom Tooth Removal Cost in Rajkot <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#recovery-timeline" className="hover:underline flex items-center gap-1">6. Day-by-Day Recovery Timeline <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#diet-guide" className="hover:underline flex items-center gap-1">7. Post-Extraction Diet: Foods to Eat &amp; Avoid <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#prevent-dry-socket" className="hover:underline flex items-center gap-1">8. Preventing Dry Socket Complications <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#why-dr-vipul-patel" className="hover:underline flex items-center gap-1">9. Why Choose Dr. Vipul Patel in Rajkot <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#faq" className="hover:underline flex items-center gap-1">10. Frequently Asked Questions (FAQs) <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+            </ul>
+          </div>
+
+          {/* Post Content */}
+          <div className="space-y-10 text-slate-700 leading-relaxed font-normal text-sm sm:text-base">
+
+            {/* Section 1 */}
+            <section id="what-is-wisdom-tooth" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                1. What Are Wisdom Teeth and Why Do They Cause Severe Pain?
+              </h2>
+              <p>
+                Wisdom teeth, clinically referred to as <strong>third molars</strong>, are the last set of permanent adult teeth to erupt at the very back of the mouth, usually appearing between ages <strong>17 and 25</strong>. Because modern human jaws are smaller than our ancestors', there is frequently insufficient space along the dental arch for these final molars to emerge naturally in proper alignment.
+              </p>
+              <p>
+                When a wisdom tooth lacks room to grow, it becomes <strong>impacted</strong>&mdash;trapped beneath the gum tissue, locked in jawbone, or growing horizontally into the neighboring second molar. This obstruction triggers chronic gum inflammation (<em>pericoronitis</em>), deep bacterial accumulation, severe radiating jaw pain, and destruction of neighboring healthy bone.
+              </p>
+            </section>
+
+            {/* Section 2 */}
+            <section id="signs-symptoms" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                2. Key Symptoms Indicating You Need Wisdom Tooth Removal
+              </h2>
+              <p>
+                Leaving an infected or impacted wisdom tooth untreated can lead to cyst formation, bone loss, and severe crowding across your dental arch. Consult an oral surgeon if you experience any of the following symptoms:
+              </p>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-2">
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5">
+                  <div className="flex items-center gap-2 font-bold text-[#081C3A] text-sm">
+                    <AlertCircle className="h-4 w-4 text-amber-600" /> Throbbing Jaw Pain &amp; Headaches
+                  </div>
+                  <p className="text-xs text-slate-600">Constant ache in the back of the jaw radiating to ears, temple, and neck, especially when chewing or biting.</p>
+                </div>
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5">
+                  <div className="flex items-center gap-2 font-bold text-[#081C3A] text-sm">
+                    <Activity className="h-4 w-4 text-red-600" /> Swollen, Bleeding Gum Flaps
+                  </div>
+                  <p className="text-xs text-slate-600">Pericoronitis infection where food particles and plaque get trapped underneath the gum flap over the tooth.</p>
+                </div>
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5">
+                  <div className="flex items-center gap-2 font-bold text-[#081C3A] text-sm">
+                    <Shield className="h-4 w-4 text-[#0D9488]" /> Difficulty Opening Mouth (Trismus)
+                  </div>
+                  <p className="text-xs text-slate-600">Stiffness and muscle spasms in the masticatory muscles, making normal chewing and yawning painful.</p>
+                </div>
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5">
+                  <div className="flex items-center gap-2 font-bold text-[#081C3A] text-sm">
+                    <Heart className="h-4 w-4 text-purple-600" /> Bad Breath &amp; Unpleasant Taste
+                  </div>
+                  <p className="text-xs text-slate-600">Persistent halitosis and foul discharge caused by anaerobic bacteria stagnating around the partially erupted molar.</p>
+                </div>
+              </div>
+            </section>
+
+            {/* Section 3 */}
+            <section id="piezo-technology" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                3. Advanced Ultrasonic Piezosurgery &amp; 3D CBCT Imaging in Rajkot
+              </h2>
+              <p>
+                Historically, surgical wisdom tooth extractions relied on mechanical rotary drills, which produced heat, bone trauma, and increased post-operative facial swelling. At <strong>Patel Dental Hospital</strong>, our oral surgery department led by Dr. Vipul Patel utilizes cutting-edge <strong>ultrasonic Piezosurgery</strong> and <strong>high-definition 3D CBCT digital radiography</strong>.
+              </p>
+              <div className="p-5 rounded-2xl bg-teal-50/60 border border-teal-100 space-y-3">
+                <h3 className="font-sans font-bold text-[#081C3A] text-sm sm:text-base">Why Piezosurgery Is Superior for Wisdom Tooth Extraction:</h3>
+                <ul className="space-y-2 text-xs sm:text-sm text-slate-700">
+                  <li className="flex items-start gap-2">
+                    <CheckCircle className="h-4 w-4 text-[#0D9488] shrink-0 mt-0.5" />
+                    <span><strong>Micro-metric Selective Cutting:</strong> Ultrasonic micro-vibrations cut hard mineralized bone while remaining 100% gentle to adjacent soft tissues, blood vessels, and nerves.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle className="h-4 w-4 text-[#0D9488] shrink-0 mt-0.5" />
+                    <span><strong>Nerve Protection:</strong> 3D CBCT scans accurately locate the Inferior Alveolar Nerve canal, eliminating risks of nerve paresthesia or lower lip numbness.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle className="h-4 w-4 text-[#0D9488] shrink-0 mt-0.5" />
+                    <span><strong>Minimal Post-Op Swelling &amp; Bleeding:</strong> Cavitation effect keeps the surgical field clean, bloodless, and reduces post-surgical swelling by over 60%.</span>
+                  </li>
+                </ul>
+              </div>
+            </section>
+
+            {/* Section 4 */}
+            <section id="step-by-step" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                4. The 5-Step Painless Wisdom Tooth Extraction Procedure
+              </h2>
+              <p>
+                Our standardized surgical protocol guarantees maximum patient comfort from start to finish:
+              </p>
+              <div className="space-y-4">
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">Step 1: 3D CBCT Diagnostics &amp; Nerve Mapping</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">A high-resolution 3D dental scan determines exact root curvature, bone density, and distance from vital anatomic structures.</p>
+                </div>
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">Step 2: Profound Local Anesthesia / Sedation</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">Advanced computerized local anesthesia ensures the entire jaw quadrant is completely numb. Nitrous oxide conscious sedation is available for nervous patients.</p>
+                </div>
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">Step 3: Atraumatic Piezo Bone Access</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">A tiny, precise incision is made in the gum. Ultrasonic tips gently free the tooth from surrounding bone without pressure or jarring vibration.</p>
+                </div>
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">Step 4: Micro-Sectioning &amp; Smooth Delivery</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">If the tooth is locked horizontally, it is sectioned into smaller fragments and removed gently piece by piece, preserving jawbone structure.</p>
+                </div>
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">Step 5: Socket Cleansing &amp; Resorbable Sutures</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">The extraction socket is irrigated with sterile saline, treated with PRF (Platelet-Rich Fibrin) when indicated, and secured with soft resorbable stitches.</p>
+                </div>
+              </div>
+            </section>
+
+            {/* Section 5 */}
+            <section id="cost-rajkot" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                5. Wisdom Tooth Removal Cost in Rajkot (2027 Clinic Pricing)
+              </h2>
+              <p>
+                At Patel Dental Hospital, we believe in 100% upfront and transparent pricing with no hidden charges. Wisdom tooth extraction fees depend on whether the tooth is fully erupted, partially impacted in soft tissue, or deeply locked in bone:
+              </p>
+              
+              <div className="overflow-x-auto rounded-2xl border border-slate-200">
+                <table className="w-full text-left text-xs sm:text-sm">
+                  <thead className="bg-[#081C3A] text-white">
+                    <tr>
+                      <th className="p-3.5 sm:p-4 font-bold">Procedure Type</th>
+                      <th className="p-3.5 sm:p-4 font-bold">Complexity / Case Type</th>
+                      <th className="p-3.5 sm:p-4 font-bold text-right">Patel Dental Fee</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-slate-100 bg-white">
+                    <tr className="hover:bg-slate-50/70 transition-colors">
+                      <td className="p-3.5 sm:p-4 font-bold text-[#081C3A]">Initial Specialist Consultation</td>
+                      <td className="p-3.5 sm:p-4 text-slate-600">Oral examination &amp; clinical evaluation</td>
+                      <td className="p-3.5 sm:p-4 font-black text-[#0D9488] text-right">FREE</td>
+                    </tr>
+                    <tr className="hover:bg-slate-50/70 transition-colors">
+                      <td className="p-3.5 sm:p-4 font-bold text-[#081C3A]">Digital OPG / Diagnostic X-Ray</td>
+                      <td className="p-3.5 sm:p-4 text-slate-600">Full-mouth panoramic digital X-ray</td>
+                      <td className="p-3.5 sm:p-4 font-bold text-[#081C3A] text-right">₹500</td>
+                    </tr>
+                    <tr className="hover:bg-slate-50/70 transition-colors">
+                      <td className="p-3.5 sm:p-4 font-bold text-[#081C3A]">Simple Wisdom Tooth Extraction</td>
+                      <td className="p-3.5 sm:p-4 text-slate-600">Fully erupted tooth, straight roots</td>
+                      <td className="p-3.5 sm:p-4 font-black text-[#0D9488] text-right">₹2,000 onwards</td>
+                    </tr>
+                    <tr className="hover:bg-slate-50/70 transition-colors">
+                      <td className="p-3.5 sm:p-4 font-bold text-[#081C3A]">Surgical Extraction (Impacted)</td>
+                      <td className="p-3.5 sm:p-4 text-slate-600">Soft tissue or partial bone impaction</td>
+                      <td className="p-3.5 sm:p-4 font-black text-[#0D9488] text-right">₹3,500 onwards</td>
+                    </tr>
+                    <tr className="hover:bg-slate-50/70 transition-colors">
+                      <td className="p-3.5 sm:p-4 font-bold text-[#081C3A]">Complex Impaction / Piezo-Assisted</td>
+                      <td className="p-3.5 sm:p-4 text-slate-600">Horizontal or deep angular bone impaction</td>
+                      <td className="p-3.5 sm:p-4 font-black text-[#0D9488] text-right">₹5,000 onwards</td>
+                    </tr>
+                    <tr className="hover:bg-slate-50/70 transition-colors">
+                      <td className="p-3.5 sm:p-4 font-bold text-[#081C3A]">All 4 Wisdom Teeth (Single Sitting)</td>
+                      <td className="p-3.5 sm:p-4 text-slate-600">Full mouth extraction package with sedation</td>
+                      <td className="p-3.5 sm:p-4 font-black text-[#0D9488] text-right">₹10,000 onwards</td>
+                    </tr>
+                    <tr className="hover:bg-slate-50/70 transition-colors">
+                      <td className="p-3.5 sm:p-4 font-bold text-[#081C3A]">Daycare General Anaesthesia</td>
+                      <td className="p-3.5 sm:p-4 text-slate-600">Full sedation with MD anaesthetist</td>
+                      <td className="p-3.5 sm:p-4 font-bold text-[#081C3A] text-right">₹25,000 onwards</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+              <p className="text-xs text-slate-500 italic">
+                * Note: Exact pricing is determined after 3D CBCT / OPG evaluation based on root curvature and proximity to the alveolar nerve.
+              </p>
+            </section>
+
+            {/* Section 6 */}
+            <section id="recovery-timeline" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                6. Day-by-Day Wisdom Tooth Removal Recovery Timeline
+              </h2>
+              <div className="space-y-4">
+                <div className="p-4 rounded-xl bg-teal-50/50 border border-teal-100 space-y-1.5">
+                  <div className="font-bold text-[#081C3A] text-sm sm:text-base flex items-center gap-2">
+                    <span className="w-6 h-6 rounded-full bg-[#0D9488] text-white text-xs font-black flex items-center justify-center">1</span>
+                    Day 1 (First 24 Hours): Blood Clot Formation &amp; Rest
+                  </div>
+                  <ul className="text-xs sm:text-sm text-slate-600 space-y-1 pl-8 list-disc">
+                    <li>Bite firmly on the sterile gauze pad for 45 minutes to stabilize the blood clot.</li>
+                    <li>Apply cold ice packs to your external cheek in 15-minute intervals to minimize swelling.</li>
+                    <li><strong>Strictly DO NOT spit, rinse vigorously, smoke, or drink through a straw.</strong></li>
+                    <li>Rest with your head elevated on 2 pillows.</li>
+                  </ul>
+                </div>
+
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5">
+                  <div className="font-bold text-[#081C3A] text-sm sm:text-base flex items-center gap-2">
+                    <span className="w-6 h-6 rounded-full bg-slate-600 text-white text-xs font-black flex items-center justify-center">2</span>
+                    Day 2 &ndash; 3: Peak Swelling Management &amp; Gentle Rinsing
+                  </div>
+                  <ul className="text-xs sm:text-sm text-slate-600 space-y-1 pl-8 list-disc">
+                    <li>Facial swelling peaks around 48 hours, which is completely natural.</li>
+                    <li>Begin gentle warm salt-water rinses (1/2 tsp salt in warm water) after meals.</li>
+                    <li>Continue soft diet (khichdi, curd, lukewarm soup) and take prescribed antibiotics/analgesics.</li>
+                  </ul>
+                </div>
+
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5">
+                  <div className="font-bold text-[#081C3A] text-sm sm:text-base flex items-center gap-2">
+                    <span className="w-6 h-6 rounded-full bg-slate-600 text-white text-xs font-black flex items-center justify-center">3</span>
+                    Day 4 &ndash; 7: Complete Healing &amp; Normal Routine Resumption
+                  </div>
+                  <ul className="text-xs sm:text-sm text-slate-600 space-y-1 pl-8 list-disc">
+                    <li>Swelling and stiffness completely resolve. Normal jaw opening returns.</li>
+                    <li>Resorbable sutures dissolve on their own. Regular solid food can be reintroduced gradually.</li>
+                  </ul>
+                </div>
+              </div>
+            </section>
+
+            {/* Section 7 */}
+            <section id="diet-guide" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                7. Post-Surgery Diet Guide: What to Eat &amp; What to Avoid
+              </h2>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div className="p-5 rounded-2xl bg-emerald-50/70 border border-emerald-200/80 space-y-3">
+                  <h3 className="font-bold text-emerald-900 text-sm sm:text-base flex items-center gap-2">
+                    <CheckCircle className="h-5 w-5 text-emerald-600" /> Foods to Eat (Safe &amp; Healing)
+                  </h3>
+                  <ul className="text-xs sm:text-sm text-emerald-800 space-y-1.5 list-disc pl-5">
+                    <li>Plain ice cream (no nuts or cones)</li>
+                    <li>Cold yogurt, dahi, and chaas (buttermilk)</li>
+                    <li>Lukewarm soups &amp; broths (smooth, not hot)</li>
+                    <li>Soft khichdi, dalia, and curd rice</li>
+                    <li>Mashed bananas, applesauce, and mashed potatoes</li>
+                    <li>Fruit smoothies eaten with a spoon (NO straw)</li>
+                  </ul>
+                </div>
+
+                <div className="p-5 rounded-2xl bg-rose-50/70 border border-rose-200/80 space-y-3">
+                  <h3 className="font-bold text-rose-900 text-sm sm:text-base flex items-center gap-2">
+                    <AlertCircle className="h-5 w-5 text-rose-600" /> Foods &amp; Habits to Avoid
+                  </h3>
+                  <ul className="text-xs sm:text-sm text-rose-800 space-y-1.5 list-disc pl-5">
+                    <li><strong>Drinking with straws:</strong> Suction dislodges clot!</li>
+                    <li>Hot, boiling spicy curries &amp; fried snacks</li>
+                    <li>Hard foods (farsan, chips, peanuts, popcorn)</li>
+                    <li>Seeded fruits (berries, tomatoes) that lodge in sockets</li>
+                    <li>Smoking, gutkha, pan masala, and alcohol</li>
+                    <li>Carbonated sodas &amp; fizzy drinks</li>
+                  </ul>
+                </div>
+              </div>
+            </section>
+
+            {/* Section 8 */}
+            <section id="prevent-dry-socket" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                8. How to Prevent Dry Socket (Alveolar Osteitis)
+              </h2>
+              <p>
+                A <strong>dry socket</strong> occurs when the protective blood clot inside the extraction site is prematurely dislodged or dissolved, exposing raw bone and nerve endings to air and food. It typically manifests on Day 3 or 4 with severe radiating pain and a foul taste.
+              </p>
+              <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2 text-xs sm:text-sm">
+                <p className="font-bold text-[#081C3A]">Golden Rules to Avoid Dry Socket:</p>
+                <p>1. Never create oral suction: do not use straws, do not spit forcefully, and avoid tobacco smoking for at least 72 hours.</p>
+                <p>2. Keep the area clean with gentle salt water bathing (do not swish aggressively).</p>
+                <p>3. If you experience severe throbbing pain on day 3, visit Patel Dental Hospital immediately for a soothing medicated dressing.</p>
+              </div>
+            </section>
+
+            {/* Section 9 */}
+            <section id="why-dr-vipul-patel" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                9. Why Choose Dr. Vipul Patel &amp; Patel Dental Hospital in Rajkot?
+              </h2>
+              <p>
+                Wisdom tooth removal requires the precision of a qualified <strong>Oral &amp; Maxillofacial Surgeon</strong> to prevent nerve injury and structural bone damage:
+              </p>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-1">
+                <div className="p-4 rounded-xl bg-white border border-slate-200 shadow-2xs space-y-1">
+                  <h4 className="font-bold text-[#081C3A] text-sm">Surgeon with 14+ Years Experience</h4>
+                  <p className="text-xs text-slate-600">Dr. Vipul Patel (M.D.S., Master of Implantology USA) has successfully treated over 45,000+ happy patients since 2012.</p>
+                </div>
+                <div className="p-4 rounded-xl bg-white border border-slate-200 shadow-2xs space-y-1">
+                  <h4 className="font-bold text-[#081C3A] text-sm">Painless Ultrasonic Technology</h4>
+                  <p className="text-xs text-slate-600">State-of-the-art Piezosurgery cuts bone with zero heat generation, ensuring ultra-fast recovery and minimal swelling.</p>
+                </div>
+                <div className="p-4 rounded-xl bg-white border border-slate-200 shadow-2xs space-y-1">
+                  <h4 className="font-bold text-[#081C3A] text-sm">2 Modern Clinics in Rajkot</h4>
+                  <p className="text-xs text-slate-600">Conveniently located at Amin Marg and Gayatrinagar with in-house digital imaging, OPG, and sterile surgical suites.</p>
+                </div>
+                <div className="p-4 rounded-xl bg-white border border-slate-200 shadow-2xs space-y-1">
+                  <h4 className="font-bold text-[#081C3A] text-sm">569+ 5-Star Patient Reviews</h4>
+                  <p className="text-xs text-slate-600">Highest rated dental surgery center in Rajkot (4.9/5 average rating) for transparent pricing and gentle patient care.</p>
+                </div>
+              </div>
+            </section>
+
+            {/* Section 10 */}
+            <section id="faq" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                10. Frequently Asked Questions (FAQs) About Wisdom Tooth Removal
+              </h2>
+              <div className="space-y-3">
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">Q1: Is wisdom tooth extraction painful during the surgery?</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">No. With modern local anesthesia and ultrasonic Piezosurgery at Patel Dental Hospital, you will not feel any pain during the procedure, only mild physical pressure.</p>
+                </div>
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">Q2: How much does wisdom tooth removal cost in Rajkot?</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">At Patel Dental Hospital, simple extractions start from ₹2,000, surgical extractions for impacted teeth range from ₹3,500 to ₹5,000, and full-mouth (all 4 teeth) packages start from ₹10,000 onwards.</p>
+                </div>
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">Q3: How long does the wisdom tooth removal procedure take?</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">A simple extraction takes only 10&ndash;15 minutes. A complex surgical impaction typically takes 25&ndash;35 minutes under expert oral surgery protocols.</p>
+                </div>
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">Q4: Can I have all four wisdom teeth removed in one sitting?</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">Yes. Removing all four wisdom teeth in a single visit is very common and convenient, as it requires only one recovery period and one course of medications.</p>
+                </div>
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">Q5: When can I return to work or college after wisdom tooth removal?</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">Most patients resume routine desk work and college activities within 24 to 48 hours. Strenuous sports and gym workouts should be paused for 3&ndash;5 days.</p>
+                </div>
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">Q6: Do I need stitches and when do they come out?</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">We generally use dissolvable (resorbable) sutures that dissolve naturally within 7 to 10 days. If non-resorbable sutures are placed, they are removed painlessly in 1 minute after 7 days.</p>
+                </div>
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">Q7: Is the initial consultation free at Patel Dental Hospital?</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">Yes! Patel Dental Hospital provides 100% Free Initial Consultations for all dental and oral surgery patients in Rajkot.</p>
+                </div>
+              </div>
+            </section>
+
+            {/* Section 11: Call to Action */}
+            <section id="consultation" className="scroll-mt-24 space-y-4 pt-4">
+              <div className="bg-gradient-to-br from-[#081C3A] to-[#0D9488] text-white p-6 sm:p-8 rounded-3xl text-center space-y-4">
+                <span className="inline-flex items-center gap-1.5 bg-white/10 backdrop-blur-md px-3 py-1 rounded-full text-xs font-black tracking-widest uppercase">
+                  <Shield className="h-3.5 w-3.5 text-teal-300" /> Painless Oral Surgery in Rajkot
+                </span>
+                <h3 className="font-sans font-black text-xl sm:text-2xl lg:text-3xl tracking-tight">
+                  Suffering from Wisdom Tooth Pain? Get Relief Today!
+                </h3>
+                <p className="text-slate-200 text-xs sm:text-sm max-w-xl mx-auto leading-relaxed">
+                  Book your <strong>Free Consultation</strong> with Dr. Vipul Patel (M.D.S. Oral &amp; Maxillofacial Surgeon) at Amin Marg or Gayatrinagar Branch, Rajkot.
+                </p>
+                <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
+                  <a
+                    href="tel:+919428224884"
+                    className="inline-flex items-center gap-2 bg-white text-[#081C3A] hover:bg-slate-100 px-5 py-2.5 rounded-xl font-bold text-xs uppercase tracking-wider transition-all"
+                  >
+                    <Phone className="h-4 w-4 text-[#0D9488]" /> Call: +91 94282 24884
+                  </a>
+                  <a
+                    href={getWhatsAppUrl('Wisdom Tooth Removal Consultation')}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#20bd5a] text-white px-5 py-2.5 rounded-xl font-bold text-xs uppercase tracking-wider transition-all"
+                  >
+                    <MessageSquare className="h-4 w-4" /> WhatsApp Us
+                  </a>
+                </div>
+              </div>
+            </section>
+
+          </div>
+        </article>
+      );
+    }
+
     if (selectedPostId === 'root-canal-treatment-in-rajkot-guide') {
       return (
         <article className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10">

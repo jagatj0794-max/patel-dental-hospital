@@ -45,6 +45,21 @@ interface BlogPost {
 
 const BLOG_POSTS: BlogPost[] = [
   {
+    id: 'wisdom-tooth-removal-rajkot-guide',
+    title: 'રાજકોટમાં ડહાપણની દાઢ કઢાવવી (વિઝડમ ટૂથ રીમુવલ): દર્દ રહિત સર્જરી, ખર્ચ, રિકવરી અને ખોરાકની માર્ગદર્શિકા',
+    excerpt: 'રાજકોટમાં ડહાપણની દાઢ (Wisdom Tooth) ના દર્દ રહિત નિવારણ માટે ડૉ. વિપુલ પટેલ (M.D.S. ઓરલ સર્જન) દ્વારા સંપૂર્ણ માર્ગદર્શિકા: પિઝોસર્જરી, ખર્ચ (₹૨,૦૦૦ થી શરૂ), રિકવરી અને ડાયેટ ટિપ્સ.',
+    date: '2 જાન્યુઆરી 2027',
+    readingTime: '8 મિનિટનો સમય',
+    category: 'ઓરલ સર્જરી',
+    image: '/wisdom-tooth-removal-in-rajkot.webp',
+    imageAlt: 'Wisdom tooth removal and extraction surgery in Rajkot at Patel Dental Hospital',
+    seoTitle: 'રાજકોટમાં ડહાપણની દાઢ કઢાવવી | વિઝડમ ટૂથ રીમુવલ ખર્ચ & સારવાર | પટેલ ડેન્ટલ હોસ્પિટલ',
+    metaDescription: 'રાજકોટમાં ડહાપણની દાઢનું પેઇનલેસ એક્સટ્રેક્શન ડૉ. વિપુલ પટેલ (MDS ઓરલ સર્જન) દ્વારા. પિઝો ટેકનોલોજી, ₹૨,૦૦૦ થી શરૂ, ૩-૫ દિવસમાં રિકવરી. ફ્રી કન્સલ્ટેશન માટે સંપર્ક કરો!',
+    primaryKeyword: 'wisdom tooth removal in Rajkot',
+    secondaryKeywords: ['ડહાપણની દાઢ રાજકોટ', 'wisdom tooth extraction cost Rajkot', 'painless wisdom tooth surgery Rajkot', 'ડહાપણની દાઢનો દુખાવો']
+  },
+
+  {
     id: 'root-canal-treatment-in-rajkot-guide',
     title: 'રાજકોટમાં રૂટ કેનાલ સારવાર: તબક્કાવાર પ્રક્રિયા, રિકવરી અને પ્રશ્નોત્તરી',
     excerpt: 'રાજકોટમાં રૂટ કેનાલ સારવાર વિશે દર્દીઓ માટે સરળ માર્ગદર્શિકા: સારવારના તબક્કા, દુખાવાની સારસંભાળ, રિકવરી સમયગાળો અને કાળજી વિશે પટેલ ડેન્ટલ હોસ્પિટલની માહિતી.',
@@ -206,8 +221,8 @@ export default function BlogsGujarati({ openAppointmentModal, setCurrentPage, cu
       "headline": selectedPost.title,
       "description": selectedPost.metaDescription,
       "image": `${origin}${selectedPost.image}`,
-      "datePublished": selectedPost.id === 'aligners-treatment-process-timeline-guide' ? '2026-12-16' : selectedPost.id === 'choose-dentist-in-rajkot' ? '2026-12-16' : selectedPost.id === 'dental-implant-cost-in-rajkot' ? '2026-04-15' : selectedPost.id === 'dental-implants-rajkot' ? '2026-08-08' : selectedPost.id === 'braces-vs-clear-aligners' ? '2026-08-01' : '2026-07-25',
-      "dateModified": selectedPost.id === 'aligners-treatment-process-timeline-guide' ? '2026-12-16' : selectedPost.id === 'choose-dentist-in-rajkot' ? '2026-12-16' : selectedPost.id === 'dental-implant-cost-in-rajkot' ? '2026-04-15' : selectedPost.id === 'dental-implants-rajkot' ? '2026-08-08' : selectedPost.id === 'braces-vs-clear-aligners' ? '2026-08-01' : '2026-07-25',
+      "datePublished": selectedPost.id === 'wisdom-tooth-removal-rajkot-guide' ? '2027-01-02' : selectedPost.id === 'aligners-treatment-process-timeline-guide' ? '2026-12-16' : selectedPost.id === 'choose-dentist-in-rajkot' ? '2026-12-16' : selectedPost.id === 'dental-implant-cost-in-rajkot' ? '2026-04-15' : selectedPost.id === 'dental-implants-rajkot' ? '2026-08-08' : selectedPost.id === 'braces-vs-clear-aligners' ? '2026-08-01' : '2026-07-25',
+      "dateModified": selectedPost.id === 'wisdom-tooth-removal-rajkot-guide' ? '2027-01-02' : selectedPost.id === 'aligners-treatment-process-timeline-guide' ? '2026-12-16' : selectedPost.id === 'choose-dentist-in-rajkot' ? '2026-12-16' : selectedPost.id === 'dental-implant-cost-in-rajkot' ? '2026-04-15' : selectedPost.id === 'dental-implants-rajkot' ? '2026-08-08' : selectedPost.id === 'braces-vs-clear-aligners' ? '2026-08-01' : '2026-07-25',
       "author": {
         "@type": "Organization",
         "name": "Patel Dental Hospital",
@@ -293,6 +308,439 @@ export default function BlogsGujarati({ openAppointmentModal, setCurrentPage, cu
 
   // Render Single Blog Post Detail
   const renderDetailView = () => {
+    if (selectedPostId === 'wisdom-tooth-removal-rajkot-guide') {
+      return (
+        <article className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+          {/* Back button */}
+          <button
+            onClick={handleBackToList}
+            className="inline-flex items-center gap-2 text-xs font-black text-[#0D9488] uppercase tracking-wider hover:text-[#081C3A] transition-colors mb-6 cursor-pointer"
+          >
+            <ArrowLeft className="h-4 w-4" /> બ્લોગ લિસ્ટ પર પાછા જાઓ
+          </button>
+
+          {/* Article Header */}
+          <header className="space-y-4 mb-8">
+            <span className="inline-flex items-center gap-1 bg-teal-50 text-[#0D9488] border border-teal-100 text-[10px] sm:text-xs font-extrabold uppercase px-3 py-1 rounded-full">
+              <Tag className="h-3 w-3" /> ઓરલ સર્જરી &amp; ઇમ્પેક્શન
+            </span>
+            <h1 className="font-sans font-black text-2xl sm:text-3xl lg:text-4xl text-[#081C3A] leading-tight tracking-tight">
+              રાજકોટમાં ડહાપણની દાઢ કઢાવવી (વિઝડમ ટૂથ રીમુવલ): દર્દ રહિત સર્જરી, ખર્ચ, રિકવરી અને ખોરાકની માર્ગદર્શિકા
+            </h1>
+            <div className="flex flex-wrap items-center gap-4 text-xs font-semibold text-slate-500 pt-1">
+              <span className="flex items-center gap-1.5">
+                <Calendar className="h-4 w-4 text-[#0D9488]" /> 2 જાન્યુઆરી 2027
+              </span>
+              <span className="h-1 w-1 bg-slate-300 rounded-full" />
+              <span className="flex items-center gap-1.5">
+                <Clock className="h-4 w-4 text-[#0D9488]" /> 8 મિનિટનો સમય
+              </span>
+              <span className="h-1 w-1 bg-slate-300 rounded-full" />
+              <span className="flex items-center gap-1.5 text-[#0D9488]">
+                <Award className="h-4 w-4" /> ડૉ. વિપુલ પટેલ (M.D.S. ઓરલ &amp; મેક્સિલોફેસિયલ સર્જન)
+              </span>
+            </div>
+          </header>
+
+          {/* Featured Image */}
+          <div className="aspect-[16/9] w-full rounded-2xl sm:rounded-3xl overflow-hidden mb-10 border border-slate-100 shadow-2xs">
+            <img
+              src="/wisdom-tooth-removal-in-rajkot.webp"
+              alt="Painless wisdom tooth removal and extraction surgery in Rajkot at Patel Dental Hospital"
+              className="w-full h-full object-cover object-center"
+              referrerPolicy="no-referrer"
+            />
+          </div>
+
+          {/* Quick Direct Answer Summary Box */}
+          <div className="bg-gradient-to-br from-teal-50/80 to-blue-50/50 border border-teal-200/70 rounded-2xl p-5 sm:p-6 mb-10 text-slate-800">
+            <div className="flex items-start gap-3">
+              <div className="w-9 h-9 rounded-xl bg-[#0D9488] text-white flex items-center justify-center shrink-0 mt-0.5">
+                <CheckCircle className="h-5 w-5" />
+              </div>
+              <div className="space-y-2">
+                <h3 className="font-sans font-black text-[#081C3A] text-base sm:text-lg">
+                  ઝડપી સારાંશ: રાજકોટમાં ડહાપણની દાઢનું દર્દ રહિત નિવારણ
+                </h3>
+                <p className="text-xs sm:text-sm font-medium leading-relaxed text-slate-700">
+                  રાજકોટમાં <strong>પટેલ ડેન્ટલ હોસ્પિટલ</strong> ખાતે <strong>ડૉ. વિપુલ પટેલ (M.D.S. ઓરલ &amp; મેક્સિલોફેસિયલ સર્જન)</strong> દ્વારા 3D CBCT સ્કેન અને અલ્ટ્રાસોનિક પિઝોસર્જરી (Piezosurgery) ટેકનોલોજીથી ડહાપણની દાઢ કોઈપણ દુખાવા વગર માત્ર ૨૦ થી ૩૦ મિનિટમાં દૂર કરવામાં આવે છે. ક્લિનિકમાં સાદા એક્સટ્રેક્શનનો ખર્ચ <strong>₹૨,૦૦૦</strong> થી અને સર્જિકલ ઇમ્પેક્શનનો ખર્ચ <strong>₹૩,૫૦૦</strong> થી શરૂ થાય છે. અમીન માર્ગ અને ગાયત્રીનગર શાખા પર નિઃશુલ્ક તપાસ (Free Consultation) ઉપલબ્ધ છે.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          {/* Table of Contents & Quick Navigation */}
+          <div className="bg-[#FAFAFC] border border-slate-200/60 rounded-2xl p-5 mb-10">
+            <h3 className="font-sans font-bold text-[#081C3A] text-sm uppercase tracking-wide mb-3 flex items-center gap-2">
+              <BookOpen className="h-4 w-4 text-[#0D9488]" /> અનુક્રમણિકા (વિષય સૂચિ)
+            </h3>
+            <ul className="grid grid-cols-1 md:grid-cols-2 gap-x-6 gap-y-2 text-xs sm:text-sm font-semibold text-[#0D9488]">
+              <li><a href="#what-is-wisdom-tooth" className="hover:underline flex items-center gap-1">૧. ડહાપણની દાઢ શું છે અને શા માટે દુખાવો થાય છે? <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#signs-symptoms" className="hover:underline flex items-center gap-1">૨. ડહાપણની દાઢ કઢાવવાના મુખ્ય લક્ષણો <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#piezo-technology" className="hover:underline flex items-center gap-1">૩. અદ્યતન અલ્ટ્રાસોનિક પિઝોસર્જરી &amp; 3D CBCT <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#step-by-step" className="hover:underline flex items-center gap-1">૪. સર્જિકલ એક્સટ્રેક્શનના ૫ તબક્કા <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#cost-rajkot" className="hover:underline flex items-center gap-1">૫. રાજકોટમાં સારવારનો વાસ્તવિક ખર્ચ <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#recovery-timeline" className="hover:underline flex items-center gap-1">૬. રિકવરી ટાઈમલાઈન (દિવસ ૧ થી ૭) <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#diet-guide" className="hover:underline flex items-center gap-1">૭. ખોરાકની કાળજી: શું ખાવું અને શું ન ખાવું <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#prevent-dry-socket" className="hover:underline flex items-center gap-1">૮. ડ્રાય સોકેટ (Dry Socket) થી બચવાના ઉપાય <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#why-dr-vipul-patel" className="hover:underline flex items-center gap-1">૯. પટેલ ડેન્ટલ હોસ્પિટલ શા માટે શ્રેષ્ઠ છે? <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+              <li><a href="#faq" className="hover:underline flex items-center gap-1">૧૦. વારંવાર પૂછાતા પ્રશ્નો (FAQs) <ChevronRight className="h-3 w-3 opacity-60" /></a></li>
+            </ul>
+          </div>
+
+          {/* Post Content */}
+          <div className="space-y-10 text-slate-700 leading-relaxed font-normal text-sm sm:text-base">
+
+            {/* Section 1 */}
+            <section id="what-is-wisdom-tooth" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                ૧. ડહાપણની દાઢ (Wisdom Tooth) શું છે અને શા માટે દુખાવો થાય છે?
+              </h2>
+              <p>
+                ડહાપણની દાઢ એ આપણા જડબામાં સૌથી છેલ્લે આવતી ત્રીજી દાઢ (Third Molar) છે, જે સામાન્ય રીતે <strong>૧૭ થી ૨૫ વર્ષની ઉંમરે</strong> ફૂટે છે. આધુનિક માનવીના જડબાનું કદ નાનું હોવાને કારણે મોટાભાગના લોકોમાં આ દાઢને સંપૂર્ણ રીતે સીધી બહાર આવવા માટે પૂરતી જગ્યા મળતી નથી.
+              </p>
+              <p>
+                જ્યારે જગ્યાના અભાવે દાઢ પેઢાની અંદર કે હાડકામાં ત્રાસી, આડી (Horizontal) કે અડધી ફસાઈ જાય છે, ત્યારે તેને <strong>ઇમ્પેક્ટેડ વિઝડમ ટૂથ (Impacted Wisdom Tooth)</strong> કહેવાય છે. આનાથી પેઢામાં સોજો (Pericoronitis), અસહ્ય દુખાવો, આસપાસના હાડકાનું ધોવાણ અને બાજુના સ્વસ્થ દાંતમાં સડો થવાનું જોખમ વધી જાય છે.
+              </p>
+            </section>
+
+            {/* Section 2 */}
+            <section id="signs-symptoms" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                ૨. ડહાપણની દાઢ કઢાવવાની જરૂર દર્શાવતા મુખ્ય લક્ષણો
+              </h2>
+              <p>
+                જો તમને નીચે મુજબના કોઈપણ લક્ષણો જણાય, તો વિલંબ કર્યા વિના ઓરલ સર્જનની સલાહ લેવી જરૂરી છે:
+              </p>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-2">
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5">
+                  <div className="flex items-center gap-2 font-bold text-[#081C3A] text-sm">
+                    <AlertCircle className="h-4 w-4 text-amber-600" /> જડબામાં તીવ્ર દુખાવો અને માથાનો દુખાવો
+                  </div>
+                  <p className="text-xs text-slate-600">જડબાના પાછળના ભાગમાં સતત દુખાવો રહેવો જે કાન, માથું અને ગળા સુધી ફેલાય છે.</p>
+                </div>
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5">
+                  <div className="flex items-center gap-2 font-bold text-[#081C3A] text-sm">
+                    <Activity className="h-4 w-4 text-red-600" /> પેઢામાં સોજો અને લોહી નીકળવું
+                  </div>
+                  <p className="text-xs text-slate-600">અડધી બહાર આવેલી દાઢ પરના પેઢામાં ખોરાકના કણો ભરાઈ જવાથી ઇન્ફેક્શન અને સોજો થાય છે.</p>
+                </div>
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5">
+                  <div className="flex items-center gap-2 font-bold text-[#081C3A] text-sm">
+                    <Shield className="h-4 w-4 text-[#0D9488]" /> મોં ખોલવામાં તકલીફ (ટ્રિસ્મસ)
+                  </div>
+                  <p className="text-xs text-slate-600">જડબાના સ્નાયુઓ જકડાઈ જવાને કારણે ખોરાક ચાવવામાં કે સામાન્ય મોં ખોલવામાં અસહ્ય દર્દ થાય છે.</p>
+                </div>
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5">
+                  <div className="flex items-center gap-2 font-bold text-[#081C3A] text-sm">
+                    <Heart className="h-4 w-4 text-purple-600" /> મોંમાંથી દુર્ગંધ અને ખરાબ સ્વાદ
+                  </div>
+                  <p className="text-xs text-slate-600">પાછળના ભાગે બ્રશ ન પહોંચી શકવાથી બેક્ટેરિયા જમા થાય છે અને સતત વાસ આવે છે.</p>
+                </div>
+              </div>
+            </section>
+
+            {/* Section 3 */}
+            <section id="piezo-technology" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                ૩. અદ્યતન અલ્ટ્રાસોનિક પિઝોસર્જરી (Piezosurgery) &amp; 3D CBCT ટેકનોલોજી
+              </h2>
+              <p>
+                જૂની પરંપરાગત પદ્ધતિઓમાં રોટરી ડ્રિલનો ઉપયોગ થતો હતો, જેનાથી હાડકામાં ગરમી પેદા થતી અને સર્જરી પછી મોં પર ઘણો સોજો આવતો હતો. <strong>પટેલ ડેન્ટલ હોસ્પિટલ</strong> ખાતે ડૉ. વિપુલ પટેલ અદ્યતન <strong>Piezosurgery</strong> અને <strong>3D CBCT સ્કેન</strong> નો ઉપયોગ કરે છે.
+              </p>
+              <div className="p-5 rounded-2xl bg-teal-50/60 border border-teal-100 space-y-3">
+                <h3 className="font-sans font-bold text-[#081C3A] text-sm sm:text-base">પિઝોસર્જરી ટેકનોલોજીના દર્દી માટે ફાયદા:</h3>
+                <ul className="space-y-2 text-xs sm:text-sm text-slate-700">
+                  <li className="flex items-start gap-2">
+                    <CheckCircle className="h-4 w-4 text-[#0D9488] shrink-0 mt-0.5" />
+                    <span><strong>ચોક્કસ માઇક્રો કટીંગ:</strong> અલ્ટ્રાસોનિક તરંગો ફક્ત કઠણ હાડકાને અલગ કરે છે અને નજીકના નરમ સ્નાયુઓ તથા ચેતાઓ (Nerves) ને ૧૦૦% સુરક્ષિત રાખે છે.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle className="h-4 w-4 text-[#0D9488] shrink-0 mt-0.5" />
+                    <span><strong>ચેતા (Nerve) ની સંપૂર્ણ સુરક્ષા:</strong> 3D CBCT સ્કેનિંગ દ્વારા જડબાની મુખ્ય નસની ચોક્કસ ઊંડાઈ જાણી શકાય છે, જેથી હોઠ સુન્ન થવાનું કોઈ જોખમ રહેતું નથી.</span>
+                  </li>
+                  <li className="flex items-start gap-2">
+                    <CheckCircle className="h-4 w-4 text-[#0D9488] shrink-0 mt-0.5" />
+                    <span><strong>ઓછો સોજો અને ઝડપી રિકવરી:</strong> અલ્ટ્રાસોનિક પદ્ધતિથી રક્તસ્રાવ નહિવત થાય છે અને સર્જરી પછી સોજો ૬૦% જેટલો ઓછો આવે છે.</span>
+                  </li>
+                </ul>
+              </div>
+            </section>
+
+            {/* Section 4 */}
+            <section id="step-by-step" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                ૪. દર્દ રહિત દાઢ કઢાવવાની ૫-તબક્કાની સારવાર પ્રક્રિયા
+              </h2>
+              <div className="space-y-4">
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">તબક્કો ૧: 3D CBCT &amp; ડિજિટલ OPG સ્કેનિંગ</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">દાઢના મૂળના વળાંક અને જડબાના હાડકાની સ્થિતિનું ડિજિટલ મશીન દ્વારા સચોટ મૂલ્યાંકન કરવામાં આવે છે.</p>
+                </div>
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">તબક્કો ૨: લોકલ એનેસ્થેસિયા (સંપૂર્ણ સુન્ન કરવું)</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">આધુનિક કોમ્પ્યુટરાઈઝ્ડ ઈન્જેક્શનથી સમગ્ર ભાગને સંપૂર્ણ દર્દ રહિત કરવામાં આવે છે જેથી દર્દીને જરાય દુખાવો થતો નથી.</p>
+                </div>
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">તબક્કો ૩: જેન્ટલ પિઝો બોન એક્સેસ</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">અલ્ટ્રાસોનિક પિઝો ટીપ્સ વડે પેઢાને નુકસાન પહોંચાડ્યા વિના દાઢની આસપાસનું હાડકું આરામથી મુક્ત કરવામાં આવે છે.</p>
+                </div>
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">તબક્કો ૪: માઇક્રો-સેક્શનિંગ અને દાઢ દૂર કરવી</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">જો દાઢ આડી ફસાયેલી હોય તો તેને નાના ટુકડાઓમાં વિભાજિત કરી હાડકા પર દબાણ આપ્યા વિના અલગ કરવામાં આવે છે.</p>
+                </div>
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">તબક્કો ૫: સોકેટ સફાઈ અને રિસોર્બેબલ ટાંકા</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">જગ્યાને એન્ટીસેપ્ટિકથી સાફ કરી જાતે ઓગળી જાય તેવા સોફ્ટ ટાંકા લેવામાં આવે છે જેને પાછળથી કઢાવવા પડતા નથી.</p>
+                </div>
+              </div>
+            </section>
+
+            {/* Section 5 */}
+            <section id="cost-rajkot" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                ૫. રાજકોટમાં ડહાપણની દાઢની સર્જરીનો વાસ્તવિક ખર્ચ (૨૦૨૭ દર પત્રક)
+              </h2>
+              <p>
+                પટેલ ડેન્ટલ હોસ્પિટલમાં તમામ સારવારના દર સંપૂર્ણ પારદર્શક છે. કોઈ છૂપો ખર્ચ લેવામાં આવતો નથી:
+              </p>
+              
+              <div className="overflow-x-auto rounded-2xl border border-slate-200">
+                <table className="w-full text-left text-xs sm:text-sm">
+                  <thead className="bg-[#081C3A] text-white">
+                    <tr>
+                      <th className="p-3.5 sm:p-4 font-bold">સારવારનો પ્રકાર</th>
+                      <th className="p-3.5 sm:p-4 font-bold">કેસની સ્થિતિ / જટિલતા</th>
+                      <th className="p-3.5 sm:p-4 font-bold text-right">પટેલ ડેન્ટલ ચાર્જ</th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-slate-100 bg-white">
+                    <tr className="hover:bg-slate-50/70 transition-colors">
+                      <td className="p-3.5 sm:p-4 font-bold text-[#081C3A]">પ્રાથમિક સ્પેશિયાલિસ્ટ તપાસ (Consultation)</td>
+                      <td className="p-3.5 sm:p-4 text-slate-600">ક્લિનિકલ તપાસ અને સલાહ</td>
+                      <td className="p-3.5 sm:p-4 font-black text-[#0D9488] text-right">તદ્દન મફત (FREE)</td>
+                    </tr>
+                    <tr className="hover:bg-slate-50/70 transition-colors">
+                      <td className="p-3.5 sm:p-4 font-bold text-[#081C3A]">ડિજિટલ OPG / X-Ray</td>
+                      <td className="p-3.5 sm:p-4 text-slate-600">આખા મોંનો પેનોરેમિક ડિજિટલ એક્સ-રે</td>
+                      <td className="p-3.5 sm:p-4 font-bold text-[#081C3A] text-right">₹૫૦૦</td>
+                    </tr>
+                    <tr className="hover:bg-slate-50/70 transition-colors">
+                      <td className="p-3.5 sm:p-4 font-bold text-[#081C3A]">સાદું એક્સટ્રેક્શન (Simple Extraction)</td>
+                      <td className="p-3.5 sm:p-4 text-slate-600">સંપૂર્ણ બહાર આવેલી સીધી દાઢ</td>
+                      <td className="p-3.5 sm:p-4 font-black text-[#0D9488] text-right">₹૨,૦૦૦ થી શરૂ</td>
+                    </tr>
+                    <tr className="hover:bg-slate-50/70 transition-colors">
+                      <td className="p-3.5 sm:p-4 font-bold text-[#081C3A]">સર્જિકલ ઇમ્પેક્ટેડ એક્સટ્રેક્શન</td>
+                      <td className="p-3.5 sm:p-4 text-slate-600">પેઢા કે હાડકામાં અડધી ફસાયેલી દાઢ</td>
+                      <td className="p-3.5 sm:p-4 font-black text-[#0D9488] text-right">₹૩,૫૦૦ થી શરૂ</td>
+                    </tr>
+                    <tr className="hover:bg-slate-50/70 transition-colors">
+                      <td className="p-3.5 sm:p-4 font-bold text-[#081C3A]">કોમ્પ્લેક્સ / પિઝો-આસિસ્ટેડ ઇમ્પેક્શન</td>
+                      <td className="p-3.5 sm:p-4 text-slate-600">સંપૂર્ણ આડી (Horizontal) કે ઊંડી ફસાયેલી દાઢ</td>
+                      <td className="p-3.5 sm:p-4 font-black text-[#0D9488] text-right">₹૫,૦૦૦ થી શરૂ</td>
+                    </tr>
+                    <tr className="hover:bg-slate-50/70 transition-colors">
+                      <td className="p-3.5 sm:p-4 font-bold text-[#081C3A]">બધી ૪ દાઢ એક જ સિટિંગમાં</td>
+                      <td className="p-3.5 sm:p-4 text-slate-600">એક સાથે ચારેય દાઢ કઢાવવાનું પેકેજ</td>
+                      <td className="p-3.5 sm:p-4 font-black text-[#0D9488] text-right">₹૧૦,૦૦૦ થી શરૂ</td>
+                    </tr>
+                    <tr className="hover:bg-slate-50/70 transition-colors">
+                      <td className="p-3.5 sm:p-4 font-bold text-[#081C3A]">જનરલ એનેસ્થેસિયા ડે-કેર સારવાર</td>
+                      <td className="p-3.5 sm:p-4 text-slate-600">MD એનેસ્થેટિસ્ટ સાથે સંપૂર્ણ ઊંઘમાં સારવાર</td>
+                      <td className="p-3.5 sm:p-4 font-bold text-[#081C3A] text-right">₹૨૫,૦૦૦ થી શરૂ</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            {/* Section 6 */}
+            <section id="recovery-timeline" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                ૬. દિવસ મુજબ રિકવરી ટાઈમલાઈન (સારવાર પછીના દિવસો)
+              </h2>
+              <div className="space-y-4">
+                <div className="p-4 rounded-xl bg-teal-50/50 border border-teal-100 space-y-1.5">
+                  <div className="font-bold text-[#081C3A] text-sm sm:text-base flex items-center gap-2">
+                    <span className="w-6 h-6 rounded-full bg-[#0D9488] text-white text-xs font-black flex items-center justify-center">૧</span>
+                    દિવસ ૧ (પ્રથમ ૨૪ કલાક): લોહી ગંઠાવવાની પ્રક્રિયા &amp; આરામ
+                  </div>
+                  <ul className="text-xs sm:text-sm text-slate-600 space-y-1 pl-8 list-disc">
+                    <li>મૂકેલા રૂના પૂમડા (Gauze) ને ૪૫ મિનિટ સુધી દાબી રાખો.</li>
+                    <li>ગાલના બહારના ભાગે ૧૫ મિનિટના અંતરે બરફનો શેક કરો.</li>
+                    <li><strong>જોરથી થૂંકવું નહીં, સ્ટ્રોથી પીવું નહીં અને ગરમ ખોરાક લેવો નહીં.</strong></li>
+                  </ul>
+                </div>
+
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5">
+                  <div className="font-bold text-[#081C3A] text-sm sm:text-base flex items-center gap-2">
+                    <span className="w-6 h-6 rounded-full bg-slate-600 text-white text-xs font-black flex items-center justify-center">૨</span>
+                    દિવસ ૨ &ndash; ૩: સોજાનું નિયંત્રણ &amp; હૂંફાળા પાણીના કોગળા
+                  </div>
+                  <ul className="text-xs sm:text-sm text-slate-600 space-y-1 pl-8 list-disc">
+                    <li>૪૮ કલાક બાદ હળવા હૂંફાળા મીઠાવાળા પાણીથી કોગળા શરૂ કરો.</li>
+                    <li>ડોક્ટરે સૂચવેલી દવાઓ નિયમિત લો અને નરમ ખોરાક ખાઓ.</li>
+                  </ul>
+                </div>
+
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5">
+                  <div className="font-bold text-[#081C3A] text-sm sm:text-base flex items-center gap-2">
+                    <span className="w-6 h-6 rounded-full bg-slate-600 text-white text-xs font-black flex items-center justify-center">૩</span>
+                    દિવસ ૪ &ndash; ૭: સંપૂર્ણ રૂઝ અને સામાન્ય દિનચર્યા
+                  </div>
+                  <ul className="text-xs sm:text-sm text-slate-600 space-y-1 pl-8 list-disc">
+                    <li>સોજો અને સ્નાયુઓની જકડાઈ સંપૂર્ણ દૂર થઈ જાય છે.</li>
+                    <li>ટાંકા આપમેળે ઓગળી જાય છે અને ધીમે ધીમે નિયમિત ખોરાક શરૂ કરી શકાય છે.</li>
+                  </ul>
+                </div>
+              </div>
+            </section>
+
+            {/* Section 7 */}
+            <section id="diet-guide" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                ૭. સર્જરી પછી ખોરાકની માર્ગદર્શિકા: શું ખાવું અને શું ટાળવું
+              </h2>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div className="p-5 rounded-2xl bg-emerald-50/70 border border-emerald-200/80 space-y-3">
+                  <h3 className="font-bold text-emerald-900 text-sm sm:text-base flex items-center gap-2">
+                    <CheckCircle className="h-5 w-5 text-emerald-600" /> આ ખોરાક ખાઈ શકો (ફાયદાકારક)
+                  </h3>
+                  <ul className="text-xs sm:text-sm text-emerald-800 space-y-1.5 list-disc pl-5">
+                    <li>પ્લેન આઈસ્ક્રીમ (ડ્રાયફ્રૂટ કે શંકુ વગર)</li>
+                    <li>ઠંડુ દહીં, છાશ અને મિલ્કશેક (ચમચી વડે)</li>
+                    <li>હૂંફાળો સૂપ, દાળ-ભાત અને ખીચડી</li>
+                    <li>બાફેલા બટાકા અને કેળાની પેસ્ટ</li>
+                    <li>દલિયા, ઓટ્સ અને મુલાયમ શીરો</li>
+                  </ul>
+                </div>
+
+                <div className="p-5 rounded-2xl bg-rose-50/70 border border-rose-200/80 space-y-3">
+                  <h3 className="font-bold text-rose-900 text-sm sm:text-base flex items-center gap-2">
+                    <AlertCircle className="h-5 w-5 text-rose-600" /> આ ખોરાક અને ટેવો સખત ટાળવી
+                  </h3>
+                  <ul className="text-xs sm:text-sm text-rose-800 space-y-1.5 list-disc pl-5">
+                    <li><strong>સ્ટ્રો (Straw) નો ઉપયોગ:</strong> ખેંચાણથી લોહીનો ગઠ્ઠો નીકળી જાય છે.</li>
+                    <li>તીખો, તળેલો અને વધુ પડતો ગરમ ખોરાક</li>
+                    <li>કઠણ ફરસાણ, ચિપ્સ, સીંગદાણા, પોપકોર્ન</li>
+                    <li>બી વાળા ફળો (ટામેટાં, સ્ટ્રોબેરી) જે ખાડામાં ફસાઈ શકે</li>
+                    <li>બીડી, સિગારેટ, ગુટખા, પાન-મસાલા અને આલ્કોહોલ</li>
+                  </ul>
+                </div>
+              </div>
+            </section>
+
+            {/* Section 8 */}
+            <section id="prevent-dry-socket" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                ૮. ડ્રાય સોકેટ (Dry Socket) થી બચવાના સુવર્ણ નિયમો
+              </h2>
+              <p>
+                <strong>ડ્રાય સોકેટ</strong> ત્યારે થાય છે જ્યારે દાઢ કઢાવ્યા પછી ખાડામાં જામેલો રક્ષણાત્મક લોહીનો ગઠ્ઠો અકાળે છૂટી જાય છે, જેનાથી હાડકું અને ચેતા ખુલ્લા પડી જાય છે. તેનાથી ત્રીજા કે ચોથા દિવસે અસહ્ય દુખાવો થાય છે.
+              </p>
+              <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2 text-xs sm:text-sm">
+                <p className="font-bold text-[#081C3A]">બચવાના નિયમો:</p>
+                <p>૧. મોંમાં નેગેટિવ પ્રેશર પેદા ન કરો (સ્ટ્રો ન વાપરો, જોરથી થૂંકશો નહીં, ધૂમ્રપાન ન કરો).</p>
+                <p>૨. ખાલી થયેલી જગ્યા પર જીભ કે આંગળી અડાડશો નહીં.</p>
+                <p>૩. જો ૩-૪ દિવસ પછી અચાનક દુખાવો વધે, તો તરત જ પટેલ ડેન્ટલ હોસ્પિટલનો સંપર્ક કરો જ્યાં પેઇનલેસ મેડિકેટેડ ડ્રેસિંગ કરવામાં આવશે.</p>
+              </div>
+            </section>
+
+            {/* Section 9 */}
+            <section id="why-dr-vipul-patel" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                ૯. ડૉ. વિપુલ પટેલ અને પટેલ ડેન્ટલ હોસ્પિટલ શા માટે શ્રેષ્ઠ પસંદગી છે?
+              </h2>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 pt-1">
+                <div className="p-4 rounded-xl bg-white border border-slate-200 shadow-2xs space-y-1">
+                  <h4 className="font-bold text-[#081C3A] text-sm">૧૪+ વર્ષનો અનુભવ ધરાવતા ઓરલ સર્જન</h4>
+                  <p className="text-xs text-slate-600">ડૉ. વિપુલ પટેલ (M.D.S., Master of Implantology USA) ૨૦૧૨ થી અત્યાર સુધીમાં ૪૫,૦૦૦+ થી વધુ દર્દીઓની સફળ સારવાર કરી ચૂક્યા છે.</p>
+                </div>
+                <div className="p-4 rounded-xl bg-white border border-slate-200 shadow-2xs space-y-1">
+                  <h4 className="font-bold text-[#081C3A] text-sm">અત્યાધુનિક પિઝો ટેકનોલોજી</h4>
+                  <p className="text-xs text-slate-600">હાડકાને ગરમ કર્યા વિના અલ્ટ્રાસોનિક તરંગોથી દર્દ રહિત સારવાર અને ઝડપી રિકવરીની ખાતરી.</p>
+                </div>
+                <div className="p-4 rounded-xl bg-white border border-slate-200 shadow-2xs space-y-1">
+                  <h4 className="font-bold text-[#081C3A] text-sm">રાજકોટમાં ૨ અદ્યતન ક્લિનિક</h4>
+                  <p className="text-xs text-slate-600">અમીન માર્ગ અને ગાયત્રીનગર રોડ ખાતે ઇન-હાઉસ 3D ડિજિટલ X-Ray અને જંતુમુક્ત સર્જિકલ થિયેટર.</p>
+                </div>
+                <div className="p-4 rounded-xl bg-white border border-slate-200 shadow-2xs space-y-1">
+                  <h4 className="font-bold text-[#081C3A] text-sm">૫૬૯+ 5-સ્ટાર દર્દી રિવ્યુઝ</h4>
+                  <p className="text-xs text-slate-600">સૌરાષ્ટ્રમાં સર્વોચ્ચ ૪.૯/૫ ગુગલ રેટિંગ અને પારદર્શક સારવાર માટે દર્દીઓનો અતૂટ વિશ્વાસ.</p>
+                </div>
+              </div>
+            </section>
+
+            {/* Section 10 */}
+            <section id="faq" className="scroll-mt-24 space-y-4">
+              <h2 className="font-sans font-black text-lg sm:text-xl text-[#081C3A] border-b border-slate-100 pb-2">
+                ૧૦. ડહાપણની દાઢ કઢાવવા અંગે વારંવાર પૂછાતા પ્રશ્નો (FAQs)
+              </h2>
+              <div className="space-y-3">
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">પ્રશ્ન ૧: શું દાઢ કઢાવતી વખતે દુખાવો થાય છે?</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">ના. આધુનિક લોકલ એનેસ્થેસિયા અને પિઝોસર્જરીને કારણે સારવાર દરમિયાન દર્દીને જરાય દુખાવો થતો નથી, માત્ર હળવું દબાણ અનુભવાય છે.</p>
+                </div>
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">પ્રશ્ન ૨: રાજકોટમાં દાઢ કઢાવવાનો ખર્ચ કેટલો થાય છે?</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">પટેલ ડેન્ટલ હોસ્પિટલમાં સાદી દાઢ માટે ₹૨,૦૦૦ થી અને સર્જિકલ ઇમ્પેક્ટેડ દાઢ માટે ₹૩,૫૦૦ થી ₹૫,૦૦૦ સુધીનો ખર્ચ થાય છે.</p>
+                </div>
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">પ્રશ્ન ૩: સર્જરીમાં કેટલો સમય લાગે છે?</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">સાદી દાઢ માટે ૧૦ થી ૧૫ મિનિટ અને હાડકામાં ફસાયેલી દાઢ માટે ૨૦ થી ૩૫ મિનિટનો સમય લાગે છે.</p>
+                </div>
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">પ્રશ્ન ૪: શું એક જ સાથે ચારેય દાઢ કઢાવી શકાય?</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">હા. એક જ સિટિંગમાં બધી દાઢ કઢાવવી ખૂબ જ અનુકૂળ રહે છે કારણ કે તેનાથી રિકવરી પિરિયડ અને દવાનો કોર્સ એક જ વારમાં પૂરો થઈ જાય છે.</p>
+                </div>
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">પ્રશ્ન ૫: સારવાર પછી નોકરી કે ઓફિસ ક્યારે જઈ શકાય?</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">મોટાભાગના દર્દીઓ ૨૪ થી ૪૮ કલાકમાં પોતાની ઓફિસ કે કોલેજનું રૂટિન કામ શરૂ કરી શકે છે.</p>
+                </div>
+                <div className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-1.5">
+                  <h3 className="font-bold text-[#081C3A] text-sm sm:text-base">પ્રશ્ન ૬: શું પટેલ ડેન્ટલ હોસ્પિટલમાં પ્રાથમિક તપાસ ફ્રી છે?</h3>
+                  <p className="text-xs sm:text-sm text-slate-600">હા! પટેલ ડેન્ટલ હોસ્પિટલના બંને ક્લિનિક પર પ્રાથમિક કન્સલ્ટેશન તદ્દન ફ્રી (Free Consultation) છે.</p>
+                </div>
+              </div>
+            </section>
+
+            {/* Section 11: Call to Action */}
+            <section id="consultation" className="scroll-mt-24 space-y-4 pt-4">
+              <div className="bg-gradient-to-br from-[#081C3A] to-[#0D9488] text-white p-6 sm:p-8 rounded-3xl text-center space-y-4">
+                <span className="inline-flex items-center gap-1.5 bg-white/10 backdrop-blur-md px-3 py-1 rounded-full text-xs font-black tracking-widest uppercase">
+                  <Shield className="h-3.5 w-3.5 text-teal-300" /> પેઇનલેસ ઓરલ સર્જરી રાજકોટ
+                </span>
+                <h3 className="font-sans font-black text-xl sm:text-2xl lg:text-3xl tracking-tight">
+                  ડહાપણની દાઢના અસહ્ય દુખાવાથી પરેશાન છો? આજે જ મુક્તિ મેળવો!
+                </h3>
+                <p className="text-slate-200 text-xs sm:text-sm max-w-xl mx-auto leading-relaxed">
+                  ડૉ. વિપુલ પટેલ (M.D.S. ઓરલ એન્ડ મેક્સિલોફેસિયલ સર્જન) સાથે અમીન માર્ગ અથવા ગાયત્રીનગર શાખા પર <strong>ફ્રી કન્સલ્ટેશન</strong> બુક કરો.
+                </p>
+                <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
+                  <a
+                    href="tel:+919428224884"
+                    className="inline-flex items-center gap-2 bg-white text-[#081C3A] hover:bg-slate-100 px-5 py-2.5 rounded-xl font-bold text-xs uppercase tracking-wider transition-all"
+                  >
+                    <Phone className="h-4 w-4 text-[#0D9488]" /> કોલ કરો: +91 94282 24884
+                  </a>
+                  <a
+                    href={getWhatsAppUrl('Wisdom Tooth Removal Consultation')}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 bg-[#25D366] hover:bg-[#20bd5a] text-white px-5 py-2.5 rounded-xl font-bold text-xs uppercase tracking-wider transition-all"
+                  >
+                    <MessageSquare className="h-4 w-4" /> વ્હોટ્સએપ પર પૂછપરછ કરો
+                  </a>
+                </div>
+              </div>
+            </section>
+
+          </div>
+        </article>
+      );
+    }
+
     if (selectedPostId === 'root-canal-treatment-in-rajkot-guide') {
       return (
         <article className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
